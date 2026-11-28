@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 4,
   "nextBest": "HUGH CAPET",
   "longshot": "CHERIE CHEVALIER",
-  "irDayBest": "unpublished",
+  "irDayBest": "N R I TRIPLE POWER 2 (3)",
   "feature": "The Solitaire Plate"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹1225000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "6-runner. Maiden / For Horses 2 year olds only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SMILING RUDOLPH (5) 2. CAMEO STAR (2) 3. KODANDA (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ATHERTON (1).",
-    "irPick": "unpublished",
+    "irPick": "1. SMILING RUDOLPH (5) 2. CAMEO STAR (2) 3. KODANDA (3)",
     "ourPick": "ATHERTON (1)",
     "nap": false,
     "runners": [
@@ -266,9 +266,9 @@ export const races: Race[] = [
     "purse": "₹840000",
     "record": "21 Sep 2014 MACHIAVELLIANISM 62 Kgs 1:37.43 Secs",
     "shape": "6-runner. For Horses / 3 Year Olds And Upward (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. N R I TRIPLE POWER (3) 2. CORTE MADERA (5) 3. HUGH CAPET (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win HUGH CAPET (2).",
-    "irPick": "unpublished",
+    "irPick": "1. N R I TRIPLE POWER (3) 2. CORTE MADERA (5) 3. HUGH CAPET (2)",
     "ourPick": "HUGH CAPET (2)",
     "nap": false,
     "runners": [
@@ -811,9 +811,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "8-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. HOME RUN (2) 2. N R I CRYPTO POWER (7) 3. SHE'S A BOMB (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SURYAVANSHI (5).",
-    "irPick": "unpublished",
+    "irPick": "1. HOME RUN (2) 2. N R I CRYPTO POWER (7) 3. SHE'S A BOMB (3)",
     "ourPick": "SURYAVANSHI (5)",
     "nap": false,
     "runners": [
@@ -1533,9 +1533,9 @@ export const races: Race[] = [
     "purse": "₹1225000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "6-runner. For Horses / 4 Year Olds And Upward (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. ASHOKA (1) 2. CHERIE CHEVALIER (3) 3. BLACK ONYX (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ASHOKA (1).",
-    "irPick": "unpublished",
+    "irPick": "1. ASHOKA (1) 2. CHERIE CHEVALIER (3) 3. BLACK ONYX (5)",
     "ourPick": "ASHOKA (1)",
     "nap": true,
     "runners": [
@@ -2109,9 +2109,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "11-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. GOLD TOUCH (1) 2. THE LAST AVTAR (2) 3. AGASTHYESHWARA (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win GOLD TOUCH (1).",
-    "irPick": "unpublished",
+    "irPick": "1. GOLD TOUCH (1) 2. THE LAST AVTAR (2) 3. AGASTHYESHWARA (3)",
     "ourPick": "GOLD TOUCH (1)",
     "nap": false,
     "runners": [
@@ -2960,9 +2960,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "8-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. BRAVE HEART (4) 2. YALI (1) 3. SAPPORO (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win HER LADYSHIP (2).",
-    "irPick": "unpublished",
+    "irPick": "1. BRAVE HEART (4) 2. YALI (1) 3. SAPPORO (5)",
     "ourPick": "HER LADYSHIP (2)",
     "nap": false,
     "runners": [
@@ -3713,9 +3713,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Sep 2014 MACHIAVELLIANISM 62 Kgs 1:37.43 Secs",
     "shape": "6-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 5 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SHADOW OF THE MOON (2) 2. DAPPER LOOK (1) 3. LIFES JOURNEY (6). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SHADOW OF THE MOON (2).",
-    "irPick": "unpublished",
+    "irPick": "1. SHADOW OF THE MOON (2) 2. DAPPER LOOK (1) 3. LIFES JOURNEY (6)",
     "ourPick": "SHADOW OF THE MOON (2)",
     "nap": false,
     "runners": [
