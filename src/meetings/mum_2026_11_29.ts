@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 3,
   "nextBest": "MARGARETTA",
   "longshot": "THE MILENIUM FORCE",
-  "irDayBest": "Rampage 6 (3)",
+  "irDayBest": "RAMPAGE 6 (3)",
   "feature": "The Ahu Plate"
 };
 
