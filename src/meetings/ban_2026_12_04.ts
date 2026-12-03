@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 6,
   "nextBest": "VALIANT STREAM",
   "longshot": "MAYNE MAGIC",
-  "irDayBest": "unpublished",
+  "irDayBest": "IRON MIRAGE 4 (2)",
   "feature": "The Black Caviar Trophy"
 };
 
@@ -23,12 +23,12 @@ export const races: Race[] = [
     "class": "Class 5 / Horses Rated 00 To 25 5 Years Old And Over",
     "dist": "1200m",
     "time": "01:30 PM",
-    "purse": "₹0",
+    "purse": "₹450000",
     "record": "30 Nov 2018 MAURITANIA 59.5 Kgs 1:09.94 Secs",
     "shape": "9-runner. Class 5 / Horses Rated 00 To 25 5 Years Old And Over",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. N R I MILLENNIUM (6) 2. DR COLCHESTER (8) 3. FLAMINGO DREAM (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win MEGHANN (2).",
-    "irPick": "unpublished",
+    "irPick": "1. N R I MILLENNIUM (6) 2. DR COLCHESTER (8) 3. FLAMINGO DREAM (3)",
     "ourPick": "MEGHANN (2)",
     "nap": false,
     "runners": [
@@ -40,7 +40,7 @@ export const races: Race[] = [
         "pedigree": "Excellent Art(GB) - Tootsie Wootsie(IRE)",
         "trainer": "V Narayana Gowda",
         "jockey": "Tauseef Ahmed",
-        "wt": "60.0",
+        "wt": "60",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -135,8 +135,8 @@ export const races: Race[] = [
         "pedigree": "Perfect Stride(GB) - Game Dancer",
         "trainer": "Warren Singh",
         "jockey": "Laxman Singh",
-        "wt": "60.0",
-        "al": "5.0",
+        "wt": "60",
+        "al": "5",
         "shoes": "A",
         "eq": "TS",
         "rtg": "10 / 18",
@@ -472,7 +472,7 @@ export const races: Race[] = [
         "pedigree": "Green Coast(IRE) - Exclusive Wiley",
         "trainer": "Md Sajid Qureshi",
         "jockey": "L Alex Rozario",
-        "wt": "55.0",
+        "wt": "55",
         "al": "",
         "shoes": "A",
         "eq": "TS-BLK",
@@ -739,7 +739,7 @@ export const races: Race[] = [
         "pedigree": "Gusto(GB) - Romany Spirit(IRE)",
         "trainer": "G Y Rajesh Babu",
         "jockey": "Lave Kumar",
-        "wt": "52.0",
+        "wt": "52",
         "al": "3.5",
         "shoes": "A",
         "eq": "",
@@ -835,12 +835,12 @@ export const races: Race[] = [
     "class": "Maiden / For Horses 3 Years Old Only (No allowance can be claimed)",
     "dist": "1400m",
     "time": "02:00 PM",
-    "purse": "₹0",
+    "purse": "₹750000",
     "record": "12 Jul 2026 MONEY BAGS 52 Kgs 1:22.36 Secs",
     "shape": "8-runner. Maiden / For Horses 3 Years Old Only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SENSUOUS (8) 2. KNIGHTSBRIDGE (2) 3. ICONIC (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ICONIC (1).",
-    "irPick": "unpublished",
+    "irPick": "1. SENSUOUS (8) 2. KNIGHTSBRIDGE (2) 3. ICONIC (1)",
     "ourPick": "ICONIC (1)",
     "nap": false,
     "runners": [
@@ -852,10 +852,10 @@ export const races: Race[] = [
         "pedigree": "Leitir Mor(IRE) - Selfie Star",
         "trainer": "Satish Narredu",
         "jockey": "Suraj Narredu",
-        "wt": "57.0",
+        "wt": "57",
         "al": "",
         "shoes": "A",
-        "eq": "",
+        "eq": "TS",
         "rtg": "0 / 30",
         "last5": "-",
         "tissue": "13/8",
@@ -868,7 +868,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1000m outer sand (Even)",
-            "note": "Iconic (Suraj Narredu ) 1-15 600/43.5 Moved freely"
+            "note": "Iconic (Suraj Narredu ) 1-15 600 In 43.5 Moved Freely."
           },
           {
             "date": "20 Nov",
@@ -898,7 +898,7 @@ export const races: Race[] = [
         "pedigree": "Dali(USA) - Arlette",
         "trainer": "S S Attaollahi",
         "jockey": "Akshay Kumar",
-        "wt": "57.0",
+        "wt": "57",
         "al": "",
         "shoes": "A",
         "eq": "CNB",
@@ -993,10 +993,10 @@ export const races: Race[] = [
         "pedigree": "Sanus Per Aquam(IRE) - Sans Peur",
         "trainer": "Prasanna Kumar",
         "jockey": "Antony Raj S",
-        "wt": "57.0",
+        "wt": "57",
         "al": "",
         "shoes": "A",
-        "eq": "",
+        "eq": "TS",
         "rtg": "0 / 30",
         "last5": "-",
         "tissue": "13/8",
@@ -1005,6 +1005,12 @@ export const races: Race[] = [
         "similar": "No race form.",
         "form": [],
         "work": [
+          {
+            "date": "01 Dec",
+            "venue": "BAN",
+            "clock": "1200m outer sand (-2)",
+            "note": "Noble Warlord (Antony Raj), Act Of Kindness (J H Arul ), 1-28 1000 In 1-12.5 600 In 43 Former 6 Lengths Ahead."
+          },
           {
             "date": "24 Nov",
             "venue": "BAN",
@@ -1022,12 +1028,6 @@ export const races: Race[] = [
             "venue": "BAN",
             "clock": "1200m outer sand (-1)",
             "note": "Pure Soul (J H Arul), Noble Warlord (Chethan Kalay ), 1-29 1000 In 1-13 600 In 42.5 Former 3 lengths ahead."
-          },
-          {
-            "date": "08 Nov",
-            "venue": "BAN",
-            "clock": "1000m outer sand (+1)",
-            "note": "Noble Warlord (Darshan.N ) 1-16 600 In 44.5 Stretched."
           }
         ]
       },
@@ -1039,10 +1039,10 @@ export const races: Race[] = [
         "pedigree": "Sporting Chance(GB) - Sedulous",
         "trainer": "S Dominic",
         "jockey": "Tousif Khan",
-        "wt": "57.0",
+        "wt": "57",
         "al": "",
         "shoes": "A",
-        "eq": "",
+        "eq": "HD-BB",
         "rtg": "30 / 30",
         "last5": "6-.",
         "tissue": "24/1",
@@ -1098,7 +1098,7 @@ export const races: Race[] = [
         "pedigree": "Dreamfield(GB) - Scintillating Lass",
         "trainer": "Satish Narredu",
         "jockey": "G Praveen",
-        "wt": "57.0",
+        "wt": "57",
         "al": "",
         "shoes": "A",
         "eq": "TS-BLK",
@@ -1193,7 +1193,7 @@ export const races: Race[] = [
         "pedigree": "Cougar Mountain(IRE) - Siyabonga",
         "trainer": "S S Attaollahi",
         "jockey": "P Trevor",
-        "wt": "57.0",
+        "wt": "57",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -1201,7 +1201,7 @@ export const races: Race[] = [
         "last5": "6-6-9-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 28 Nov 26 BAN 1600M 0/9 beaten 0 at ? off 30, 55kg. 6 days out. Latest work 01 Dec BAN: Zenzele (Aliyar ) 1-21 600/41 Good jump",
+        "verdict": "Last: 28 Nov 26 BAN 1600M 0/9 beaten 0 at ? off 30, 55kg. 6 days out. Latest work 01 Dec BAN: Zenzele (Aliyar ) 1-21 1200 To 600 In 41 Good Jump.",
         "similar": "Nearest trip: 28 Nov 26 BAN 1600M Class 4, 0/9 beaten 0 vs ROYAL VANGUARD.",
         "form": [
           {
@@ -1257,8 +1257,8 @@ export const races: Race[] = [
           {
             "date": "01 Dec",
             "venue": "BAN",
-            "clock": "1200m gate practice (-9)",
-            "note": "Zenzele (Aliyar ) 1-21 600/41 Good jump"
+            "clock": "1200m gate practice inner sand (-9)",
+            "note": "Zenzele (Aliyar ) 1-21 1200 To 600 In 41 Good Jump."
           },
           {
             "date": "21 Nov",
@@ -1443,12 +1443,12 @@ export const races: Race[] = [
     "class": "Class 5 / Horses Rated 00 To 25 5 Years Old And Over",
     "dist": "1200m",
     "time": "02:30 PM",
-    "purse": "₹0",
+    "purse": "₹450000",
     "record": "30 Nov 2018 MAURITANIA 59.5 Kgs 1:09.94 Secs",
     "shape": "8-runner. Class 5 / Horses Rated 00 To 25 5 Years Old And Over",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. GLAZE (8) 2. DOUBLE SCOTCH (6) 3. JAILER (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win AMAZING STORM (4).",
-    "irPick": "unpublished",
+    "irPick": "1. GLAZE (8) 2. DOUBLE SCOTCH (6) 3. JAILER (1)",
     "ourPick": "AMAZING STORM (4)",
     "nap": false,
     "runners": [
@@ -1461,7 +1461,7 @@ export const races: Race[] = [
         "trainer": "G Sandhu",
         "jockey": "Laxman Singh",
         "wt": "62.5",
-        "al": "5.0",
+        "al": "5",
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "25 / 25",
@@ -1555,7 +1555,7 @@ export const races: Race[] = [
         "pedigree": "Speaking Of Which(IRE) - One Giant Leap(IRE)",
         "trainer": "K Pradeep Annaiah",
         "jockey": "A R Pradeep",
-        "wt": "62.0",
+        "wt": "62",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -1651,7 +1651,7 @@ export const races: Race[] = [
         "trainer": "Praveen Jesu",
         "jockey": "Vishal Shivhare",
         "wt": "61.5",
-        "al": "5.0",
+        "al": "5",
         "shoes": "A",
         "eq": "TS",
         "rtg": "25 / 23",
@@ -1745,7 +1745,7 @@ export const races: Race[] = [
         "pedigree": "Dreamfield(GB) - Millenium Glory",
         "trainer": "M Rajendra Singh",
         "jockey": "P P Dhebe",
-        "wt": "61.0",
+        "wt": "61",
         "al": "",
         "shoes": "A",
         "eq": "CNB-TS",
@@ -1753,7 +1753,7 @@ export const races: Race[] = [
         "last5": "11-10-7-11-4-.",
         "tissue": "17/8",
         "rank": 1,
-        "verdict": "Last: 08 Nov 26 BAN 1200M 4/8 beaten 6 at 12 off 24, 62kg. 26 days out. HCP 30. Latest work 01 Dec BAN: Amazing Storm (Ram Nandan Manjhi ) 45 Handy",
+        "verdict": "Last: 08 Nov 26 BAN 1200M 4/8 beaten 6 at 12 off 24, 62kg. 26 days out. HCP 30. Latest work 01 Dec BAN: Amazing Storm (Ram Nandan Manjhi ) 45 Handy.",
         "similar": "Nearest trip: 08 Nov 26 BAN 1200M Class 5, 4/8 beaten 6 vs ANZAC PARADE.",
         "form": [
           {
@@ -1810,7 +1810,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "600m outer sand (Even)",
-            "note": "Amazing Storm (Ram Nandan Manjhi ) 45 Handy"
+            "note": "Amazing Storm (Ram Nandan Manjhi ) 45 Handy."
           },
           {
             "date": "20 Oct",
@@ -1840,7 +1840,7 @@ export const races: Race[] = [
         "pedigree": "Declaration Of War(IRE) - Royal Princess",
         "trainer": "Kishan Thomas",
         "jockey": "M Prabhakaran",
-        "wt": "61.0",
+        "wt": "61",
         "al": "",
         "shoes": "A",
         "eq": "TS-BLK",
@@ -1943,7 +1943,7 @@ export const races: Race[] = [
         "last5": "2-2-2-2-3-.",
         "tissue": "13/4",
         "rank": 4,
-        "verdict": "Last: 16 Oct 26 MYS 1200M 3/12 beaten 2.5 at 10 off 19, 59.5kg. 49 days out. HCP 27. Latest work 01 Dec BAN: Double Scotch (V R Jagadeesh ) 1-14 600/44 Extended",
+        "verdict": "Last: 16 Oct 26 MYS 1200M 3/12 beaten 2.5 at 10 off 19, 59.5kg. 49 days out. HCP 27. Latest work 01 Dec BAN: Double Scotch (V R Jagadeesh ) 1-14 600 In 44 Extended.",
         "similar": "Nearest trip: 16 Oct 26 MYS 1200M Class 5, 3/12 beaten 2.5 vs LEGENDARY IMPACT.",
         "form": [
           {
@@ -2000,7 +2000,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1000m outer sand (-1)",
-            "note": "Double Scotch (V R Jagadeesh ) 1-14 600/44 Extended"
+            "note": "Double Scotch (V R Jagadeesh ) 1-14 600 In 44 Extended."
           },
           {
             "date": "10 Nov",
@@ -2209,12 +2209,12 @@ export const races: Race[] = [
     "class": "Class 2 / Horses Rated 60 To 85",
     "dist": "1200m",
     "time": "03:00 PM",
-    "purse": "₹0",
+    "purse": "₹700000",
     "record": "30 Nov 2018 MAURITANIA 59.5 Kgs 1:09.94 Secs",
     "shape": "7-runner. Class 2 / Horses Rated 60 To 85",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. IRON MIRAGE (2) 2. JERSEY KING (3) 3. PERFECT ATTITUDE (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win VALIANT STREAM (1).",
-    "irPick": "unpublished",
+    "irPick": "1. IRON MIRAGE (2) 2. JERSEY KING (3) 3. PERFECT ATTITUDE (4)",
     "ourPick": "VALIANT STREAM (1)",
     "nap": false,
     "runners": [
@@ -2226,7 +2226,7 @@ export const races: Race[] = [
         "pedigree": "Fiero(JPN) - Tigris",
         "trainer": "S S Attaollahi",
         "jockey": "Y S Srinath",
-        "wt": "60.0",
+        "wt": "60",
         "al": "",
         "shoes": "A",
         "eq": "TS-CNB",
@@ -2416,7 +2416,7 @@ export const races: Race[] = [
         "pedigree": "Surfrider(IRE) - Melinda",
         "trainer": "S Dominic",
         "jockey": "P Trevor",
-        "wt": "58.0",
+        "wt": "58",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -2511,7 +2511,7 @@ export const races: Race[] = [
         "pedigree": "Speaking Of Which(IRE) - Great Attitude",
         "trainer": "Arjun Mangalorkar",
         "jockey": "Antony Raj S",
-        "wt": "56.0",
+        "wt": "56",
         "al": "",
         "shoes": "A",
         "eq": "TS-CNB",
@@ -2519,7 +2519,7 @@ export const races: Race[] = [
         "last5": "6-7-1-2-1-.",
         "tissue": "9/2",
         "rank": 3,
-        "verdict": "Last: 31 Aug 26 HYD 1200M 1/8 beaten won at 6/10 off 65, 61kg. 95 days out. HCP 71. Latest work 01 Dec BAN: Perfect Attitude (Antony Raj ) 1-27.5 1000/1-9, 600/42 Impressed",
+        "verdict": "Last: 31 Aug 26 HYD 1200M 1/8 beaten won at 6/10 off 65, 61kg. 95 days out. HCP 71. Latest work 01 Dec BAN: Perfect Attitude (Antony Raj ) 1-27.5 1000 In 1-9 600 In 42 Impressed.",
         "similar": "Nearest trip: 31 Aug 26 HYD 1200M Class 3, 1/8 beaten 0 vs PERFECT ATTITUDE.",
         "form": [
           {
@@ -2576,7 +2576,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1200m outer sand (-2)",
-            "note": "Perfect Attitude (Antony Raj ) 1-27.5 1000/1-9, 600/42 Impressed"
+            "note": "Perfect Attitude (Antony Raj ) 1-27.5 1000 In 1-9 600 In 42 Impressed."
           },
           {
             "date": "25 Nov",
@@ -2790,7 +2790,7 @@ export const races: Race[] = [
         "pedigree": "Sanus Per Aquam(IRE) - Schiavone",
         "trainer": "Satish Narredu",
         "jockey": "P P Dhebe",
-        "wt": "52.0",
+        "wt": "52",
         "al": "",
         "shoes": "A",
         "eq": "TS-HB",
@@ -2798,7 +2798,7 @@ export const races: Race[] = [
         "last5": "1-4-1-2-2-.",
         "tissue": "191/10",
         "rank": 5,
-        "verdict": "Last: 24 Oct 26 MYS 1400M 2/16 beaten 5 at 18/10 off 59, 59.5kg. 41 days out. HCP 58. Latest work 01 Dec BAN: Shining Ways (Suraj Narredu ) 1-6 600/38 Worked well",
+        "verdict": "Last: 24 Oct 26 MYS 1400M 2/16 beaten 5 at 18/10 off 59, 59.5kg. 41 days out. HCP 58. Latest work 01 Dec BAN: Shining Ways (Suraj Narredu ) 1-6 600 In 38 Worked Well.",
         "similar": "Nearest trip: 24 Oct 26 MYS 1400M Class 3, 2/16 beaten 5 vs REFINED AGGRESSION.",
         "form": [
           {
@@ -2855,7 +2855,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1000m inner sand (-9)",
-            "note": "Shining Ways (Suraj Narredu ) 1-6 600/38 Worked well"
+            "note": "Shining Ways (Suraj Narredu ) 1-6 600 In 38 Worked Well."
           },
           {
             "date": "20 Oct",
@@ -2886,12 +2886,12 @@ export const races: Race[] = [
     "class": "Class 3 / Horses Rated 40 To 65",
     "dist": "1800m",
     "time": "03:30 PM",
-    "purse": "₹0",
+    "purse": "₹630000",
     "record": "23 Jun 2018 SALAZAAR 58 Kgs 1:48.40 Secs",
     "shape": "3-runner. Class 3 / Horses Rated 40 To 65",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MOON STAR (2) 2. MAGNUS (1) 3. BADSHAAH (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win MAGNUS (1).",
-    "irPick": "unpublished",
+    "irPick": "1. MOON STAR (2) 2. MAGNUS (1) 3. BADSHAAH (3)",
     "ourPick": "MAGNUS (1)",
     "nap": false,
     "runners": [
@@ -2903,7 +2903,7 @@ export const races: Race[] = [
         "pedigree": "Speaking Of Which(IRE) - Star Nijinsky",
         "trainer": "Faraz Arshad",
         "jockey": "Antony Raj S",
-        "wt": "60.0",
+        "wt": "60",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -2911,7 +2911,7 @@ export const races: Race[] = [
         "last5": "6-5-7-4-3-.",
         "tissue": "4/5",
         "rank": 1,
-        "verdict": "Last: 25 Oct 26 MYS 1800M 3/8 beaten 10.75 at 15 off 58, 59kg. 40 days out. HCP 38. Latest work 01 Dec BAN: Magnus (Rayan Ahmed), Southern Force (Tousif Khan ), 1-12.5 600/45.5 Former pushed and finished 8 lengths ahead",
+        "verdict": "Last: 25 Oct 26 MYS 1800M 3/8 beaten 10.75 at 15 off 58, 59kg. 40 days out. HCP 38. Latest work 01 Dec BAN: Magnus (Rayan Ahmed), Southern Force (Tousif Khan ), 1-12.5 600 In 45.5 Former Pushed And Finished 8 Lengths Ahead.",
         "similar": "Nearest trip: 25 Oct 26 MYS 1800M Class 3, 3/8 beaten 10.75 vs MAANA.",
         "form": [
           {
@@ -2968,7 +2968,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1000m outer sand (-2)",
-            "note": "Magnus (Rayan Ahmed), Southern Force (Tousif Khan ), 1-12.5 600/45.5 Former pushed and finished 8 lengths ahead"
+            "note": "Magnus (Rayan Ahmed), Southern Force (Tousif Khan ), 1-12.5 600 In 45.5 Former Pushed And Finished 8 Lengths Ahead."
           },
           {
             "date": "26 Nov",
@@ -3093,8 +3093,8 @@ export const races: Race[] = [
         "pedigree": "Phoenix Tower(USA) - My Meltemi(IRE)",
         "trainer": "K Pradeep Annaiah",
         "jockey": "Vishal Shivhare",
-        "wt": "56.0",
-        "al": "5.0",
+        "wt": "56",
+        "al": "5",
         "shoes": "A",
         "eq": "TS",
         "rtg": "53 / 51",
@@ -3186,15 +3186,15 @@ export const races: Race[] = [
     "no": 6,
     "official": 43,
     "name": "The Ashoka Chakra Cup",
-    "class": "For Horses / 3 Years Old And Over",
+    "class": "For Horses / 3 Years Old And Over (No allowance can be claimed)",
     "dist": "1600m",
     "time": "04:00 PM",
-    "purse": "₹0",
+    "purse": "₹1048000",
     "record": "01 Jan 1989 DIVINE LIGHT 59 Kgs 1:34.09 Secs",
-    "shape": "5-runner. For Horses / 3 Years Old And Over",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "shape": "5-runner. For Horses / 3 Years Old And Over (No allowance can be claimed)",
+    "similarRace": "IndiaRace: 1. MAYNE MAGIC (3) 2. MIRACLE STAR (2) 3. EMPHATIC (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win FREDERIKA (1).",
-    "irPick": "unpublished",
+    "irPick": "1. MAYNE MAGIC (3) 2. MIRACLE STAR (2) 3. EMPHATIC (4)",
     "ourPick": "FREDERIKA (1)",
     "nap": true,
     "runners": [
@@ -3206,7 +3206,7 @@ export const races: Race[] = [
         "pedigree": "Fiero(JPN) - Little Treasure(FR)",
         "trainer": "K Pradeep Annaiah",
         "jockey": "P Trevor",
-        "wt": "60.0",
+        "wt": "60",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -3301,7 +3301,7 @@ export const races: Race[] = [
         "pedigree": "Excellent Art(GB) - Romantic Star",
         "trainer": "James Mckeown",
         "jockey": "Suraj Narredu",
-        "wt": "60.0",
+        "wt": "60",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -3491,7 +3491,7 @@ export const races: Race[] = [
         "pedigree": "Excellent Art(GB) - Klipspringer",
         "trainer": "James Mckeown",
         "jockey": "Akshay Kumar",
-        "wt": "57.0",
+        "wt": "57",
         "al": "",
         "shoes": "A",
         "eq": "",
@@ -3682,12 +3682,12 @@ export const races: Race[] = [
     "class": "Class 4 / Horses Rated 20 To 45 4 Years Old And Over",
     "dist": "1600m",
     "time": "04:30 PM",
-    "purse": "₹0",
+    "purse": "₹510000",
     "record": "01 Jan 1989 DIVINE LIGHT 59 Kgs 1:34.09 Secs",
     "shape": "8-runner. Class 4 / Horses Rated 20 To 45 4 Years Old And Over",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. REGAL ARISTOCRACY (1) 2. MANDATE (2) 3. ROSALINE (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win MANDATE (2).",
-    "irPick": "unpublished",
+    "irPick": "1. REGAL ARISTOCRACY (1) 2. MANDATE (2) 3. ROSALINE (5)",
     "ourPick": "MANDATE (2)",
     "nap": false,
     "runners": [
@@ -3699,7 +3699,7 @@ export const races: Race[] = [
         "pedigree": "Western Aristocrat(USA) - Naralina(FR)",
         "trainer": "James Mckeown",
         "jockey": "Suraj Narredu",
-        "wt": "62.0",
+        "wt": "62",
         "al": "",
         "shoes": "A",
         "eq": "TS-CNB",
@@ -3794,7 +3794,7 @@ export const races: Race[] = [
         "pedigree": "Deauville(IRE) - Manifold",
         "trainer": "Arjun Mangalorkar",
         "jockey": "Aleemuddin",
-        "wt": "61.0",
+        "wt": "61",
         "al": "1.5",
         "shoes": "A",
         "eq": "TS-CNB",
@@ -3889,7 +3889,7 @@ export const races: Race[] = [
         "pedigree": "Kingda Ka(AUS) - Nicollini",
         "trainer": "Faraz Arshad",
         "jockey": "A Ashhad Asbar",
-        "wt": "60.0",
+        "wt": "60",
         "al": "",
         "shoes": "A",
         "eq": "TS- CNB",
@@ -3897,7 +3897,7 @@ export const races: Race[] = [
         "last5": "9-3-4-3-1-.",
         "tissue": "12/5",
         "rank": 2,
-        "verdict": "Last: 15 Oct 26 MYS 2000M 1/12 beaten won at 9/10 off 29, 57kg. 50 days out. HCP 40. Latest work 01 Dec BAN: Renoir (Rayan Ahmed ) 1-15 600/43 Extended",
+        "verdict": "Last: 15 Oct 26 MYS 2000M 1/12 beaten won at 9/10 off 29, 57kg. 50 days out. HCP 40. Latest work 01 Dec BAN: Renoir (Rayan Ahmed ) 1-15 600 In 43 Extended.",
         "similar": "Nearest trip: 21 Jan 26 MUM 1600M Class 4, 3/11 beaten 0 vs MARIUS.",
         "form": [
           {
@@ -3954,7 +3954,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1000m outer sand (Even)",
-            "note": "Renoir (Rayan Ahmed ) 1-15 600/43 Extended"
+            "note": "Renoir (Rayan Ahmed ) 1-15 600 In 43 Extended."
           },
           {
             "date": "26 Nov",
@@ -3992,7 +3992,7 @@ export const races: Race[] = [
         "last5": "7-2-3-8-6-.",
         "tissue": "37/5",
         "rank": 3,
-        "verdict": "Last: 13 Nov 26 BAN 1400M 6/10 beaten 6.25 at 6 off 37, 58.5kg. 21 days out. HCP 31. Latest work 01 Dec BAN: Stentorian (Md Tahlib ) 1-8 600/40 Stretched out well",
+        "verdict": "Last: 13 Nov 26 BAN 1400M 6/10 beaten 6.25 at 6 off 37, 58.5kg. 21 days out. HCP 31. Latest work 01 Dec BAN: Stentorian (Md Tahlib ) 1-8 600 In 40 Stretched Out Well.",
         "similar": "Nearest trip: 13 Nov 26 BAN 1400M Class 4, 6/10 beaten 6.25 vs SCARLETTE LADY.",
         "form": [
           {
@@ -4049,7 +4049,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1000m inner sand (-7)",
-            "note": "Stentorian (Md Tahlib ) 1-8 600/40 Stretched out well"
+            "note": "Stentorian (Md Tahlib ) 1-8 600 In 40 Stretched Out Well."
           },
           {
             "date": "10 Nov",
@@ -4269,7 +4269,7 @@ export const races: Race[] = [
         "pedigree": "Tenth Star(IRE) - Admiration",
         "trainer": "K Pradeep Annaiah",
         "jockey": "R N Darshan",
-        "wt": "54.0",
+        "wt": "54",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -4364,7 +4364,7 @@ export const races: Race[] = [
         "pedigree": "Whatsthescript(IRE) - Scarlette",
         "trainer": "G Y Rajesh Babu",
         "jockey": "M Rajesh Kumar",
-        "wt": "54.0",
+        "wt": "54",
         "al": "",
         "shoes": "A",
         "eq": "TS-BLK",
@@ -4460,12 +4460,12 @@ export const races: Race[] = [
     "class": "Class 4 / Horses Rated 20 To 45",
     "dist": "1400m",
     "time": "05:00 PM",
-    "purse": "₹0",
+    "purse": "₹510000",
     "record": "12 Jul 2026 MONEY BAGS 52 Kgs 1:22.36 Secs",
     "shape": "12-runner. Class 4 / Horses Rated 20 To 45",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. REGAL BEAUTY (4) 2. SCENT OF RAIN (7) 3. MAGESTIC PERSONA (6). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win YOUREFORFAME (1).",
-    "irPick": "unpublished",
+    "irPick": "1. REGAL BEAUTY (4) 2. SCENT OF RAIN (7) 3. MAGESTIC PERSONA (6)",
     "ourPick": "YOUREFORFAME (1)",
     "nap": false,
     "runners": [
@@ -4477,7 +4477,7 @@ export const races: Race[] = [
         "pedigree": "Ampere(FR) - Alexandra Pearl(USA)",
         "trainer": "V Lokanath",
         "jockey": "R Robert",
-        "wt": "60.0",
+        "wt": "60",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -4554,7 +4554,7 @@ export const races: Race[] = [
         "pedigree": "Win Legend(JPN) - Fashion High",
         "trainer": "V Lokanath",
         "jockey": "A Ashhad Asbar",
-        "wt": "60.0",
+        "wt": "60",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -4714,7 +4714,7 @@ export const races: Race[] = [
         "pedigree": "Fiero(JPN) - Belgravia",
         "trainer": "Darius Byramji",
         "jockey": "Aleemuddin",
-        "wt": "59.0",
+        "wt": "59",
         "al": "1.5",
         "shoes": "A",
         "eq": "TS",
@@ -4809,7 +4809,7 @@ export const races: Race[] = [
         "pedigree": "Sanus Per Aquam(IRE) - Aprillia",
         "trainer": "M Rajendra Singh",
         "jockey": "P P Dhebe",
-        "wt": "59.0",
+        "wt": "59",
         "al": "",
         "shoes": "A",
         "eq": "TS",
@@ -4817,7 +4817,7 @@ export const races: Race[] = [
         "last5": "1-6-5-8-13-.",
         "tissue": "24/1",
         "rank": 10,
-        "verdict": "Last: 24 Oct 26 MYS 1600M 13/16 beaten 16.75 at 20 off 40, 60kg. 41 days out. HCP 9. Latest work 01 Dec BAN: Versace (Ram Nandan Manjhi ) 1-15 600/43.5 Pushed",
+        "verdict": "Last: 24 Oct 26 MYS 1600M 13/16 beaten 16.75 at 20 off 40, 60kg. 41 days out. HCP 9. Latest work 01 Dec BAN: Versace (Ram Nandan Manjhi ) 1-15 600 In 43.5 Pushed.",
         "similar": "Nearest trip: 24 Oct 26 MYS 1600M Class 4, 13/16 beaten 16.75 vs DESERT SHIELD.",
         "form": [
           {
@@ -4874,7 +4874,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1000m outer sand (Even)",
-            "note": "Versace (Ram Nandan Manjhi ) 1-15 600/43.5 Pushed"
+            "note": "Versace (Ram Nandan Manjhi ) 1-15 600 In 43.5 Pushed."
           },
           {
             "date": "28 Nov",
@@ -5083,7 +5083,7 @@ export const races: Race[] = [
         "trainer": "Sharat Kumar",
         "jockey": "Ganesh Shingade",
         "wt": "54.5",
-        "al": "5.0",
+        "al": "5",
         "shoes": "A",
         "eq": "TS-BLK",
         "rtg": "29 / 29",
@@ -5262,7 +5262,7 @@ export const races: Race[] = [
         "last5": "4-4-6-3-3-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 13 Nov 26 BAN 1200M 3/11 beaten 6 at 12 off 27, 53.5kg. 21 days out. HCP 12. Latest work 01 Dec BAN: Bellucci (Arvind Kumar N ) 1-29.5 1000/1-15, 600/45 Freely",
+        "verdict": "Last: 13 Nov 26 BAN 1200M 3/11 beaten 6 at 12 off 27, 53.5kg. 21 days out. HCP 12. Latest work 01 Dec BAN: Bellucci (Arvind Kumar N ) 1-29.5 1000 In 1-15 600 In 45 Freely.",
         "similar": "Nearest trip: 13 Nov 26 BAN 1200M Class 4, 3/11 beaten 6 vs BORN TO RISE.",
         "form": [
           {
@@ -5319,7 +5319,7 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1200m outer sand (+0)",
-            "note": "Bellucci (Arvind Kumar N ) 1-29.5 1000/1-15, 600/45 Freely"
+            "note": "Bellucci (Arvind Kumar N ) 1-29.5 1000 In 1-15 600 In 45 Freely."
           },
           {
             "date": "25 Nov",
@@ -5349,7 +5349,7 @@ export const races: Race[] = [
         "pedigree": "Shifting Power(GB) - Castaway",
         "trainer": "S Dominic",
         "jockey": "Bharat Mal",
-        "wt": "52.0",
+        "wt": "52",
         "al": "",
         "shoes": "A",
         "eq": "BB",
@@ -5444,7 +5444,7 @@ export const races: Race[] = [
         "pedigree": "Leitir Mor(IRE) - Stagehand(GB)",
         "trainer": "Faraz Arshad",
         "jockey": "R Rayan Ahmed",
-        "wt": "51.0",
+        "wt": "51",
         "al": "",
         "shoes": "A",
         "eq": "TS-HOOD",
@@ -5602,7 +5602,7 @@ export const SHEET: SheetMeeting = {
           "jockey": "Laxman Singh",
           "age": "7y b m",
           "wt": 60,
-          "al": "5.0",
+          "al": "5",
           "bnc": 18,
           "rtgCh": 8,
           "l2": {
@@ -6468,7 +6468,7 @@ export const SHEET: SheetMeeting = {
           "jockey": "Laxman Singh",
           "age": "5y b g",
           "wt": 62.5,
-          "al": "5.0",
+          "al": "5",
           "bnc": 25,
           "rtgCh": 0,
           "l2": {
@@ -6570,7 +6570,7 @@ export const SHEET: SheetMeeting = {
           "jockey": "Vishal Shivhare",
           "age": "8y b g",
           "wt": 61.5,
-          "al": "5.0",
+          "al": "5",
           "bnc": 23,
           "rtgCh": -2,
           "l2": {
@@ -7409,7 +7409,7 @@ export const SHEET: SheetMeeting = {
           "jockey": "Vishal Shivhare",
           "age": "8y dkb g",
           "wt": 56,
-          "al": "5.0",
+          "al": "5",
           "bnc": 51,
           "rtgCh": -2,
           "l2": {
@@ -7475,7 +7475,7 @@ export const SHEET: SheetMeeting = {
       "no": 6,
       "official": 43,
       "name": "The Ashoka Chakra Cup",
-      "class": "For Horses / 3 Years Old And Over",
+      "class": "For Horses / 3 Years Old And Over (No allowance can be claimed)",
       "dist": "1600m",
       "distM": 1600,
       "time": "04:00 PM",
@@ -8586,7 +8586,7 @@ export const SHEET: SheetMeeting = {
           "jockey": "Ganesh Shingade",
           "age": "5y b g",
           "wt": 54.5,
-          "al": "5.0",
+          "al": "5",
           "bnc": 29,
           "rtgCh": 0,
           "l2": {
