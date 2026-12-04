@@ -55,6 +55,8 @@ import { MEETING as hyd20261130Meta, races as hyd20261130Races, SHEET as hyd2026
 import { MEETING as mys20261202Meta, races as mys20261202Races, SHEET as mys20261202Sheet, NIGHT as mys20261202Night } from "./mys_2026_12_02.ts";
 import { MEETING as ban20261204Meta, races as ban20261204Races, SHEET as ban20261204Sheet, NIGHT as ban20261204Night } from "./ban_2026_12_04.ts";
 import { MEETING as kol20261205Meta, races as kol20261205Races, SHEET as kol20261205Sheet, NIGHT as kol20261205Night } from "./kol_2026_12_05.ts";
+import { MEETING as hyd20261206Meta, races as hyd20261206Races, SHEET as hyd20261206Sheet, NIGHT as hyd20261206Night } from "./hyd_2026_12_06.ts";
+import { MEETING as mum20261206Meta, races as mum20261206Races, SHEET as mum20261206Sheet, NIGHT as mum20261206Night } from "./mum_2026_12_06.ts";
 
 export const GENERATED_MEETINGS = [
   {
@@ -940,5 +942,39 @@ export const GENERATED_MEETINGS = [
     resultSource: "",
     swim: [] as SwimEntry[],
     night: kol20261205Night ?? undefined,
+  },
+  {
+    id: "hyd-2026-12-06",
+    date: "2026-12-06",
+    dateTab: dateTab("2026-12-06"),
+    center: "hyd",
+    centerLabel: labelForCenter("hyd"),
+    short: "HYD",
+    hasNight: Boolean(hyd20261206Night),
+    extraCopy: false,
+    meta: hyd20261206Meta,
+    races: hyd20261206Races as unknown as Race[],
+    sheet: hyd20261206Sheet as unknown as SheetMeeting,
+    results: [] as RaceResult[],
+    resultSource: "",
+    swim: [] as SwimEntry[],
+    night: hyd20261206Night ?? undefined,
+  },
+  {
+    id: "mum-2026-12-06",
+    date: "2026-12-06",
+    dateTab: dateTab("2026-12-06"),
+    center: "mum",
+    centerLabel: labelForCenter("mum"),
+    short: "MUM",
+    hasNight: Boolean(mum20261206Night),
+    extraCopy: false,
+    meta: mum20261206Meta,
+    races: mum20261206Races as unknown as Race[],
+    sheet: mum20261206Sheet as unknown as SheetMeeting,
+    results: [] as RaceResult[],
+    resultSource: "",
+    swim: [] as SwimEntry[],
+    night: mum20261206Night ?? undefined,
   }
 ];
