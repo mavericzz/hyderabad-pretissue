@@ -57,6 +57,7 @@ import { MEETING as ban20261204Meta, races as ban20261204Races, SHEET as ban2026
 import { MEETING as kol20261205Meta, races as kol20261205Races, SHEET as kol20261205Sheet, NIGHT as kol20261205Night } from "./kol_2026_12_05.ts";
 import { MEETING as hyd20261206Meta, races as hyd20261206Races, SHEET as hyd20261206Sheet, NIGHT as hyd20261206Night } from "./hyd_2026_12_06.ts";
 import { MEETING as mum20261206Meta, races as mum20261206Races, SHEET as mum20261206Sheet, NIGHT as mum20261206Night } from "./mum_2026_12_06.ts";
+import { MEETING as hyd20261207Meta, races as hyd20261207Races, SHEET as hyd20261207Sheet, NIGHT as hyd20261207Night } from "./hyd_2026_12_07.ts";
 
 export const GENERATED_MEETINGS = [
   {
@@ -976,5 +977,22 @@ export const GENERATED_MEETINGS = [
     resultSource: "",
     swim: [] as SwimEntry[],
     night: mum20261206Night ?? undefined,
+  },
+  {
+    id: "hyd-2026-12-07",
+    date: "2026-12-07",
+    dateTab: dateTab("2026-12-07"),
+    center: "hyd",
+    centerLabel: labelForCenter("hyd"),
+    short: "HYD",
+    hasNight: Boolean(hyd20261207Night),
+    extraCopy: false,
+    meta: hyd20261207Meta,
+    races: hyd20261207Races as unknown as Race[],
+    sheet: hyd20261207Sheet as unknown as SheetMeeting,
+    results: [] as RaceResult[],
+    resultSource: "",
+    swim: [] as SwimEntry[],
+    night: hyd20261207Night ?? undefined,
   }
 ];

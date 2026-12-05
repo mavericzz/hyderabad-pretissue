@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 5,
   "nextBest": "EARTH",
   "longshot": "ASHWA VEERAM",
-  "irDayBest": "unpublished",
+  "irDayBest": "BUCKINGHAM 2 (5)",
   "feature": "The Splendid Role Plate"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "15 Mar 2026 ZUCCARO 53.5 Kgs 1:33.96 Secs",
     "shape": "6-runner. Class 5 / Horses Rated 1 to 26",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MARATHA ADMIRAL (1) 2. OKINAYUME (4) 3. DEAVLINE (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win LUMINOSITY (3).",
-    "irPick": "unpublished",
+    "irPick": "1. MARATHA ADMIRAL (1) 2. OKINAYUME (4) 3. DEAVLINE (2)",
     "ourPick": "LUMINOSITY (3)",
     "nap": false,
     "runners": [
@@ -590,9 +590,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "15 Mar 2026 ZUCCARO 53.5 Kgs 1:33.96 Secs",
     "shape": "6-runner. Class 3 / Horses Rated 40 to 66 (20 to 39 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. BUCKINGHAM (5) 2. DIEGO GARCIA (4) 3. DEDICATION (6). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win DIEGO GARCIA (4).",
-    "irPick": "unpublished",
+    "irPick": "1. BUCKINGHAM (5) 2. DIEGO GARCIA (4) 3. DEDICATION (6)",
     "ourPick": "DIEGO GARCIA (4)",
     "nap": false,
     "runners": [
@@ -1178,9 +1178,9 @@ export const races: Race[] = [
     "purse": "₹750000",
     "record": "14 Mar 2021 MIRACLE 54.5 Kgs 1:23.15 Secs",
     "shape": "6-runner. Class 2 / Horses Rated 60 to 86 (40 to 59 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. JAANDAAR (1) 2. MINARI (5) 3. BISHOP (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win EARTH (4).",
-    "irPick": "unpublished",
+    "irPick": "1. JAANDAAR (1) 2. MINARI (5) 3. BISHOP (2)",
     "ourPick": "EARTH (4)",
     "nap": false,
     "runners": [
@@ -1748,9 +1748,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "17 Dec 2023 MARKET KING 58.5 Kgs 1:08.65 Secs",
     "shape": "6-runner. Class 3 / Horses Rated 40 to 66 (20 to 39 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. INVICTOR (3) 2. WIND DANCER (1) 3. AZAADI (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win AMERICAN EAGLE (2).",
-    "irPick": "unpublished",
+    "irPick": "1. INVICTOR (3) 2. WIND DANCER (1) 3. AZAADI (5)",
     "ourPick": "AMERICAN EAGLE (2)",
     "nap": false,
     "runners": [
@@ -1768,8 +1768,8 @@ export const races: Race[] = [
         "eq": "TS-HOOD",
         "rtg": "61 / 59",
         "last5": "2-5-1-3-4-.",
-        "tissue": "85/8",
-        "rank": 5,
+        "tissue": "51/5",
+        "rank": 4,
         "verdict": "Last: 31 Oct 26 PUN 1200M 4/6 beaten 5.5 at 9 off 61, 49.5kg. 36 days out. HCP 39. Latest work 23 Nov PUN: Little John (J.Chinoy), Wind Dancer (N.Bhosale), 1-06 800/52, 600/39 Pair moved together",
         "similar": "Nearest trip: 31 Oct 26 PUN 1200M Class 2, 4/6 beaten 5.5 vs DARCY.",
         "form": [
@@ -1863,7 +1863,7 @@ export const races: Race[] = [
         "eq": "TS",
         "rtg": "55 / 53",
         "last5": "2-1-13-6-6-.",
-        "tissue": "9/8",
+        "tissue": "1/1",
         "rank": 1,
         "verdict": "Last: 05 Nov 26 PUN 1000M 6/8 beaten 3.5 at 13/4 off 55, 57.5kg. 31 days out. 1.5kg claim. HCP 56. Latest work 30 Oct PUN: American Eagle (Mosin), Remy Red (Aditya), 52 600 In 39 Former finished 2ls ahead.",
         "similar": "Nearest trip: 05 Nov 26 PUN 1000M Class 3, 6/8 beaten 3.5 vs STARIA.",
@@ -1958,7 +1958,7 @@ export const races: Race[] = [
         "eq": "TS-CNB",
         "rtg": "50 / 50",
         "last5": "1-4-3-5-2-.",
-        "tissue": "33/10",
+        "tissue": "25/8",
         "rank": 3,
         "verdict": "Last: 13 Sep 26 PUN 1200M 2/11 beaten 1.75 at 17/10 off 50, 56kg. 84 days out. HCP 49. Latest work 12 Nov PUN: Invictor (Nazil) 50 600 In 38 Moved well.",
         "similar": "Nearest trip: 13 Sep 26 PUN 1200M For Horses, 2/11 beaten 1.75 vs ZAYYAN.",
@@ -2053,8 +2053,8 @@ export const races: Race[] = [
         "eq": "TS",
         "rtg": "50 / 48",
         "last5": "2-2-8-6-7-.",
-        "tissue": "131/8",
-        "rank": 6,
+        "tissue": "157/10",
+        "rank": 5,
         "verdict": "Last: 29 Aug 26 PUN 1000M 7/8 beaten 9.75 at 20 off 50, 55.5kg. 99 days out. HCP 35. Latest work 21 Nov PUN: Eastern Monarch (V.Walkar) 54 600/40 Easy",
         "similar": "Nearest trip: 29 Aug 26 PUN 1000M Class 3, 7/8 beaten 9.75 vs DARCY.",
         "form": [
@@ -2148,7 +2148,7 @@ export const races: Race[] = [
         "eq": "TS-CNB",
         "rtg": "42 / 43",
         "last5": "7-1-4-4-2-.",
-        "tissue": "23/8",
+        "tissue": "27/10",
         "rank": 2,
         "verdict": "Last: 31 Oct 26 PUN 1200M 2/10 beaten 0 at 17/10 off 41, 59.5kg. 36 days out. HCP 50. Latest work 04 Dec MUM: Azaadi (Kaviraj) 56 600/40 Handy",
         "similar": "Nearest trip: 31 Oct 26 PUN 1200M Class 4, 2/10 beaten 0 vs APPALACHIAN.",
@@ -2236,16 +2236,16 @@ export const races: Race[] = [
         "age": "3y gr f",
         "pedigree": "Ardad(IRE) - Moon Song(GB)",
         "trainer": "P Shroff",
-        "jockey": "S Siddharth",
+        "jockey": "Withdrawn",
         "wt": "49.5",
-        "al": "3.5",
+        "al": "",
         "shoes": "A",
         "eq": "",
         "rtg": "0 / 40",
         "last5": "1-2-.",
-        "tissue": "19/2",
-        "rank": 4,
-        "verdict": "Last: 01 Jan 26 KOL 1200M 2/5 beaten 0.5 at 13/20 off ?, 57kg. 339 days out. 3.5kg claim. HCP 40. Latest work 03 Dec MUM: Cosmology (Siddharth), Valle'e Dela Loire (Neeraj), 1-07 800/52, 600/39 Former moved well",
+        "tissue": "155/8",
+        "rank": 6,
+        "verdict": "Last: 01 Jan 26 KOL 1200M 2/5 beaten 0.5 at 13/20 off ?, 57kg. 339 days out. HCP 33. Latest work 03 Dec MUM: Cosmology (Siddharth), Valle'e Dela Loire (Neeraj), 1-07 800/52, 600/39 Former moved well",
         "similar": "Nearest trip: 01 Jan 26 KOL 1200M For Horses, 2/5 beaten 0.5 vs LUTHER.",
         "form": [
           {
@@ -2312,9 +2312,9 @@ export const races: Race[] = [
     "purse": "₹1000000",
     "record": "17 Dec 2023 MARKET KING 58.5 Kgs 1:08.65 Secs",
     "shape": "8-runner. Class 1 / Horses Rated 80 and upward (60 to 79 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. FOURTH WING (5) 2. ASHWA VEERAM (4) 3. MARKET KING (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win WESTERN STAR (3).",
-    "irPick": "unpublished",
+    "irPick": "1. FOURTH WING (5) 2. ASHWA VEERAM (4) 3. MARKET KING (1)",
     "ourPick": "WESTERN STAR (3)",
     "nap": true,
     "runners": [
@@ -3084,9 +3084,9 @@ export const races: Race[] = [
     "purse": "₹550000",
     "record": "14 Mar 2021 MIRACLE 54.5 Kgs 1:23.15 Secs",
     "shape": "10-runner. Class 4 / Horses Rated 20 to 46 (0 to 19 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. ASTERION (1) 2. DAVID (9) 3. CHERUBINE (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win BOHEMIAN RHAPSODY (2).",
-    "irPick": "unpublished",
+    "irPick": "1. ASTERION (1) 2. DAVID (9) 3. CHERUBINE (5)",
     "ourPick": "BOHEMIAN RHAPSODY (2)",
     "nap": false,
     "runners": [
@@ -3967,9 +3967,9 @@ export const races: Race[] = [
     "purse": "₹1200000",
     "record": "17 Dec 2023 MARKET KING 58.5 Kgs 1:08.65 Secs",
     "shape": "11-runner. Maiden / For Horses 3 years old only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MYSTICA (3) 2. CHILTON LODGE (1) 3. PRIORITY ROAD (8). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win MYSTICA (3).",
-    "irPick": "unpublished",
+    "irPick": "1. MYSTICA (3) 2. CHILTON LODGE (1) 3. PRIORITY ROAD (8)",
     "ourPick": "MYSTICA (3)",
     "nap": false,
     "runners": [
@@ -4792,7 +4792,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 52.5
           },
-          "nty": null,
+          "nty": 1.6,
           "open": null,
           "tissue": "12/5",
           "rank": 2,
@@ -4843,7 +4843,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 54.5
           },
-          "nty": null,
+          "nty": 8,
           "open": null,
           "tissue": "24/1",
           "rank": 6,
@@ -4894,7 +4894,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 55.5
           },
-          "nty": null,
+          "nty": 6,
           "open": null,
           "tissue": "3/2",
           "rank": 1,
@@ -4945,7 +4945,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 57
           },
-          "nty": null,
+          "nty": 1.2,
           "open": null,
           "tissue": "11/4",
           "rank": 3,
@@ -4996,7 +4996,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 56.5
           },
-          "nty": null,
+          "nty": 4.5,
           "open": null,
           "tissue": "24/1",
           "rank": 5,
@@ -5047,7 +5047,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 52
           },
-          "nty": null,
+          "nty": 6,
           "open": null,
           "tissue": "18/5",
           "rank": 4,
@@ -5237,7 +5237,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 3",
             "wt": 55.5
           },
-          "nty": null,
+          "nty": 7,
           "open": null,
           "tissue": "95/8",
           "rank": 5,
@@ -5288,7 +5288,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 3",
             "wt": 53.5
           },
-          "nty": null,
+          "nty": 3,
           "open": null,
           "tissue": "3/5",
           "rank": 1,
@@ -5339,7 +5339,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Term Race",
             "wt": 54
           },
-          "nty": null,
+          "nty": 0.7,
           "open": null,
           "tissue": "24/1",
           "rank": 6,
@@ -5390,7 +5390,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 3",
             "wt": 55
           },
-          "nty": null,
+          "nty": 3.5,
           "open": null,
           "tissue": "24/5",
           "rank": 3,
@@ -5478,7 +5478,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Term Race",
             "wt": 56
           },
-          "nty": null,
+          "nty": 0.2,
           "open": null,
           "tissue": "9/4",
           "rank": 3,
@@ -5529,7 +5529,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 2",
             "wt": 59
           },
-          "nty": null,
+          "nty": 8,
           "open": null,
           "tissue": "13/8",
           "rank": 2,
@@ -5631,7 +5631,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 2",
             "wt": 57.5
           },
-          "nty": null,
+          "nty": 8,
           "open": null,
           "tissue": "7/5",
           "rank": 1,
@@ -5682,7 +5682,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 3",
             "wt": 56
           },
-          "nty": null,
+          "nty": 4.5,
           "open": null,
           "tissue": "37/2",
           "rank": 4,
@@ -5821,10 +5821,10 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 2",
             "wt": 49.5
           },
-          "nty": null,
+          "nty": 3.5,
           "open": null,
-          "tissue": "85/8",
-          "rank": 5,
+          "tissue": "51/5",
+          "rank": 4,
           "speed": 11.72,
           "track": 70,
           "distDelta": 0,
@@ -5874,7 +5874,7 @@ export const SHEET: SheetMeeting = {
           },
           "nty": null,
           "open": null,
-          "tissue": "9/8",
+          "tissue": "1/1",
           "rank": 1,
           "speed": 11.82,
           "track": 70,
@@ -5923,9 +5923,9 @@ export const SHEET: SheetMeeting = {
             "cls": "For Horses",
             "wt": 56
           },
-          "nty": null,
+          "nty": 1.2,
           "open": null,
-          "tissue": "33/10",
+          "tissue": "25/8",
           "rank": 3,
           "speed": 11.51,
           "track": 70,
@@ -5976,8 +5976,8 @@ export const SHEET: SheetMeeting = {
           },
           "nty": null,
           "open": null,
-          "tissue": "131/8",
-          "rank": 6,
+          "tissue": "157/10",
+          "rank": 5,
           "speed": 12.15,
           "track": 70,
           "distDelta": -200,
@@ -6025,9 +6025,9 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 59.5
           },
-          "nty": null,
+          "nty": 2.75,
           "open": null,
-          "tissue": "23/8",
+          "tissue": "27/10",
           "rank": 2,
           "speed": 11.56,
           "track": 70,
@@ -6046,10 +6046,10 @@ export const SHEET: SheetMeeting = {
           "name": "COSMOLOGY",
           "filly": true,
           "trainer": "P Shroff",
-          "jockey": "S Siddharth",
+          "jockey": "Withdrawn",
           "age": "3y gr f",
           "wt": 49.5,
-          "al": "3.5",
+          "al": "",
           "bnc": 40,
           "rtgCh": null,
           "l2": {
@@ -6078,18 +6078,18 @@ export const SHEET: SheetMeeting = {
           },
           "nty": null,
           "open": null,
-          "tissue": "19/2",
-          "rank": 4,
+          "tissue": "155/8",
+          "rank": 6,
           "speed": 12.04,
           "track": 50,
           "distDelta": 0,
           "wtDelta": -7.5,
           "cls": "For Horses",
-          "hcp": 40,
+          "hcp": 33,
           "dp": 48,
           "days": 339,
           "tone": "risk",
-          "hcpKg": -3.5
+          "hcpKg": 0
         }
       ],
       "picks": {
@@ -6106,7 +6106,7 @@ export const SHEET: SheetMeeting = {
           2,
           5,
           3,
-          6
+          1
         ],
         "speed": [
           3,
@@ -6215,7 +6215,7 @@ export const SHEET: SheetMeeting = {
             "cls": "For Horses",
             "wt": 51.5
           },
-          "nty": null,
+          "nty": 1.6,
           "open": null,
           "tissue": "147/8",
           "rank": 4,
@@ -6266,7 +6266,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 1",
             "wt": 60.5
           },
-          "nty": null,
+          "nty": 3,
           "open": null,
           "tissue": "1/4",
           "rank": 1,
@@ -6317,7 +6317,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 1",
             "wt": 55.5
           },
-          "nty": null,
+          "nty": 4,
           "open": null,
           "tissue": "107/8",
           "rank": 3,
@@ -6368,7 +6368,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 1",
             "wt": 52.5
           },
-          "nty": null,
+          "nty": 5,
           "open": null,
           "tissue": "24/1",
           "rank": 5,
@@ -6470,7 +6470,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 1",
             "wt": 50.5
           },
-          "nty": null,
+          "nty": 6,
           "open": null,
           "tissue": "24/1",
           "rank": 8,
@@ -6609,7 +6609,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Term Race",
             "wt": 56
           },
-          "nty": null,
+          "nty": 3.5,
           "open": null,
           "tissue": "107/8",
           "rank": 7,
@@ -6711,7 +6711,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 56.5
           },
-          "nty": null,
+          "nty": 6,
           "open": null,
           "tissue": "39/8",
           "rank": 2,
@@ -6813,7 +6813,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 54.5
           },
-          "nty": null,
+          "nty": 1.6,
           "open": null,
           "tissue": "77/10",
           "rank": 4,
@@ -6860,7 +6860,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 56
           },
-          "nty": null,
+          "nty": 1.6,
           "open": null,
           "tissue": "69/8",
           "rank": 6,
@@ -7013,7 +7013,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 56
           },
-          "nty": null,
+          "nty": 5,
           "open": null,
           "tissue": "77/10",
           "rank": 5,
@@ -7152,7 +7152,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 54.5
           },
-          "nty": null,
+          "nty": 4,
           "open": null,
           "tissue": "29/5",
           "rank": 5,
@@ -7246,7 +7246,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 54.5
           },
-          "nty": null,
+          "nty": 2.75,
           "open": null,
           "tissue": "11/4",
           "rank": 1,
@@ -7340,7 +7340,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 54.5
           },
-          "nty": null,
+          "nty": 7,
           "open": null,
           "tissue": "24/1",
           "rank": 10,
@@ -7383,7 +7383,7 @@ export const SHEET: SheetMeeting = {
             "btl": null,
             "lto": "###"
           },
-          "nty": null,
+          "nty": 7,
           "open": null,
           "tissue": "23/5",
           "rank": 3,
@@ -7434,7 +7434,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 52.5
           },
-          "nty": null,
+          "nty": 7,
           "open": null,
           "tissue": "239/10",
           "rank": 7,
@@ -7481,7 +7481,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 54.5
           },
-          "nty": null,
+          "nty": 1.8,
           "open": null,
           "tissue": "127/10",
           "rank": 6,
@@ -7524,7 +7524,7 @@ export const SHEET: SheetMeeting = {
             "btl": null,
             "lto": "###"
           },
-          "nty": null,
+          "nty": 3.25,
           "open": null,
           "tissue": "23/5",
           "rank": 4,
@@ -7669,4 +7669,276 @@ export const SHEET: SheetMeeting = {
   ]
 };
 
-export const NIGHT = null;
+export const NIGHT = {
+  "banner": "RWITC MUMBAI",
+  "title": "NIGHT / MORNING / OPENING ODDS",
+  "version": "AUTO",
+  "when": "06-12-2026 - MUM - SUNDAY - 7 CARD",
+  "source": "IndiaRace odds page: Night Odds, Morning Odds and Opening Odds, converted to the same to-1 scale.",
+  "note": "Green is a positive night call (two shortest), red is a fade (two longest), yellow is a watch. Morning and opening fill when IndiaRace posts them. After the race, Morning falls back to official SP.",
+  "odds": {
+    "1": [
+      {
+        "cloth": 1,
+        "night": 1.6,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 2,
+        "night": 8,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 3,
+        "night": 6,
+        "morning": null,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 4,
+        "night": 1.2,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 5,
+        "night": 4.5,
+        "morning": null,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 6,
+        "night": 6,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "2": [
+      {
+        "cloth": 3,
+        "night": 7,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 4,
+        "night": 3,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 5,
+        "night": 0.7,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 6,
+        "night": 3.5,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "3": [
+      {
+        "cloth": 1,
+        "night": 0.2,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 2,
+        "night": 8,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 4,
+        "night": 8,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 5,
+        "night": 4.5,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      }
+    ],
+    "4": [
+      {
+        "cloth": 1,
+        "night": 3.5,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 3,
+        "night": 1.2,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 5,
+        "night": 2.75,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      }
+    ],
+    "5": [
+      {
+        "cloth": 2,
+        "night": 1.6,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 3,
+        "night": 3,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 4,
+        "night": 4,
+        "morning": null,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 5,
+        "night": 5,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 7,
+        "night": 6,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "6": [
+      {
+        "cloth": 1,
+        "night": 3.5,
+        "morning": null,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 3,
+        "night": 6,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 5,
+        "night": 1.6,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 6,
+        "night": 1.6,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 9,
+        "night": 5,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "7": [
+      {
+        "cloth": 1,
+        "night": 4,
+        "morning": null,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 3,
+        "night": 2.75,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 5,
+        "night": 7,
+        "morning": null,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 6,
+        "night": 7,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 7,
+        "night": 7,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 8,
+        "night": 1.8,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 9,
+        "night": 3.25,
+        "morning": null,
+        "opening": null,
+        "call": "watch"
+      }
+    ]
+  },
+  "gridCloths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ]
+};
