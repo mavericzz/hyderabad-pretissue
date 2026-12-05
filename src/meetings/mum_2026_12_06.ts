@@ -48,7 +48,7 @@ export const races: Race[] = [
         "last5": "10-6-6-6-5-.",
         "tissue": "12/5",
         "rank": 2,
-        "verdict": "Last: 15 Nov 26 PUN 1200M 5/11 beaten 5 at 20 off 27, 52.5kg. 21 days out. HCP 12. Latest work 02 Dec MUM: Maratha Admiral (Parmar), Tonto (RB ), 53 600/38 Former to note",
+        "verdict": "Last: 15 Nov 26 PUN 1200M 5/11 beaten 5 at 20 off 27, 52.5kg. 21 days out. HCP 12. Latest work 02 Dec MUM: Maratha Admiral (Parmar), Tonto (RB), 53 600/38 Former to note",
         "similar": "Nearest trip: 16 Aug 26 PUN 1400M Class 4, 6/8 beaten 10.75 vs INVINCIBLE FORCE.",
         "form": [
           {
@@ -105,25 +105,25 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "800m inner sand (-7)",
-            "note": "Maratha Admiral (Parmar), Tonto (RB ), 53 600/38 Former to note"
+            "note": "Maratha Admiral (Parmar), Tonto (RB), 53 600/38 Former to note"
           },
           {
             "date": "06 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-9)",
-            "note": "Miami Vice (Parmar), Maratha Admiral (P.Dhebe ), 51 600 37, Former moved well & finished 6Ls ahead."
+            "note": "Miami Vice (Parmar), Maratha Admiral (P.Dhebe), 51 600 37, Former moved well & finished 6Ls ahead."
           },
           {
             "date": "21 Jul",
             "venue": "PUN",
             "clock": "600m inner sand (-2)",
-            "note": "Maratha Admiral (Parmar ) 43 Easy."
+            "note": "Maratha Admiral (Parmar) 43 Easy."
           },
           {
             "date": "17 Jul",
             "venue": "PUN",
             "clock": "800m inner sand (-3)",
-            "note": "Tropical Paradise (Parmar), Maratha Admiral (P.Dhebe ), 57 600 42, Pair moved together."
+            "note": "Tropical Paradise (Parmar), Maratha Admiral (P.Dhebe), 57 600 42, Pair moved together."
           }
         ]
       },
@@ -143,7 +143,7 @@ export const races: Race[] = [
         "last5": "11-12-5-10-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 20 Sep 26 PUN 1400M 10/12 beaten 21 at 20 off 24, 54.5kg. 77 days out. Latest work 02 Dec MUM: Deavline (N. Bhosale), Commanchero (Gore ), 52 600/39 Former finished 3ls ahead",
+        "verdict": "Last: 20 Sep 26 PUN 1400M 10/12 beaten 21 at 20 off 24, 54.5kg. 77 days out. Latest work 02 Dec MUM: Deavline (N. Bhosale), Commanchero (Gore), 52 600/39 Former finished 3ls ahead",
         "similar": "Nearest trip: 20 Sep 26 PUN 1400M Maiden, 10/12 beaten 21 vs PURE SOUL.",
         "form": [
           {
@@ -200,25 +200,25 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "800m inner sand (-8)",
-            "note": "Deavline (N. Bhosale), Commanchero (Gore ), 52 600/39 Former finished 3ls ahead"
+            "note": "Deavline (N. Bhosale), Commanchero (Gore), 52 600/39 Former finished 3ls ahead"
           },
           {
             "date": "24 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-10)",
-            "note": "Lion Heart (Gore), Deavline (N.Bhosale ), 1-05 800/52, 600/39 Former finsished 3ls ahead"
+            "note": "Lion Heart (Gore), Deavline (N.Bhosale), 1-05 800/52, 600/39 Former finsished 3ls ahead"
           },
           {
             "date": "14 Nov",
             "venue": "PUN",
             "clock": "1200m inner sand (-10)",
-            "note": "Deavline (N.Bhosale), Lion Heart (Gore ), 1-20 1000/1-06, 800/53, 600/41 Pair moved together"
+            "note": "Deavline (N.Bhosale), Lion Heart (Gore), 1-20 1000/1-06, 800/53, 600/41 Pair moved together"
           },
           {
             "date": "12 Oct",
             "venue": "PUN",
             "clock": "1400m inner sand (-10)",
-            "note": "Golden Eye (Mosin), Deavline (Gore ), 1-35 1200 1-21, 1000 1-07, 800 53, 600 41, Former started 2Ls behind & moved well to finished 4Ls ahead."
+            "note": "Golden Eye (Mosin), Deavline (Gore), 1-35 1200 1-21, 1000 1-07, 800 53, 600 41, Former started 2Ls behind & moved well to finished 4Ls ahead."
           }
         ]
       },
@@ -238,7 +238,7 @@ export const races: Race[] = [
         "last5": "8-6-7-8-4-.",
         "tissue": "3/2",
         "rank": 1,
-        "verdict": "Last: 22 Oct 26 PUN 1000M 4/8 beaten 3.5 at 20 off 17, 55.5kg. 45 days out. HCP 15. Latest work 17 Sep PUN: Luminosity (Pranil ) 53 600 40, Moved freely.",
+        "verdict": "Last: 22 Oct 26 PUN 1000M 4/8 beaten 3.5 at 20 off 17, 55.5kg. 45 days out. HCP 15. Latest work 17 Sep PUN: Luminosity (Pranil) 53 600 40, Moved freely.",
         "similar": "Nearest trip: 02 Oct 26 PUN 1400M Class 5, 8/12 beaten 7.25 vs JAGGER.",
         "form": [
           {
@@ -295,13 +295,13 @@ export const races: Race[] = [
             "date": "17 Sep",
             "venue": "PUN",
             "clock": "800m inner sand (-7)",
-            "note": "Luminosity (Pranil ) 53 600 40, Moved freely."
+            "note": "Luminosity (Pranil) 53 600 40, Moved freely."
           },
           {
             "date": "28 Aug",
             "venue": "PUN",
             "clock": "1000m inner sand (-6)",
-            "note": "Luminosity (RB ) 1-09 800 54, 600 41, Easy."
+            "note": "Luminosity (RB) 1-09 800 54, 600 41, Easy."
           }
         ]
       },
@@ -321,7 +321,7 @@ export const races: Race[] = [
         "last5": "10-4-6-2-2-.",
         "tissue": "11/4",
         "rank": 3,
-        "verdict": "Last: 05 Nov 26 PUN 1600M 2/7 beaten 5.75 at 5/2 off 16, 57kg. 31 days out. HCP 11. Latest work 15 Nov PUN: Okinayume (Ramswarup ) 1-04 800/50, 600/38 Pleased",
+        "verdict": "Last: 05 Nov 26 PUN 1600M 2/7 beaten 5.75 at 5/2 off 16, 57kg. 31 days out. HCP 11. Latest work 15 Nov PUN: Okinayume (Ramswarup) 1-04 800/50, 600/38 Pleased",
         "similar": "Nearest trip: 05 Nov 26 PUN 1600M Class 5, 2/7 beaten 5.75 vs ROYAL CHAMP.",
         "form": [
           {
@@ -378,13 +378,13 @@ export const races: Race[] = [
             "date": "15 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-11)",
-            "note": "Okinayume (Ramswarup ) 1-04 800/50, 600/38 Pleased"
+            "note": "Okinayume (Ramswarup) 1-04 800/50, 600/38 Pleased"
           },
           {
             "date": "28 Jun",
             "venue": "PUN",
             "clock": "600m inner sand (-5)",
-            "note": "Okinayume (Bhawani ) 40 Unextended."
+            "note": "Okinayume (Bhawani) 40 Unextended."
           }
         ]
       },
@@ -404,7 +404,7 @@ export const races: Race[] = [
         "last5": "6-8-6-4-7-.",
         "tissue": "24/1",
         "rank": 5,
-        "verdict": "Last: 20 Sep 26 PUN 1400M 7/8 beaten 16 at 18/10 off 16, 56.5kg. 77 days out. HCP -13. Latest work 27 Oct PUN: South Beach (app), Luna (Dhebe ), 53 600 39, Former finished 2Ls ahead",
+        "verdict": "Last: 20 Sep 26 PUN 1400M 7/8 beaten 16 at 18/10 off 16, 56.5kg. 77 days out. HCP -13. Latest work 27 Oct PUN: South Beach (app), Luna (Dhebe), 53 600 39, Former finished 2Ls ahead",
         "similar": "Nearest trip: 20 Sep 26 PUN 1400M Class 5, 7/8 beaten 16 vs GOLDEN HEART.",
         "form": [
           {
@@ -461,25 +461,25 @@ export const races: Race[] = [
             "date": "27 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-7)",
-            "note": "South Beach (app), Luna (Dhebe ), 53 600 39, Former finished 2Ls ahead"
+            "note": "South Beach (app), Luna (Dhebe), 53 600 39, Former finished 2Ls ahead"
           },
           {
             "date": "21 Oct",
             "venue": "PUN",
             "clock": "600m inner sand (-4)",
-            "note": "Kemosabi (RB), South Beach (Ranjane ), 41 Former finished 2Ls ahead."
+            "note": "Kemosabi (RB), South Beach (Ranjane), 41 Former finished 2Ls ahead."
           },
           {
             "date": "09 Sep",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Miami Vice (N S Parmar), South Beach (P P Dhebe ), 52 600 36, Former moved well & finished 2Ls ahead."
+            "note": "Miami Vice (N S Parmar), South Beach (P P Dhebe), 52 600 36, Former moved well & finished 2Ls ahead."
           },
           {
             "date": "02 Sep",
             "venue": "PUN",
             "clock": "1000m gate practice (-9)",
-            "note": "Tonto (Parmar), Kemosabi (P.Dhebe), South Beach (D.A.Naik ), 1-06 800 51, 600 38, Level jump, former finished 3Ls ahead."
+            "note": "Tonto (Parmar), Kemosabi (P.Dhebe), South Beach (D.A.Naik), 1-06 800 51, 600 38, Level jump, former finished 3Ls ahead."
           }
         ]
       },
@@ -499,7 +499,7 @@ export const races: Race[] = [
         "last5": "9-13-9-6-2-.",
         "tissue": "18/5",
         "rank": 4,
-        "verdict": "Last: 22 Oct 26 PUN 1200M 2/10 beaten 0 at 11/2 off 11, 52kg. 45 days out. HCP 9. Latest work 27 Nov MUM: Sussing (RB ) 54 600/40 Easy",
+        "verdict": "Last: 22 Oct 26 PUN 1200M 2/10 beaten 0 at 11/2 off 11, 52kg. 45 days out. HCP 9. Latest work 27 Nov MUM: Sussing (RB) 54 600/40 Easy",
         "similar": "Nearest trip: 16 Aug 26 PUN 1600M Class 5, 9/9 beaten 23.5 vs ABHYANKAR.",
         "form": [
           {
@@ -556,25 +556,25 @@ export const races: Race[] = [
             "date": "27 Nov",
             "venue": "MUM",
             "clock": "800m inner sand (-6)",
-            "note": "Sussing (RB ) 54 600/40 Easy"
+            "note": "Sussing (RB) 54 600/40 Easy"
           },
           {
             "date": "11 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Sussing (RB ) 52 600 39, Easy."
+            "note": "Sussing (RB) 52 600 39, Easy."
           },
           {
             "date": "22 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-7)",
-            "note": "Sussing (RB ) 1-08 800 53, 600 40, Moved freely."
+            "note": "Sussing (RB) 1-08 800 53, 600 40, Moved freely."
           },
           {
             "date": "27 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-5)",
-            "note": "Sussing (RB ) 55 600 41, Easy."
+            "note": "Sussing (RB) 55 600 41, Easy."
           }
         ]
       }
@@ -612,7 +612,7 @@ export const races: Race[] = [
         "last5": "4-6-3-6-4-.",
         "tissue": "24/5",
         "rank": 2,
-        "verdict": "Last: 05 Nov 26 PUN 1400M 4/6 beaten 6.25 at 20 off 65, 52.5kg. 31 days out. HCP 45. Latest work 03 Sep PUN: Bubbly Boy (Zeeshan ) 1-12 800 57, 600 42, Unextended.",
+        "verdict": "Last: 05 Nov 26 PUN 1400M 4/6 beaten 6.25 at 20 off 65, 52.5kg. 31 days out. HCP 45. Latest work 03 Sep PUN: Bubbly Boy (Zeeshan) 1-12 800 57, 600 42, Unextended.",
         "similar": "Nearest trip: 05 Nov 26 PUN 1400M Class 2, 4/6 beaten 6.25 vs GIACOMO.",
         "form": [
           {
@@ -669,25 +669,25 @@ export const races: Race[] = [
             "date": "03 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-3)",
-            "note": "Bubbly Boy (Zeeshan ) 1-12 800 57, 600 42, Unextended."
+            "note": "Bubbly Boy (Zeeshan) 1-12 800 57, 600 42, Unextended."
           },
           {
             "date": "12 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Alpha Strike (Mosin), Bubbly Boy (Zeeshan ), 52 600 38, Pair pleased."
+            "note": "Alpha Strike (Mosin), Bubbly Boy (Zeeshan), 52 600 38, Pair pleased."
           },
           {
             "date": "10 Aug",
             "venue": "PUN",
             "clock": "1000m gate practice (-6)",
-            "note": "Bubbly Boy (Zeeshan), Bluebird (Mosin ), 1-09 800 54, 600 41, Level jump, former easily finished 6Ls ahead."
+            "note": "Bubbly Boy (Zeeshan), Bluebird (Mosin), 1-09 800 54, 600 41, Level jump, former easily finished 6Ls ahead."
           },
           {
             "date": "04 Aug",
             "venue": "PUN",
             "clock": "1000m inner sand (-7)",
-            "note": "Bubbly Boy (Zeeshan), Remy Red (Aditya ), 1-08 800 53, 600 39, Former superior."
+            "note": "Bubbly Boy (Zeeshan), Remy Red (Aditya), 1-08 800 53, 600 39, Former superior."
           }
         ]
       },
@@ -707,7 +707,7 @@ export const races: Race[] = [
         "last5": "9-8-2-3-6-.",
         "tissue": "61/8",
         "rank": 4,
-        "verdict": "Last: 10 Oct 26 PUN 1600M 6/7 beaten 23.25 at 20 off 59, 58.5kg. 57 days out. 1.5kg claim. HCP 41. Latest work 02 Dec MUM: Emperor Roderic (Mosin), Eagle Day (Aditya ), 1-12 800/56, 600/41 Pair jumped out well & finished level.",
+        "verdict": "Last: 10 Oct 26 PUN 1600M 6/7 beaten 23.25 at 20 off 59, 58.5kg. 57 days out. 1.5kg claim. HCP 41. Latest work 02 Dec MUM: Emperor Roderic (Mosin), Eagle Day (Aditya), 1-12 800/56, 600/41 Pair jumped out well & finished level.",
         "similar": "Nearest trip: 10 Oct 26 PUN 1600M Class 3, 6/7 beaten 23.25 vs COFFEE AT ELEVEN.",
         "form": [
           {
@@ -764,25 +764,25 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "1000m gate practice (-3)",
-            "note": "Emperor Roderic (Mosin), Eagle Day (Aditya ), 1-12 800/56, 600/41 Pair jumped out well & finished level."
+            "note": "Emperor Roderic (Mosin), Eagle Day (Aditya), 1-12 800/56, 600/41 Pair jumped out well & finished level."
           },
           {
             "date": "23 Sep",
             "venue": "PUN",
             "clock": "600m inner sand (-5)",
-            "note": "Emperor Roderic (Mosin ) 40 Easy."
+            "note": "Emperor Roderic (Mosin) 40 Easy."
           },
           {
             "date": "05 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-12)",
-            "note": "Emperor Roderic (Mosin), Dedication (Aditya ), 1-03 800 49, 600 37, Pair Stretched out well."
+            "note": "Emperor Roderic (Mosin), Dedication (Aditya), 1-03 800 49, 600 37, Pair Stretched out well."
           },
           {
             "date": "15 Aug",
             "venue": "PUN",
             "clock": "1200m inner sand (-7)",
-            "note": "Emperor Roderic (Aditya), Dedication (Mosin ), 1-23 1000 1-07, 800 52, 600 39, Pair moved nicely."
+            "note": "Emperor Roderic (Aditya), Dedication (Mosin), 1-23 1000 1-07, 800 52, 600 39, Pair moved nicely."
           }
         ]
       },
@@ -802,7 +802,7 @@ export const races: Race[] = [
         "last5": "1-1-1-3-2-.",
         "tissue": "95/8",
         "rank": 5,
-        "verdict": "Last: 12 Sep 26 PUN 1800M 2/4 beaten 7.25 at 11/2 off 57, 55.5kg. 85 days out. HCP 37. Latest work 28 Nov MUM: Manwar (Bhawani ) 1-05 800/52, 600/40 Easy",
+        "verdict": "Last: 12 Sep 26 PUN 1800M 2/4 beaten 7.25 at 11/2 off 57, 55.5kg. 85 days out. HCP 37. Latest work 04 Dec MUM: Manwar (Bhawani) 56 600/41 Easy",
         "similar": "Nearest trip: 12 Sep 26 PUN 1800M Class 3, 2/4 beaten 7.25 vs BEAST MODE.",
         "form": [
           {
@@ -856,28 +856,28 @@ export const races: Race[] = [
         ],
         "work": [
           {
+            "date": "04 Dec",
+            "venue": "MUM",
+            "clock": "800m inner sand (-4)",
+            "note": "Manwar (Bhawani) 56 600/41 Easy"
+          },
+          {
             "date": "28 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-10)",
-            "note": "Manwar (Bhawani ) 1-05 800/52, 600/40 Easy"
+            "note": "Manwar (Bhawani) 1-05 800/52, 600/40 Easy"
           },
           {
             "date": "04 Nov",
             "venue": "PUN",
             "clock": "1400m inner sand (-6)",
-            "note": "Manwar (Kaviraj ) 1-39 600 In 42 Easy."
+            "note": "Manwar (Kaviraj) 1-39 600 In 42 Easy."
           },
           {
             "date": "03 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-7)",
-            "note": "Manwar (Shrikant ) 1-08 800 53, 600 40, Easy."
-          },
-          {
-            "date": "16 Aug",
-            "venue": "PUN",
-            "clock": "1000m inner sand (-4)",
-            "note": "Manwar (Vivek G ) 1-11 800 56, 600 42, Unextended."
+            "note": "Manwar (Shrikant) 1-08 800 53, 600 40, Easy."
           }
         ]
       },
@@ -897,7 +897,7 @@ export const races: Race[] = [
         "last5": "4-4-3-2-1-.",
         "tissue": "3/5",
         "rank": 1,
-        "verdict": "Last: 31 Oct 26 PUN 1600M 1/7 beaten won at 9/2 off 49, 53.5kg. 36 days out. HCP 58. Latest work 01 Dec MUM: Diego Garcia (Ajinkya ) 1-08 800/54, 600/40 Easy",
+        "verdict": "Last: 31 Oct 26 PUN 1600M 1/7 beaten won at 9/2 off 49, 53.5kg. 36 days out. HCP 58. Latest work 01 Dec MUM: Diego Garcia (Ajinkya) 1-08 800/54, 600/40 Easy",
         "similar": "Nearest trip: 31 Oct 26 PUN 1600M Class 3, 1/7 beaten 0 vs DIEGO GARCIA.",
         "form": [
           {
@@ -954,25 +954,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "MUM",
             "clock": "1000m inner sand (-7)",
-            "note": "Diego Garcia (Ajinkya ) 1-08 800/54, 600/40 Easy"
+            "note": "Diego Garcia (Ajinkya) 1-08 800/54, 600/40 Easy"
           },
           {
             "date": "18 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-9)",
-            "note": "Diego Garcia (Ajinkya ) 1-06 800/52, 600/39 Easy"
+            "note": "Diego Garcia (Ajinkya) 1-06 800/52, 600/39 Easy"
           },
           {
             "date": "16 Aug",
             "venue": "PUN",
             "clock": "1400m inner sand (-6)",
-            "note": "Diego Garcia (Shrikant ) 1-39 1200 1-24, 1000 1-09, 800 54, 600 40, Moved freely."
+            "note": "Diego Garcia (Shrikant) 1-39 1200 1-24, 1000 1-09, 800 54, 600 40, Moved freely."
           },
           {
             "date": "23 Jul",
             "venue": "PUN",
             "clock": "800m inner sand (-2)",
-            "note": "Diego Garcia (Ajinkya ) 58 600 43, Unextended."
+            "note": "Diego Garcia (Ajinkya) 58 600 43, Unextended."
           }
         ]
       },
@@ -992,7 +992,7 @@ export const races: Race[] = [
         "last5": "8-1-3-3-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 31 May 26 BAN 1400M 3/6 beaten 10.5 at 18/10 off 53, 54kg. 189 days out. HCP 26. Latest work 03 Dec MUM: Buckingham (Trevor ) 1-37 1200/1-22, 1000/1-08, 800/55, 600/41 In good shape",
+        "verdict": "Last: 31 May 26 BAN 1400M 3/6 beaten 10.5 at 18/10 off 53, 54kg. 189 days out. HCP 26. Latest work 03 Dec MUM: Buckingham (Trevor) 1-37 1200/1-22, 1000/1-08, 800/55, 600/41 In good shape",
         "similar": "Nearest trip: 31 May 26 BAN 1400M Term Race, 3/6 beaten 10.5 vs D'ARTAGNAN.",
         "form": [
           {
@@ -1049,25 +1049,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "1400m inner sand (-8)",
-            "note": "Buckingham (Trevor ) 1-37 1200/1-22, 1000/1-08, 800/55, 600/41 In good shape"
-          },
-          {
-            "date": "29 Nov",
-            "venue": "KOL",
-            "clock": "400m inner sand (-1)",
-            "note": "Cassat (RB), Duke of Buckingham (tb ), 28.2 Former finished distance ahead"
+            "note": "Buckingham (Trevor) 1-37 1200/1-22, 1000/1-08, 800/55, 600/41 In good shape"
           },
           {
             "date": "29 Nov",
             "venue": "MUM",
             "clock": "1200m inner sand (-8)",
-            "note": "Buckingham (Ajinkya ) 1-22 1000/1-07, 800/53, 600/39 Impressed"
+            "note": "Buckingham (Ajinkya) 1-22 1000/1-07, 800/53, 600/39 Impressed"
           },
           {
-            "date": "15 Nov",
-            "venue": "KOL",
-            "clock": "400m outer sand (Even)",
-            "note": "Duke of Buckingham (Apprentice ) 30 Moved easy"
+            "date": "14 Nov",
+            "venue": "PUN",
+            "clock": "1000m inner sand (-3)",
+            "note": "Buckingham (Vivek G) 1-12 800/58, 600/44 Easy"
+          },
+          {
+            "date": "08 Nov",
+            "venue": "PUN",
+            "clock": "1600m inner sand (-10)",
+            "note": "Buckingham (Ajinkya) 1-50 1400 In 1-35 1200 In 1-21 1000 In 1-8 800 In 54 600 In 40 Moved fluently."
           }
         ]
       },
@@ -1087,7 +1087,7 @@ export const races: Race[] = [
         "last5": "3-7-2-1-2-.",
         "tissue": "24/5",
         "rank": 3,
-        "verdict": "Last: 10 Oct 26 PUN 1600M 0/7 beaten 0 at ? off 52, 55kg. 57 days out. HCP 45. Latest work 03 Dec MUM: Dedication (Mosin ) 1-08 800/53, 600/40 Pleased",
+        "verdict": "Last: 10 Oct 26 PUN 1600M 0/7 beaten 0 at ? off 52, 55kg. 57 days out. HCP 45. Latest work 03 Dec MUM: Dedication (Mosin) 1-08 800/53, 600/40 Pleased",
         "similar": "Nearest trip: 10 Oct 26 PUN 1600M Class 3, 0/7 beaten 0 vs COFFEE AT ELEVEN.",
         "form": [
           {
@@ -1144,25 +1144,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "1000m inner sand (-7)",
-            "note": "Dedication (Mosin ) 1-08 800/53, 600/40 Pleased"
+            "note": "Dedication (Mosin) 1-08 800/53, 600/40 Pleased"
           },
           {
             "date": "28 Nov",
             "venue": "MUM",
             "clock": "800m inner sand (-10)",
-            "note": "Dedication (Mosin), Vortex (Zeeshan ), 50 600/37 Pair moved fluently"
+            "note": "Dedication (Mosin), Vortex (Zeeshan), 50 600/37 Pair moved fluently"
           },
           {
             "date": "20 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-9)",
-            "note": "Dedication (Mosin ) 1-06 800/52, 600/39 Urged"
+            "note": "Dedication (Mosin) 1-06 800/52, 600/39 Urged"
           },
           {
             "date": "03 Oct",
             "venue": "PUN",
             "clock": "1200m inner sand (-7)",
-            "note": "Dedication (Mosin), Tempest (Aditya ), 1-23 1000 1-07, 800 52, 600 39, Former finished a length ahead."
+            "note": "Dedication (Mosin), Tempest (Aditya), 1-23 1000 1-07, 800 52, 600 39, Former finished a length ahead."
           }
         ]
       }
@@ -1200,7 +1200,7 @@ export const races: Race[] = [
         "last5": "1-1-1-1-1-.",
         "tissue": "9/4",
         "rank": 3,
-        "verdict": "Last: 11 Oct 26 PUN 2000M 1/6 beaten won at 13/10 off 78, 56kg. 56 days out. HCP 83. Latest work 03 Dec MUM: Jaandaar (Vivek G), Bishop (Siddharth ), 1-38 1200/1-23, 1000/1-08, 800/53, 600/39 Pair moved freely",
+        "verdict": "Last: 11 Oct 26 PUN 2000M 1/6 beaten won at 13/10 off 78, 56kg. 56 days out. HCP 83. Latest work 03 Dec MUM: Jaandaar (Vivek G), Bishop (Siddharth), 1-38 1200/1-23, 1000/1-08, 800/53, 600/39 Pair moved freely",
         "similar": "Nearest trip: 13 Sep 26 PUN 1600M Term Race, 1/7 beaten 0 vs JAANDAAR.",
         "form": [
           {
@@ -1257,25 +1257,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "1400m inner sand (-7)",
-            "note": "Jaandaar (Vivek G), Bishop (Siddharth ), 1-38 1200/1-23, 1000/1-08, 800/53, 600/39 Pair moved freely"
+            "note": "Jaandaar (Vivek G), Bishop (Siddharth), 1-38 1200/1-23, 1000/1-08, 800/53, 600/39 Pair moved freely"
           },
           {
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "1400m inner sand (-5)",
-            "note": "Jaandaar (Vivek G), Bishop (Siddharth ), 1-40 1200/1-25, 1000/1-10, 800/56, 600/42 Former started 3ls behind & finished level"
+            "note": "Jaandaar (Vivek G), Bishop (Siddharth), 1-40 1200/1-25, 1000/1-10, 800/56, 600/42 Former started 3ls behind & finished level"
           },
           {
             "date": "01 Dec",
             "venue": "MUM",
             "clock": "1400m inner sand (-5)",
-            "note": "Jaandaar (Vivek G), Bishop (Kirtish ), 1-40 1200/1-25, 1000/1-10, 800/56, 600/42 Pair easy"
+            "note": "Jaandaar (Vivek G), Bishop (Kirtish), 1-40 1200/1-25, 1000/1-10, 800/56, 600/42 Pair easy"
           },
           {
             "date": "29 Nov",
             "venue": "MUM",
             "clock": "600m inner sand (-5)",
-            "note": "Jaandaar (Vivek G), Cosmology (Siddharth ), 40 Pair easy"
+            "note": "Jaandaar (Vivek G), Cosmology (Siddharth), 40 Pair easy"
           }
         ]
       },
@@ -1295,7 +1295,7 @@ export const races: Race[] = [
         "last5": "4-4-1-1-3-.",
         "tissue": "13/8",
         "rank": 2,
-        "verdict": "Last: 05 Nov 26 PUN 1400M 3/6 beaten 4 at 13/4 off 78, 59kg. 31 days out. 3.5kg claim. HCP 85. Latest work 03 Dec MUM: Jaandaar (Vivek G), Bishop (Siddharth ), 1-38 1200/1-23, 1000/1-08, 800/53, 600/39 Pair moved freely",
+        "verdict": "Last: 05 Nov 26 PUN 1400M 3/6 beaten 4 at 13/4 off 78, 59kg. 31 days out. 3.5kg claim. HCP 85. Latest work 03 Dec MUM: Jaandaar (Vivek G), Bishop (Siddharth), 1-38 1200/1-23, 1000/1-08, 800/53, 600/39 Pair moved freely",
         "similar": "Nearest trip: 05 Nov 26 PUN 1400M Class 2, 3/6 beaten 4 vs GIACOMO.",
         "form": [
           {
@@ -1352,25 +1352,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "1400m inner sand (-7)",
-            "note": "Jaandaar (Vivek G), Bishop (Siddharth ), 1-38 1200/1-23, 1000/1-08, 800/53, 600/39 Pair moved freely"
-          },
-          {
-            "date": "03 Dec",
-            "venue": "KOL",
-            "clock": "800m outer sand (+5)",
-            "note": "Red Bishop (R Vaibhav ) 1-5 600/49, 400/30 Moved Freely."
-          },
-          {
-            "date": "02 Dec",
-            "venue": "KOL",
-            "clock": "1000m outersand (+8)",
-            "note": "Red Bishop (R Vaibhav ) 1-23 800/1-08, 600/50.8, 400/33 Unextended"
+            "note": "Jaandaar (Vivek G), Bishop (Siddharth), 1-38 1200/1-23, 1000/1-08, 800/53, 600/39 Pair moved freely"
           },
           {
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "1400m inner sand (-5)",
-            "note": "Jaandaar (Vivek G), Bishop (Siddharth ), 1-40 1200/1-25, 1000/1-10, 800/56, 600/42 Former started 3ls behind & finished level"
+            "note": "Jaandaar (Vivek G), Bishop (Siddharth), 1-40 1200/1-25, 1000/1-10, 800/56, 600/42 Former started 3ls behind & finished level"
+          },
+          {
+            "date": "01 Dec",
+            "venue": "MUM",
+            "clock": "1400m inner sand (-5)",
+            "note": "Jaandaar (Vivek G), Bishop (Kirtish), 1-40 1200/1-25, 1000/1-10, 800/56, 600/42 Pair easy"
+          },
+          {
+            "date": "22 Nov",
+            "venue": "PUN",
+            "clock": "1600m inner sand (-7)",
+            "note": "Bishop (Kirtish), Jaandaar (Vivek G), 1-53 1400/1-37, 1200/1-22, 1000/1-07, 800/53, 600/40 Latter started 2ls behind & finished together"
           }
         ]
       },
@@ -1390,7 +1390,7 @@ export const races: Race[] = [
         "last5": "1-4-4-5-7-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 11 Oct 26 PUN 1400M 7/10 beaten 16.5 at 11/2 off 78, 59kg. 56 days out. HCP 49. Latest work 01 Dec MUM: Thundering Phoenix (Santosh ) 1-09 800/54, 600/39 Pleased",
+        "verdict": "Last: 11 Oct 26 PUN 1400M 7/10 beaten 16.5 at 11/2 off 78, 59kg. 56 days out. HCP 49. Latest work 01 Dec MUM: Thundering Phoenix (Santosh) 1-09 800/54, 600/39 Pleased",
         "similar": "Nearest trip: 11 Oct 26 PUN 1400M Class 2, 7/10 beaten 16.5 vs BISHOP.",
         "form": [
           {
@@ -1447,25 +1447,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "MUM",
             "clock": "1000m inner sand (-6)",
-            "note": "Thundering Phoenix (Santosh ) 1-09 800/54, 600/39 Pleased"
+            "note": "Thundering Phoenix (Santosh) 1-09 800/54, 600/39 Pleased"
           },
           {
             "date": "18 Nov",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Thundering Phoenix (Santosh G ) 52 600/39 Moved freely"
+            "note": "Thundering Phoenix (Santosh G) 52 600/39 Moved freely"
           },
           {
             "date": "03 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-7)",
-            "note": "Thundering Phoenix (Santosh G ) 53 600 39, Easy."
+            "note": "Thundering Phoenix (Santosh G) 53 600 39, Easy."
           },
           {
             "date": "20 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-5)",
-            "note": "Thundering Phoenix (Santosh G ) 1-10 800 54, 600 40, Handy."
+            "note": "Thundering Phoenix (Santosh G) 1-10 800 54, 600 40, Handy."
           }
         ]
       },
@@ -1485,7 +1485,7 @@ export const races: Race[] = [
         "last5": "6-7-2-3-2-.",
         "tissue": "7/5",
         "rank": 1,
-        "verdict": "Last: 05 Nov 26 PUN 1400M 2/6 beaten 2.25 at 8 off 75, 57.5kg. 31 days out. 5kg claim. HCP 86. Latest work 02 Dec MUM: Earth (Gore ) 53 600/39 Easy",
+        "verdict": "Last: 05 Nov 26 PUN 1400M 2/6 beaten 2.25 at 8 off 75, 57.5kg. 31 days out. 5kg claim. HCP 86. Latest work 02 Dec MUM: Earth (Gore) 53 600/39 Easy",
         "similar": "Nearest trip: 05 Nov 26 PUN 1400M Class 2, 2/6 beaten 2.25 vs GIACOMO.",
         "form": [
           {
@@ -1542,25 +1542,25 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "800m inner sand (-7)",
-            "note": "Earth (Gore ) 53 600/39 Easy"
+            "note": "Earth (Gore) 53 600/39 Easy"
           },
           {
             "date": "30 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-10)",
-            "note": "Earth (Gore ) 1-5 800 In 51 600 In 38 Good."
+            "note": "Earth (Gore) 1-5 800 In 51 600 In 38 Good."
           },
           {
             "date": "08 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-12)",
-            "note": "Earth (Gore ) 1-03 800 48, 600 37, Impressed."
+            "note": "Earth (Gore) 1-03 800 48, 600 37, Impressed."
           },
           {
             "date": "07 Oct",
             "venue": "PUN",
             "clock": "600m inner sand (-6)",
-            "note": "Earth (Gore ) 39 Easy."
+            "note": "Earth (Gore) 39 Easy."
           }
         ]
       },
@@ -1580,7 +1580,7 @@ export const races: Race[] = [
         "last5": "2-1-4-6-1-.",
         "tissue": "37/2",
         "rank": 4,
-        "verdict": "Last: 18 Oct 26 PUN 1400M 1/7 beaten won at ? off 53, 56kg. 49 days out. HCP 65. Latest work 01 Dec MUM: Minari (Neeraj), Rivayat (C.S. Jodha ), 1-38 1200/1-23, 1000/1-08, 800/55, 600/41 Former started 2ls behind & finished level",
+        "verdict": "Last: 18 Oct 26 PUN 1400M 1/7 beaten won at ? off 53, 56kg. 49 days out. HCP 65. Latest work 01 Dec MUM: Minari (Neeraj), Rivayat (C.S. Jodha), 1-38 1200/1-23, 1000/1-08, 800/55, 600/41 Former started 2ls behind & finished level",
         "similar": "Nearest trip: 18 Oct 26 PUN 1400M Class 3, 1/7 beaten 0 vs MINARI.",
         "form": [
           {
@@ -1637,25 +1637,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "MUM",
             "clock": "1400m inner sand (-7)",
-            "note": "Minari (Neeraj), Rivayat (C.S. Jodha ), 1-38 1200/1-23, 1000/1-08, 800/55, 600/41 Former started 2ls behind & finished level"
+            "note": "Minari (Neeraj), Rivayat (C.S. Jodha), 1-38 1200/1-23, 1000/1-08, 800/55, 600/41 Former started 2ls behind & finished level"
           },
           {
             "date": "14 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-4)",
-            "note": "Minari (Neeraj ) 56 600 41, Easy."
+            "note": "Minari (Neeraj) 56 600 41, Easy."
           },
           {
             "date": "09 Oct",
             "venue": "PUN",
             "clock": "1200m inner sand (-10)",
-            "note": "Minari (Neeraj), Rivayat (Hamir ), 1-20 1000 1-05, 800 52, 600 39, Pair moved together."
+            "note": "Minari (Neeraj), Rivayat (Hamir), 1-20 1000 1-05, 800 52, 600 39, Pair moved together."
           },
           {
             "date": "04 Sep",
             "venue": "PUN",
             "clock": "1200m inner sand (-9)",
-            "note": "Minari (Hamir S), Bee Magical (Neeraj ), 1-21 1000 1-06, 800 52, 600 40, Pair moved well."
+            "note": "Minari (Hamir S), Bee Magical (Neeraj), 1-21 1000 1-06, 800 52, 600 40, Pair moved well."
           }
         ]
       },
@@ -1675,7 +1675,7 @@ export const races: Race[] = [
         "last5": "2-2-6-3-7-.",
         "tissue": "24/1",
         "rank": 5,
-        "verdict": "Last: 29 Mar 26 MUM 1600M 7/11 beaten 6.75 at 8 off 63, 60.5kg. 252 days out. HCP 60. Latest work 02 Dec MUM: Emperor Roderic (Mosin), Eagle Day (Aditya ), 1-12 800/56, 600/41 Pair jumped out well & finished level.",
+        "verdict": "Last: 29 Mar 26 MUM 1600M 7/11 beaten 6.75 at 8 off 63, 60.5kg. 252 days out. HCP 60. Latest work 02 Dec MUM: Emperor Roderic (Mosin), Eagle Day (Aditya), 1-12 800/56, 600/41 Pair jumped out well & finished level.",
         "similar": "Nearest trip: 29 Mar 26 MUM 1600M Class 3, 7/11 beaten 6.75 vs ROSARIO.",
         "form": [
           {
@@ -1732,7 +1732,7 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "1000m gate practice (-3)",
-            "note": "Emperor Roderic (Mosin), Eagle Day (Aditya ), 1-12 800/56, 600/41 Pair jumped out well & finished level."
+            "note": "Emperor Roderic (Mosin), Eagle Day (Aditya), 1-12 800/56, 600/41 Pair jumped out well & finished level."
           }
         ]
       }
@@ -1770,7 +1770,7 @@ export const races: Race[] = [
         "last5": "2-5-1-3-4-.",
         "tissue": "85/8",
         "rank": 5,
-        "verdict": "Last: 31 Oct 26 PUN 1200M 4/6 beaten 5.5 at 9 off 61, 49.5kg. 36 days out. HCP 39. Latest work 23 Nov PUN: Little John (J.Chinoy), Wind Dancer (N.Bhosale ), 1-06 800/52, 600/39 Pair moved together",
+        "verdict": "Last: 31 Oct 26 PUN 1200M 4/6 beaten 5.5 at 9 off 61, 49.5kg. 36 days out. HCP 39. Latest work 23 Nov PUN: Little John (J.Chinoy), Wind Dancer (N.Bhosale), 1-06 800/52, 600/39 Pair moved together",
         "similar": "Nearest trip: 31 Oct 26 PUN 1200M Class 2, 4/6 beaten 5.5 vs DARCY.",
         "form": [
           {
@@ -1827,25 +1827,25 @@ export const races: Race[] = [
             "date": "23 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-9)",
-            "note": "Little John (J.Chinoy), Wind Dancer (N.Bhosale ), 1-06 800/52, 600/39 Pair moved together"
+            "note": "Little John (J.Chinoy), Wind Dancer (N.Bhosale), 1-06 800/52, 600/39 Pair moved together"
           },
           {
             "date": "25 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-8)",
-            "note": "Wind Dancer (N.Bhosale ) 1-07 800 53, 600 40, Moved freely."
+            "note": "Wind Dancer (N.Bhosale) 1-07 800 53, 600 40, Moved freely."
           },
           {
             "date": "02 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-9)",
-            "note": "Wind Dancer (N.Bhosale ) 1-06 800 53, 600 41, Easy."
+            "note": "Wind Dancer (N.Bhosale) 1-06 800 53, 600 41, Easy."
           },
           {
             "date": "15 Jul",
             "venue": "PUN",
             "clock": "1000m inner sand (-4)",
-            "note": "Wind Dancer (Gore ) 1-11 800 55, 600 41, Urged."
+            "note": "Wind Dancer (Gore) 1-11 800 55, 600 41, Urged."
           }
         ]
       },
@@ -1865,7 +1865,7 @@ export const races: Race[] = [
         "last5": "2-1-13-6-6-.",
         "tissue": "9/8",
         "rank": 1,
-        "verdict": "Last: 05 Nov 26 PUN 1000M 6/8 beaten 3.5 at 13/4 off 55, 57.5kg. 31 days out. 1.5kg claim. HCP 56. Latest work 30 Oct PUN: American Eagle (Mosin), Remy Red (Aditya ), 52 600 In 39 Former finished 2ls ahead.",
+        "verdict": "Last: 05 Nov 26 PUN 1000M 6/8 beaten 3.5 at 13/4 off 55, 57.5kg. 31 days out. 1.5kg claim. HCP 56. Latest work 30 Oct PUN: American Eagle (Mosin), Remy Red (Aditya), 52 600 In 39 Former finished 2ls ahead.",
         "similar": "Nearest trip: 05 Nov 26 PUN 1000M Class 3, 6/8 beaten 3.5 vs STARIA.",
         "form": [
           {
@@ -1922,25 +1922,25 @@ export const races: Race[] = [
             "date": "30 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "American Eagle (Mosin), Remy Red (Aditya ), 52 600 In 39 Former finished 2ls ahead."
+            "note": "American Eagle (Mosin), Remy Red (Aditya), 52 600 In 39 Former finished 2ls ahead."
           },
           {
             "date": "03 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-4)",
-            "note": "Inevitable (Aditya), American Eagle (Mosin ), 56 600 41, Pair level."
+            "note": "Inevitable (Aditya), American Eagle (Mosin), 56 600 41, Pair level."
           },
           {
             "date": "25 Jul",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Dash (Zeeshan), American Eagle (Aditya ), 52 600 39, Pair moved together."
+            "note": "Dash (Zeeshan), American Eagle (Aditya), 52 600 39, Pair moved together."
           },
           {
             "date": "18 Jul",
             "venue": "PUN",
             "clock": "1000m inner sand (-4)",
-            "note": "American Eagle (Aditya), Bubbly Boy (Zeeshan ), 1-11 800 55, 600 41, Former finished a length ahead."
+            "note": "American Eagle (Aditya), Bubbly Boy (Zeeshan), 1-11 800 55, 600 41, Former finished a length ahead."
           }
         ]
       },
@@ -1960,7 +1960,7 @@ export const races: Race[] = [
         "last5": "1-4-3-5-2-.",
         "tissue": "33/10",
         "rank": 3,
-        "verdict": "Last: 13 Sep 26 PUN 1200M 2/11 beaten 1.75 at 17/10 off 50, 56kg. 84 days out. HCP 49. Latest work 12 Nov PUN: Invictor (Nazil ) 50 600 In 38 Moved well.",
+        "verdict": "Last: 13 Sep 26 PUN 1200M 2/11 beaten 1.75 at 17/10 off 50, 56kg. 84 days out. HCP 49. Latest work 12 Nov PUN: Invictor (Nazil) 50 600 In 38 Moved well.",
         "similar": "Nearest trip: 13 Sep 26 PUN 1200M For Horses, 2/11 beaten 1.75 vs ZAYYAN.",
         "form": [
           {
@@ -2017,25 +2017,25 @@ export const races: Race[] = [
             "date": "12 Nov",
             "venue": "PUN",
             "clock": "800m inner sand (-10)",
-            "note": "Invictor (Nazil ) 50 600 In 38 Moved well."
+            "note": "Invictor (Nazil) 50 600 In 38 Moved well."
           },
           {
             "date": "31 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-6)",
-            "note": "Invictor (Nazil ) 54 600 In 40 Moved freely."
+            "note": "Invictor (Nazil) 54 600 In 40 Moved freely."
           },
           {
             "date": "16 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-2)",
-            "note": "Invictor (Bhawani ) 58 600 43, Unextended."
+            "note": "Invictor (Bhawani) 58 600 43, Unextended."
           },
           {
             "date": "11 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-8)",
-            "note": "Invictor (Bhawani ) 1-07 800 52, 600 38, A good display."
+            "note": "Invictor (Bhawani) 1-07 800 52, 600 38, A good display."
           }
         ]
       },
@@ -2055,7 +2055,7 @@ export const races: Race[] = [
         "last5": "2-2-8-6-7-.",
         "tissue": "131/8",
         "rank": 6,
-        "verdict": "Last: 29 Aug 26 PUN 1000M 7/8 beaten 9.75 at 20 off 50, 55.5kg. 99 days out. HCP 35. Latest work 21 Nov PUN: Eastern Monarch (V.Walkar ) 54 600/40 Easy",
+        "verdict": "Last: 29 Aug 26 PUN 1000M 7/8 beaten 9.75 at 20 off 50, 55.5kg. 99 days out. HCP 35. Latest work 21 Nov PUN: Eastern Monarch (V.Walkar) 54 600/40 Easy",
         "similar": "Nearest trip: 29 Aug 26 PUN 1000M Class 3, 7/8 beaten 9.75 vs DARCY.",
         "form": [
           {
@@ -2112,25 +2112,25 @@ export const races: Race[] = [
             "date": "21 Nov",
             "venue": "PUN",
             "clock": "800m inner sand (-6)",
-            "note": "Eastern Monarch (V.Walkar ) 54 600/40 Easy"
+            "note": "Eastern Monarch (V.Walkar) 54 600/40 Easy"
           },
           {
             "date": "26 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-4)",
-            "note": "Eastern Monarch (Ajinkya ) 56 600 42, Easy."
+            "note": "Eastern Monarch (Ajinkya) 56 600 42, Easy."
           },
           {
             "date": "22 Aug",
             "venue": "PUN",
             "clock": "1000m inner sand (-7)",
-            "note": "Eastern Monarch (Gore ) 1-08 800 52, 600 39, Moved nicely."
+            "note": "Eastern Monarch (Gore) 1-08 800 52, 600 39, Moved nicely."
           },
           {
             "date": "08 Aug",
             "venue": "PUN",
             "clock": "1000m inner sand (-8)",
-            "note": "Baiilee (Gore), Eastern Monarch (V.Walker ), 1-07 800 53, 600 40, Former finished 5Ls ahead."
+            "note": "Baiilee (Gore), Eastern Monarch (V.Walker), 1-07 800 53, 600 40, Former finished 5Ls ahead."
           }
         ]
       },
@@ -2150,7 +2150,7 @@ export const races: Race[] = [
         "last5": "7-1-4-4-2-.",
         "tissue": "23/8",
         "rank": 2,
-        "verdict": "Last: 31 Oct 26 PUN 1200M 2/10 beaten 0 at 17/10 off 41, 59.5kg. 36 days out. HCP 50. Latest work 25 Oct PUN: Azaadi (Kamble), Fire Away (Kaviraj ), 55 600 40, Pair moved together",
+        "verdict": "Last: 31 Oct 26 PUN 1200M 2/10 beaten 0 at 17/10 off 41, 59.5kg. 36 days out. HCP 50. Latest work 04 Dec MUM: Azaadi (Kaviraj) 56 600/40 Handy",
         "similar": "Nearest trip: 31 Oct 26 PUN 1200M Class 4, 2/10 beaten 0 vs APPALACHIAN.",
         "form": [
           {
@@ -2204,28 +2204,28 @@ export const races: Race[] = [
         ],
         "work": [
           {
+            "date": "04 Dec",
+            "venue": "MUM",
+            "clock": "800m inner sand (-4)",
+            "note": "Azaadi (Kaviraj) 56 600/40 Handy"
+          },
+          {
             "date": "25 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-5)",
-            "note": "Azaadi (Kamble), Fire Away (Kaviraj ), 55 600 40, Pair moved together"
+            "note": "Azaadi (Kamble), Fire Away (Kaviraj), 55 600 40, Pair moved together"
           },
           {
             "date": "19 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-11)",
-            "note": "Priority Road (N.B.Kuldeep), Azaadi (Shrikant ), 49 600 36, Latter started 2Ls behind & finished level, pair to note."
+            "note": "Priority Road (N.B.Kuldeep), Azaadi (Shrikant), 49 600 36, Latter started 2Ls behind & finished level, pair to note."
           },
           {
             "date": "13 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-10)",
-            "note": "Tranquila (App), Azaadi (Shrikant ), 50 600 37, Pair moved well."
-          },
-          {
-            "date": "28 Sep",
-            "venue": "PUN",
-            "clock": "800m inner sand (-10)",
-            "note": "Azaadi (Kaviraj ) 50 600 37, Impressed."
+            "note": "Tranquila (App), Azaadi (Shrikant), 50 600 37, Pair moved well."
           }
         ]
       },
@@ -2245,7 +2245,7 @@ export const races: Race[] = [
         "last5": "1-2-.",
         "tissue": "19/2",
         "rank": 4,
-        "verdict": "Last: 01 Jan 26 KOL 1200M 2/5 beaten 0.5 at 13/20 off ?, 57kg. 339 days out. 3.5kg claim. HCP 40. Latest work 03 Dec MUM: Cosmology (Siddharth), Valle'e Dela Loire (Neeraj ), 1-07 800/52, 600/39 Former moved well",
+        "verdict": "Last: 01 Jan 26 KOL 1200M 2/5 beaten 0.5 at 13/20 off ?, 57kg. 339 days out. 3.5kg claim. HCP 40. Latest work 03 Dec MUM: Cosmology (Siddharth), Valle'e Dela Loire (Neeraj), 1-07 800/52, 600/39 Former moved well",
         "similar": "Nearest trip: 01 Jan 26 KOL 1200M For Horses, 2/5 beaten 0.5 vs LUTHER.",
         "form": [
           {
@@ -2278,25 +2278,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "1000m inner sand (-8)",
-            "note": "Cosmology (Siddharth), Valle'e Dela Loire (Neeraj ), 1-07 800/52, 600/39 Former moved well"
+            "note": "Cosmology (Siddharth), Valle'e Dela Loire (Neeraj), 1-07 800/52, 600/39 Former moved well"
           },
           {
             "date": "01 Dec",
             "venue": "MUM",
             "clock": "800m inner sand (-4)",
-            "note": "Namiri (Neeraj), Cosmology (Siddharth ), 56 600/41 Pair easy"
+            "note": "Namiri (Neeraj), Cosmology (Siddharth), 56 600/41 Pair easy"
           },
           {
             "date": "29 Nov",
             "venue": "MUM",
             "clock": "600m inner sand (-5)",
-            "note": "Jaandaar (Vivek G), Cosmology (Siddharth ), 40 Pair easy"
+            "note": "Jaandaar (Vivek G), Cosmology (Siddharth), 40 Pair easy"
           },
           {
             "date": "16 Nov",
             "venue": "PUN",
             "clock": "1400m gate practice (-16)",
-            "note": "D'Artagnan (Kirtish), Cosmology (app), Zacharias (P.Dhebe), Delilah (Ajinkya), Golden Heart (Gore), Western Star (Avinash), Nicolo (Md Akram), Gray (Vishal), Thunder (Siddharth), Word Of Honour (S.J.Sunil ), 1-29:65 600/35 3, 4, 5, 2 & 5, Thunder & Word Of Honour were slowly off from gate. Note D'Artagnan & Cosmology."
+            "note": "D'Artagnan (Kirtish), Cosmology (app), Zacharias (P.Dhebe), Delilah (Ajinkya), Golden Heart (Gore), Western Star (Avinash), Nicolo (Md Akram), Gray (Vishal), Thunder (Siddharth), Word Of Honour (S.J.Sunil), 1-29:65 600/35 3, 4, 5, 2 & 5, Thunder & Word Of Honour were slowly off from gate. Note D'Artagnan & Cosmology."
           }
         ]
       }
@@ -2334,7 +2334,7 @@ export const races: Race[] = [
         "last5": "3-2-3-3-7-.",
         "tissue": "77/10",
         "rank": 2,
-        "verdict": "Last: 05 Nov 26 PUN 1200M 7/8 beaten 7.25 at 9 off 107, 59kg. 31 days out. HCP 101. Latest work 01 Dec MUM: Bee Magical (Neeraj), Market King (C.S. Jodha ), 1-23 1000/1-08, 800/54, 600/41 Former finished 2ls ahead",
+        "verdict": "Last: 05 Nov 26 PUN 1200M 7/8 beaten 7.25 at 9 off 107, 59kg. 31 days out. HCP 101. Latest work 01 Dec MUM: Bee Magical (Neeraj), Market King (C.S. Jodha), 1-23 1000/1-08, 800/54, 600/41 Former finished 2ls ahead",
         "similar": "Nearest trip: 05 Nov 26 PUN 1200M Class 1, 7/8 beaten 7.25 vs CREDENCE.",
         "form": [
           {
@@ -2391,25 +2391,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "MUM",
             "clock": "1200m inner sand (-7)",
-            "note": "Bee Magical (Neeraj), Market King (C.S. Jodha ), 1-23 1000/1-08, 800/54, 600/41 Former finished 2ls ahead"
+            "note": "Bee Magical (Neeraj), Market King (C.S. Jodha), 1-23 1000/1-08, 800/54, 600/41 Former finished 2ls ahead"
           },
           {
             "date": "30 Oct",
             "venue": "PUN",
             "clock": "600m inner sand (-4)",
-            "note": "Market King (Hamir ) 41 Easy."
+            "note": "Market King (Hamir) 41 Easy."
           },
           {
             "date": "10 Sep",
             "venue": "PUN",
             "clock": "800m inner sand (-6)",
-            "note": "Market King (Vishal ) 54 600 40, Handy."
+            "note": "Market King (Vishal) 54 600 40, Handy."
           },
           {
             "date": "23 Aug",
             "venue": "PUN",
             "clock": "1000m inner sand (-10)",
-            "note": "Market King (Vivek G ) 1-05 800 51, 600 39, Pleased."
+            "note": "Market King (Vivek G) 1-05 800 51, 600 39, Pleased."
           }
         ]
       },
@@ -2429,7 +2429,7 @@ export const races: Race[] = [
         "last5": "4-1-4-4-4-.",
         "tissue": "147/8",
         "rank": 4,
-        "verdict": "Last: 27 Sep 26 PUN 1200M 4/5 beaten 4 at 15 off 108, 51.5kg. 70 days out. HCP 93. Latest work 01 Dec MUM: Social Butterfly (Sandesh ) 1-04 800/50, 600/38 Impressed",
+        "verdict": "Last: 27 Sep 26 PUN 1200M 4/5 beaten 4 at 15 off 108, 51.5kg. 70 days out. HCP 93. Latest work 01 Dec MUM: Social Butterfly (Sandesh) 1-04 800/50, 600/38 Impressed",
         "similar": "Nearest trip: 27 Sep 26 PUN 1200M For Horses, 4/5 beaten 4 vs MISS AMERICAN PIE.",
         "form": [
           {
@@ -2486,25 +2486,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "MUM",
             "clock": "1000m inner sand (-11)",
-            "note": "Social Butterfly (Sandesh ) 1-04 800/50, 600/38 Impressed"
+            "note": "Social Butterfly (Sandesh) 1-04 800/50, 600/38 Impressed"
           },
           {
             "date": "24 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-12)",
-            "note": "Social Butterfly (Mosin ) 1-03 800/50, 600/38 Impressed"
+            "note": "Social Butterfly (Mosin) 1-03 800/50, 600/38 Impressed"
           },
           {
             "date": "13 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-12)",
-            "note": "Social Butterfly (Mosin ) 1-3 800 In 50 600 In 38 Pleased."
+            "note": "Social Butterfly (Mosin) 1-3 800 In 50 600 In 38 Pleased."
           },
           {
             "date": "06 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-12)",
-            "note": "Menorca (N.Bhosale), Social Butterfly (Mosin ), 1-3 800 In 49 600 In 38 Former moved nicely & finished level."
+            "note": "Menorca (N.Bhosale), Social Butterfly (Mosin), 1-3 800 In 49 600 In 38 Former moved nicely & finished level."
           }
         ]
       },
@@ -2524,7 +2524,7 @@ export const races: Race[] = [
         "last5": "1-4-5-2-3-.",
         "tissue": "1/4",
         "rank": 1,
-        "verdict": "Last: 17 Jul 26 PUN 1400M 3/5 beaten 2.5 at 20 off 105, 60.5kg. 142 days out. 5kg claim. HCP 122. Latest work 30 Nov MUM: Western Star (RB ) 1-14 1000/1-02, 800/49, 600/35 Worked well",
+        "verdict": "Last: 17 Jul 26 PUN 1400M 3/5 beaten 2.5 at 20 off 105, 60.5kg. 142 days out. 5kg claim. HCP 122. Latest work 30 Nov MUM: Western Star (RB) 1-14 1000/1-02, 800/49, 600/35 Worked well",
         "similar": "Nearest trip: 17 Jul 26 PUN 1400M Class 1, 3/5 beaten 2.5 vs SOVEREIGN KING.",
         "form": [
           {
@@ -2581,19 +2581,19 @@ export const races: Race[] = [
             "date": "30 Nov",
             "venue": "MUM",
             "clock": "1200m outer sand (-16)",
-            "note": "Western Star (RB ) 1-14 1000/1-02, 800/49, 600/35 Worked well"
+            "note": "Western Star (RB) 1-14 1000/1-02, 800/49, 600/35 Worked well"
           },
           {
             "date": "20 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-12)",
-            "note": "Western Star (Avinash ) 1-03 800/51, 600/40 Easy"
+            "note": "Western Star (Avinash) 1-03 800/51, 600/40 Easy"
           },
           {
             "date": "16 Nov",
             "venue": "PUN",
             "clock": "1400m gate practice (-16)",
-            "note": "D'Artagnan (Kirtish), Cosmology (app), Zacharias (P.Dhebe), Delilah (Ajinkya), Golden Heart (Gore), Western Star (Avinash), Nicolo (Md Akram), Gray (Vishal), Thunder (Siddharth), Word Of Honour (S.J.Sunil ), 1-29:65 600/35 3, 4, 5, 2 & 5, Thunder & Word Of Honour were slowly off from gate. Note D'Artagnan & Cosmology."
+            "note": "D'Artagnan (Kirtish), Cosmology (app), Zacharias (P.Dhebe), Delilah (Ajinkya), Golden Heart (Gore), Western Star (Avinash), Nicolo (Md Akram), Gray (Vishal), Thunder (Siddharth), Word Of Honour (S.J.Sunil), 1-29:65 600/35 3, 4, 5, 2 & 5, Thunder & Word Of Honour were slowly off from gate. Note D'Artagnan & Cosmology."
           }
         ]
       },
@@ -2613,7 +2613,7 @@ export const races: Race[] = [
         "last5": "1-1-1-1-2-.",
         "tissue": "107/8",
         "rank": 3,
-        "verdict": "Last: 05 Nov 26 PUN 1200M 2/8 beaten 2.5 at 12 off 100, 55.5kg. 31 days out. HCP 96. Latest work 30 Nov MUM: Ashwa Veeram (App), Azadi (Kaviraj ), 51 600/36 Pair worked well",
+        "verdict": "Last: 05 Nov 26 PUN 1200M 2/8 beaten 2.5 at 12 off 100, 55.5kg. 31 days out. HCP 96. Latest work 30 Nov MUM: Ashwa Veeram (App), Azadi (Kaviraj), 51 600/36 Pair worked well",
         "similar": "Nearest trip: 05 Nov 26 PUN 1200M Class 1, 2/8 beaten 2.5 vs CREDENCE.",
         "form": [
           {
@@ -2670,25 +2670,25 @@ export const races: Race[] = [
             "date": "30 Nov",
             "venue": "MUM",
             "clock": "800m inner sand (-9)",
-            "note": "Ashwa Veeram (App), Azadi (Kaviraj ), 51 600/36 Pair worked well"
+            "note": "Ashwa Veeram (App), Azadi (Kaviraj), 51 600/36 Pair worked well"
           },
           {
             "date": "23 Nov",
             "venue": "PUN",
             "clock": "600m inner sand (-7)",
-            "note": "Ashwa Veeram (Kaviraj), Sukoon (J.Chinoy ), 38 Pair moved together"
+            "note": "Ashwa Veeram (Kaviraj), Sukoon (J.Chinoy), 38 Pair moved together"
           },
           {
             "date": "24 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-9)",
-            "note": "Ashwa Veeram (Kaviraj), Ashwa Kanchenjunga (Kamble ), 1-06 800 52, 600 40, Pair easy"
+            "note": "Ashwa Veeram (Kaviraj), Ashwa Kanchenjunga (Kamble), 1-06 800 52, 600 40, Pair easy"
           },
           {
             "date": "07 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Ashwa Veeram (Kaviraj ) 52 600 40, Easy."
+            "note": "Ashwa Veeram (Kaviraj) 52 600 40, Easy."
           }
         ]
       },
@@ -2708,7 +2708,7 @@ export const races: Race[] = [
         "last5": "2-1-1-4-3-.",
         "tissue": "24/1",
         "rank": 5,
-        "verdict": "Last: 05 Nov 26 PUN 1200M 3/8 beaten 4.5 at 5/2 off 94, 52.5kg. 31 days out. HCP 80. Latest work 29 Nov MUM: Fourth Wing (A. Gaikwad ) 1-06 800/51, 600/37 Pleased",
+        "verdict": "Last: 05 Nov 26 PUN 1200M 3/8 beaten 4.5 at 5/2 off 94, 52.5kg. 31 days out. HCP 80. Latest work 29 Nov MUM: Fourth Wing (A. Gaikwad) 1-06 800/51, 600/37 Pleased",
         "similar": "Nearest trip: 05 Nov 26 PUN 1200M Class 1, 3/8 beaten 4.5 vs CREDENCE.",
         "form": [
           {
@@ -2765,25 +2765,25 @@ export const races: Race[] = [
             "date": "29 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-9)",
-            "note": "Fourth Wing (A. Gaikwad ) 1-06 800/51, 600/37 Pleased"
+            "note": "Fourth Wing (A. Gaikwad) 1-06 800/51, 600/37 Pleased"
           },
           {
             "date": "22 Nov",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Fourth Wing (A. Gaikwad ) 52 600/37 Moved freely"
+            "note": "Fourth Wing (A. Gaikwad) 52 600/37 Moved freely"
           },
           {
             "date": "29 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-9)",
-            "note": "Fourth Wing (Akshay G ) 51 600 In 37 Moved fluently."
+            "note": "Fourth Wing (Akshay G) 51 600 In 37 Moved fluently."
           },
           {
             "date": "08 Oct",
             "venue": "PUN",
             "clock": "600m inner sand (-7)",
-            "note": "Fourth Wing (Akshay G ) 38 Unextended."
+            "note": "Fourth Wing (Akshay G) 38 Unextended."
           }
         ]
       },
@@ -2803,7 +2803,7 @@ export const races: Race[] = [
         "last5": "4-3-7-5-8-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 05 Nov 26 PUN 1200M 8/8 beaten 12.75 at 20 off 96, 53.5kg. 31 days out. HCP 68. Latest work 30 Nov MUM: It's My Time (Mosin ) 1-03 800/51, 600/39 Easy",
+        "verdict": "Last: 05 Nov 26 PUN 1200M 8/8 beaten 12.75 at 20 off 96, 53.5kg. 31 days out. HCP 68. Latest work 30 Nov MUM: It's My Time (Mosin) 1-03 800/51, 600/39 Easy",
         "similar": "Nearest trip: 05 Nov 26 PUN 1200M Class 1, 8/8 beaten 12.75 vs CREDENCE.",
         "form": [
           {
@@ -2860,25 +2860,25 @@ export const races: Race[] = [
             "date": "30 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-12)",
-            "note": "It's My Time (Mosin ) 1-03 800/51, 600/39 Easy"
+            "note": "It's My Time (Mosin) 1-03 800/51, 600/39 Easy"
           },
           {
             "date": "23 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-10)",
-            "note": "Noraiah (N.Bhosale), It's My Time (J.Chinoy ), 1-05 800/51, 600/38 Former moved fluently & finished level"
+            "note": "Noraiah (N.Bhosale), It's My Time (J.Chinoy), 1-05 800/51, 600/38 Former moved fluently & finished level"
           },
           {
             "date": "03 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-10)",
-            "note": "Golden Dancer (Mosin), It's My Time (N.Bhosale ), 1-05 800 51, 600 39, Former finished 2Ls ahead."
+            "note": "Golden Dancer (Mosin), It's My Time (N.Bhosale), 1-05 800 51, 600 39, Former finished 2Ls ahead."
           },
           {
             "date": "25 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-10)",
-            "note": "It's My Time (N.Bhosale), Giacomo (Mosin ), 1-05 800 50, 600 38, Pair worked well."
+            "note": "It's My Time (N.Bhosale), Giacomo (Mosin), 1-05 800 50, 600 38, Pair worked well."
           }
         ]
       },
@@ -2898,7 +2898,7 @@ export const races: Race[] = [
         "last5": "6-3-5-1-6-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 05 Nov 26 PUN 1200M 6/8 beaten 7.25 at 9/2 off 90, 50.5kg. 31 days out. HCP 67. Latest work 03 Dec MUM: Scaramouche (T.S. Jodha ) 41 Unextended",
+        "verdict": "Last: 05 Nov 26 PUN 1200M 6/8 beaten 7.25 at 9/2 off 90, 50.5kg. 31 days out. HCP 67. Latest work 03 Dec MUM: Scaramouche (T.S. Jodha) 41 Unextended",
         "similar": "Nearest trip: 05 Nov 26 PUN 1200M Class 1, 6/8 beaten 7.25 vs CREDENCE.",
         "form": [
           {
@@ -2955,25 +2955,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "600m inner sand (-4)",
-            "note": "Scaramouche (T.S. Jodha ) 41 Unextended"
+            "note": "Scaramouche (T.S. Jodha) 41 Unextended"
           },
           {
             "date": "29 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-9)",
-            "note": "Scaramouche (T.S. Jodha ) 1-06 800/52, 600/38 Pushed"
+            "note": "Scaramouche (T.S. Jodha) 1-06 800/52, 600/38 Pushed"
           },
           {
             "date": "22 Nov",
             "venue": "MUM",
             "clock": "600m inner sand (-7)",
-            "note": "Scaramouche (T.S. Jodha ) 38 Easy"
+            "note": "Scaramouche (T.S. Jodha) 38 Easy"
           },
           {
             "date": "22 Nov",
             "venue": "MUM",
             "clock": "600m inner sand (-7)",
-            "note": "Scaramouche (T.S. Jodha ) 38 Easy"
+            "note": "Scaramouche (T.S. Jodha) 38 Easy"
           }
         ]
       },
@@ -2993,7 +2993,7 @@ export const races: Race[] = [
         "last5": "4-5-5-4-5-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 05 Nov 26 PUN 1200M 5/8 beaten 6.75 at 15 off 90, 50.5kg. 31 days out. HCP 68. Latest work 03 Dec MUM: Mojito (Parmar ) 52 600/39 Unextended",
+        "verdict": "Last: 05 Nov 26 PUN 1200M 5/8 beaten 6.75 at 15 off 90, 50.5kg. 31 days out. HCP 68. Latest work 03 Dec MUM: Mojito (Parmar) 52 600/39 Unextended",
         "similar": "Nearest trip: 05 Nov 26 PUN 1200M Class 1, 5/8 beaten 6.75 vs CREDENCE.",
         "form": [
           {
@@ -3050,25 +3050,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "800m inner sand (-8)",
-            "note": "Mojito (Parmar ) 52 600/39 Unextended"
+            "note": "Mojito (Parmar) 52 600/39 Unextended"
           },
           {
             "date": "03 Nov",
             "venue": "PUN",
             "clock": "600m inner sand (-6)",
-            "note": "Mojito (Rb ) 39 Easy."
+            "note": "Mojito (Rb) 39 Easy."
           },
           {
             "date": "28 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Mojito (Parmar ) 52 600 38, Easy"
+            "note": "Mojito (Parmar) 52 600 38, Easy"
           },
           {
             "date": "07 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-9)",
-            "note": "Miami Vice (Parmar), Mojito (D.A. Naik ), 51 600 37, Former moved well & finished 2Ls ahead."
+            "note": "Miami Vice (Parmar), Mojito (D.A. Naik), 51 600 37, Former moved well & finished 2Ls ahead."
           }
         ]
       }
@@ -3106,7 +3106,7 @@ export const races: Race[] = [
         "last5": "4-4-2-1-4-.",
         "tissue": "107/8",
         "rank": 7,
-        "verdict": "Last: 05 Sep 26 HYD 1600M 4/8 beaten 9 at 10 off 43, 56kg. 92 days out. HCP 22. Latest work 03 Dec MUM: Asterion (Bhawani ) 52 600/39 Moved freely",
+        "verdict": "Last: 05 Sep 26 HYD 1600M 4/8 beaten 9 at 10 off 43, 56kg. 92 days out. HCP 22. Latest work 03 Dec MUM: Asterion (Bhawani) 52 600/39 Moved freely",
         "similar": "Nearest trip: 05 Sep 26 HYD 1600M Term Race, 4/8 beaten 9 vs IRON MIRAGE.",
         "form": [
           {
@@ -3163,25 +3163,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "800m inner sand (-8)",
-            "note": "Asterion (Bhawani ) 52 600/39 Moved freely"
+            "note": "Asterion (Bhawani) 52 600/39 Moved freely"
           },
           {
             "date": "28 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-8)",
-            "note": "Asterion (Bhawani ) 1-07 800/53, 600/40 Urged"
+            "note": "Asterion (Bhawani) 1-07 800/53, 600/40 Urged"
           },
           {
             "date": "16 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-5)",
-            "note": "Asterion (C.S.Jodha ) 1-10 800/55, 600/41 Urged"
+            "note": "Asterion (C.S.Jodha) 1-10 800/55, 600/41 Urged"
           },
           {
             "date": "29 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Asterion (C.S.Jodha ) 52 600 In 39 Urged."
+            "note": "Asterion (C.S.Jodha) 52 600 In 39 Urged."
           }
         ]
       },
@@ -3201,7 +3201,7 @@ export const races: Race[] = [
         "last5": "1-2-9-4-4-.",
         "tissue": "11/8",
         "rank": 1,
-        "verdict": "Last: 31 Oct 26 PUN 1200M 4/10 beaten 0.75 at 12 off 35, 56.5kg. 36 days out. 1.5kg claim. HCP 40. Latest work 28 Oct PUN: Bohemian Rhapsody (Nazil ) 41 Easy",
+        "verdict": "Last: 31 Oct 26 PUN 1200M 4/10 beaten 0.75 at 12 off 35, 56.5kg. 36 days out. 1.5kg claim. HCP 40. Latest work 28 Oct PUN: Bohemian Rhapsody (Nazil) 41 Easy",
         "similar": "Nearest trip: 31 Oct 26 PUN 1200M Class 4, 4/10 beaten 0.75 vs APPALACHIAN.",
         "form": [
           {
@@ -3258,25 +3258,25 @@ export const races: Race[] = [
             "date": "28 Oct",
             "venue": "PUN",
             "clock": "600m inner sand (-4)",
-            "note": "Bohemian Rhapsody (Nazil ) 41 Easy"
+            "note": "Bohemian Rhapsody (Nazil) 41 Easy"
           },
           {
             "date": "21 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-4)",
-            "note": "Bohemian Rhapsody (Nazil ) 56 600 40, Moved freely."
+            "note": "Bohemian Rhapsody (Nazil) 56 600 40, Moved freely."
           },
           {
             "date": "23 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-8)",
-            "note": "Bohemian Rhapsody (Sharukh ) 1-07 800 53, 600 41, Easy."
+            "note": "Bohemian Rhapsody (Sharukh) 1-07 800 53, 600 41, Easy."
           },
           {
             "date": "17 Sep",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Bohemian Rhapsody (Sharukh ) 52 600 37, Stretched."
+            "note": "Bohemian Rhapsody (Sharukh) 52 600 37, Stretched."
           }
         ]
       },
@@ -3296,7 +3296,7 @@ export const races: Race[] = [
         "last5": "4-5-5-4-4-.",
         "tissue": "39/8",
         "rank": 2,
-        "verdict": "Last: 15 Nov 26 PUN 1200M 4/11 beaten 3.5 at 5/4 off 35, 56.5kg. 21 days out. HCP 31. Latest work 28 Nov MUM: Menorca (Mosin), Mystica (N.Bhosale ), 1-05 800/51, 600/38 Pair moved nicely",
+        "verdict": "Last: 15 Nov 26 PUN 1200M 4/11 beaten 3.5 at 5/4 off 35, 56.5kg. 21 days out. HCP 31. Latest work 28 Nov MUM: Menorca (Mosin), Mystica (N.Bhosale), 1-05 800/51, 600/38 Pair moved nicely",
         "similar": "Nearest trip: 15 Nov 26 PUN 1200M Class 4, 4/11 beaten 3.5 vs RULES.",
         "form": [
           {
@@ -3353,25 +3353,25 @@ export const races: Race[] = [
             "date": "28 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-10)",
-            "note": "Menorca (Mosin), Mystica (N.Bhosale ), 1-05 800/51, 600/38 Pair moved nicely"
+            "note": "Menorca (Mosin), Mystica (N.Bhosale), 1-05 800/51, 600/38 Pair moved nicely"
           },
           {
             "date": "06 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-12)",
-            "note": "Menorca (N.Bhosale), Social Butterfly (Mosin ), 1-3 800 In 49 600 In 38 Former moved nicely & finished level."
+            "note": "Menorca (N.Bhosale), Social Butterfly (Mosin), 1-3 800 In 49 600 In 38 Former moved nicely & finished level."
           },
           {
             "date": "30 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-10)",
-            "note": "Menorca (N.Bhosale), Commanchero (Gore ), 50 600 In 37 Former stretched out well & finished 5ls ahead."
+            "note": "Menorca (N.Bhosale), Commanchero (Gore), 50 600 In 37 Former stretched out well & finished 5ls ahead."
           },
           {
             "date": "23 Oct",
             "venue": "PUN",
             "clock": "1200m inner sand (-11)",
-            "note": "Menorca (Mosin ) 1-19 1000/1-06, 800/52, 600/40 pleased."
+            "note": "Menorca (Mosin) 1-19 1000/1-06, 800/52, 600/40 pleased."
           }
         ]
       },
@@ -3461,7 +3461,7 @@ export const races: Race[] = [
         "last5": "4-2-.",
         "tissue": "77/10",
         "rank": 4,
-        "verdict": "Last: 12 Feb 26 MUM 1400M 2/7 beaten 1.25 at 15/4 off ?, 54.5kg. 297 days out. HCP 27. Latest work 03 Dec MUM: Cherubine (Neeraj), Rosario (Yash ), 1-36 1200/1-21, 1000/1-06, 800/53, 600/39 Former started 4ls behind & moved well to finished 3ls ahead",
+        "verdict": "Last: 12 Feb 26 MUM 1400M 2/7 beaten 1.25 at 15/4 off ?, 54.5kg. 297 days out. HCP 27. Latest work 03 Dec MUM: Cherubine (Neeraj), Rosario (Yash), 1-36 1200/1-21, 1000/1-06, 800/53, 600/39 Former started 4ls behind & moved well to finished 3ls ahead",
         "similar": "Nearest trip: 12 Feb 26 MUM 1400M Maiden, 2/7 beaten 1.25 vs ENRICH.",
         "form": [
           {
@@ -3494,25 +3494,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "1400m inner sand (-9)",
-            "note": "Cherubine (Neeraj), Rosario (Yash ), 1-36 1200/1-21, 1000/1-06, 800/53, 600/39 Former started 4ls behind & moved well to finished 3ls ahead"
+            "note": "Cherubine (Neeraj), Rosario (Yash), 1-36 1200/1-21, 1000/1-06, 800/53, 600/39 Former started 4ls behind & moved well to finished 3ls ahead"
           },
           {
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "1000m inner sand (-5)",
-            "note": "Cherubine (Neeraj), Rosario (Kirtish ), 1-10 600/40 Former finished 2ls ahead"
+            "note": "Cherubine (Neeraj), Rosario (Kirtish), 1-10 600/40 Former finished 2ls ahead"
           },
           {
             "date": "01 Dec",
             "venue": "MUM",
             "clock": "1200m inner sand (-4)",
-            "note": "Cherubine (Neeraj), Rosario (Kirtish ), 1-26 1000/1-11, 800/57, 600/43 Pair moved together"
+            "note": "Cherubine (Neeraj), Rosario (Kirtish), 1-26 1000/1-11, 800/57, 600/43 Pair moved together"
           },
           {
             "date": "30 Nov",
             "venue": "MUM",
             "clock": "1200m outer sand (-15)",
-            "note": "Cherubine (Neeraj), Britannia (Vivek G ), 1-15 1000/1-01, 800/48, 600/34 Former strode out well & finished 3ls ahead"
+            "note": "Cherubine (Neeraj), Britannia (Vivek G), 1-15 1000/1-01, 800/48, 600/34 Former strode out well & finished 3ls ahead"
           }
         ]
       },
@@ -3532,7 +3532,7 @@ export const races: Race[] = [
         "last5": "2-.",
         "tissue": "69/8",
         "rank": 6,
-        "verdict": "Last: 15 Nov 26 PUN 1200M 2/14 beaten 2.25 at 11/4 off ?, 56kg. 21 days out. HCP 26. Latest work 01 Dec MUM: Cornucopia (Vivek G ) 1-21 1000/1-06, 800/52, 600/39 Worked well",
+        "verdict": "Last: 15 Nov 26 PUN 1200M 2/14 beaten 2.25 at 11/4 off ?, 56kg. 21 days out. HCP 26. Latest work 01 Dec MUM: Cornucopia (Vivek G) 1-21 1000/1-06, 800/52, 600/39 Worked well",
         "similar": "Nearest trip: 15 Nov 26 PUN 1200M Maiden, 2/14 beaten 2.25 vs QUEEN'S COVENANT.",
         "form": [
           {
@@ -3553,25 +3553,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "MUM",
             "clock": "1200m inner sand (-9)",
-            "note": "Cornucopia (Vivek G ) 1-21 1000/1-06, 800/52, 600/39 Worked well"
+            "note": "Cornucopia (Vivek G) 1-21 1000/1-06, 800/52, 600/39 Worked well"
           },
           {
             "date": "24 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-8)",
-            "note": "Ocean Of Love (S.J.Sunil), Cornucopia (Parmar ), 1-07 800/52, 600/40 Former moved fluently & finished 6ls ahead"
+            "note": "Ocean Of Love (S.J.Sunil), Cornucopia (Parmar), 1-07 800/52, 600/40 Former moved fluently & finished 6ls ahead"
           },
           {
             "date": "10 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-6)",
-            "note": "Cornucopia (Yash), Paloma (S.J. Sunil ), 1-09 800 53, 600 39 Former started 3Ls behind & finished together."
+            "note": "Cornucopia (Yash), Paloma (S.J. Sunil), 1-09 800 53, 600 39 Former started 3Ls behind & finished together."
           },
           {
             "date": "28 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-3)",
-            "note": "Golden Gun (S.J.Sunil), Cornucopia (Yash ), 57 600 42, Pair level"
+            "note": "Golden Gun (S.J.Sunil), Cornucopia (Yash), 57 600 42, Pair level"
           }
         ]
       },
@@ -3591,7 +3591,7 @@ export const races: Race[] = [
         "last5": "6-5-11-7-8-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 15 Nov 26 PUN 1200M 8/11 beaten 11.5 at 20 off 32, 55kg. 21 days out. HCP 9. Latest work 02 Dec MUM: Floyd (S.J. Sunil ) 53 Easy",
+        "verdict": "Last: 15 Nov 26 PUN 1200M 8/11 beaten 11.5 at 20 off 32, 55kg. 21 days out. HCP 9. Latest work 02 Dec MUM: Floyd (S.J. Sunil) 53 Easy",
         "similar": "Nearest trip: 15 Nov 26 PUN 1200M Class 4, 8/11 beaten 11.5 vs RULES.",
         "form": [
           {
@@ -3648,25 +3648,25 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "800m inner sand (-7)",
-            "note": "Floyd (S.J. Sunil ) 53 Easy"
+            "note": "Floyd (S.J. Sunil) 53 Easy"
           },
           {
             "date": "03 Sep",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Floyd (S.J.Sunil), Adonis (Gore ), 52 600 39, Former finished 4Ls ahead."
+            "note": "Floyd (S.J.Sunil), Adonis (Gore), 52 600 39, Former finished 4Ls ahead."
           },
           {
             "date": "16 Aug",
             "venue": "PUN",
             "clock": "1400m inner sand (-9)",
-            "note": "Mansa Musa (T.S.Jodha), Floyd (Vinod ), 1-36 1200 1-21, 1000 1-06, 800 52, 600 39, Former moved nicely & finished 3Ls ahead."
+            "note": "Mansa Musa (T.S.Jodha), Floyd (Vinod), 1-36 1200 1-21, 1000 1-06, 800 52, 600 39, Former moved nicely & finished 3Ls ahead."
           },
           {
             "date": "08 Aug",
             "venue": "PUN",
             "clock": "1000m inner sand (-9)",
-            "note": "Nebula (T.S.Jodha), Floyd (Vinod ), 1-06 800 51, 600 38, Pair shaped well."
+            "note": "Nebula (T.S.Jodha), Floyd (Vinod), 1-06 800 51, 600 38, Pair shaped well."
           }
         ]
       },
@@ -3686,7 +3686,7 @@ export const races: Race[] = [
         "last5": "13-8-9-5-15-.",
         "tissue": "24/1",
         "rank": 10,
-        "verdict": "Last: 15 Nov 26 PUN 1600M 15/15 beaten 14.25 at 20 off 32, 54kg. 21 days out. HCP -9. Latest work 28 Sep PUN: Latios (Prasad ) 54 600 39, Handy.",
+        "verdict": "Last: 15 Nov 26 PUN 1600M 15/15 beaten 14.25 at 20 off 32, 54kg. 21 days out. HCP -9. Latest work 28 Sep PUN: Latios (Prasad) 54 600 39, Handy.",
         "similar": "Nearest trip: 15 Nov 26 PUN 1600M Class 4, 15/15 beaten 14.25 vs RAINBOW CONNECTION.",
         "form": [
           {
@@ -3743,25 +3743,25 @@ export const races: Race[] = [
             "date": "28 Sep",
             "venue": "PUN",
             "clock": "800m inner sand (-6)",
-            "note": "Latios (Prasad ) 54 600 39, Handy."
+            "note": "Latios (Prasad) 54 600 39, Handy."
           },
           {
             "date": "10 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-9)",
-            "note": "Latios (Prasad), Chakar View (App ), 51 600 37, Former started 3Ls behind & moved well to finished level."
+            "note": "Latios (Prasad), Chakar View (App), 51 600 37, Former started 3Ls behind & moved well to finished level."
           },
           {
             "date": "21 Jul",
             "venue": "PUN",
             "clock": "600m inner sand (-7)",
-            "note": "Latios (Prasad ) 38 Easy."
+            "note": "Latios (Prasad) 38 Easy."
           },
           {
             "date": "17 Jul",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Latios (Prasad ) 52 600 39, Urged."
+            "note": "Latios (Prasad) 52 600 39, Urged."
           }
         ]
       },
@@ -3781,7 +3781,7 @@ export const races: Race[] = [
         "last5": "8-3-4-8-4-.",
         "tissue": "77/10",
         "rank": 5,
-        "verdict": "Last: 31 Oct 26 PUN 1400M 4/14 beaten 0 at 12 off 27, 56kg. 36 days out. HCP 27. Latest work 29 Nov MUM: Lotus (Sandesh), David (Ramswarup ), 1-10 600/41 Pair moved together",
+        "verdict": "Last: 31 Oct 26 PUN 1400M 4/14 beaten 0 at 12 off 27, 56kg. 36 days out. HCP 27. Latest work 29 Nov MUM: Lotus (Sandesh), David (Ramswarup), 1-10 600/41 Pair moved together",
         "similar": "Nearest trip: 31 Oct 26 PUN 1400M Maiden, 4/14 beaten 0 vs MYRINA.",
         "form": [
           {
@@ -3838,25 +3838,25 @@ export const races: Race[] = [
             "date": "29 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-5)",
-            "note": "Lotus (Sandesh), David (Ramswarup ), 1-10 600/41 Pair moved together"
+            "note": "Lotus (Sandesh), David (Ramswarup), 1-10 600/41 Pair moved together"
           },
           {
             "date": "24 Nov",
             "venue": "PUN",
             "clock": "800m inner sand (-5)",
-            "note": "David (Mustakim), Shimmer (Ramswarup ), 55 600/41 Pair easy"
+            "note": "David (Mustakim), Shimmer (Ramswarup), 55 600/41 Pair easy"
           },
           {
-            "date": "18 Nov",
-            "venue": "HYD",
-            "clock": "800m sand (-1)",
-            "note": "December Rain (Mohit Singh), David Livingston/Su Doku (Arjun ), 59 600/44 Former moved well"
+            "date": "03 Oct",
+            "venue": "PUN",
+            "clock": "1000m inner sand (-7)",
+            "note": "Sir Churchill (Ajinkya), David (Dashrath), 1-08 800 53, 600 40, Former finished a length ahead."
           },
           {
-            "date": "14 Nov",
-            "venue": "MYS",
-            "clock": "1000m outer sand (-3)",
-            "note": "Davids Delight (RB ) 1-12 800/55, 600/39 Moved well"
+            "date": "03 Sep",
+            "venue": "PUN",
+            "clock": "800m inner sand (-3)",
+            "note": "David (Md Akram) 57 600 42, Easy."
           }
         ]
       },
@@ -3876,7 +3876,7 @@ export const races: Race[] = [
         "last5": "5-6-8-8-8-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 31 Oct 26 PUN 1200M 8/10 beaten 9.25 at 20 off 27, 52.5kg. 36 days out. HCP 4. Latest work 30 Nov MUM: Ministry Of Time (Shubham), Queen Of Dreams (Prasad ), 1-07 800/53, 600/40 Level jump, former finished 2ls ahead",
+        "verdict": "Last: 31 Oct 26 PUN 1200M 8/10 beaten 9.25 at 20 off 27, 52.5kg. 36 days out. HCP 4. Latest work 30 Nov MUM: Ministry Of Time (Shubham), Queen Of Dreams (Prasad), 1-07 800/53, 600/40 Level jump, former finished 2ls ahead",
         "similar": "Nearest trip: 31 Oct 26 PUN 1200M Class 4, 8/10 beaten 9.25 vs APPALACHIAN.",
         "form": [
           {
@@ -3933,25 +3933,25 @@ export const races: Race[] = [
             "date": "30 Nov",
             "venue": "MUM",
             "clock": "1000m gate practice (-8)",
-            "note": "Ministry Of Time (Shubham), Queen Of Dreams (Prasad ), 1-07 800/53, 600/40 Level jump, former finished 2ls ahead"
+            "note": "Ministry Of Time (Shubham), Queen Of Dreams (Prasad), 1-07 800/53, 600/40 Level jump, former finished 2ls ahead"
           },
           {
             "date": "29 Nov",
             "venue": "MUM",
             "clock": "800m inner sand (-4)",
-            "note": "Queen Of Dreams (Prasad), Ministry Of Time (App ), 56 600/41 Pair easy"
+            "note": "Queen Of Dreams (Prasad), Ministry Of Time (App), 56 600/41 Pair easy"
           },
           {
             "date": "07 Oct",
             "venue": "PUN",
             "clock": "600m inner sand (-4)",
-            "note": "Ministry Of Time (Shubham ) 41 Unextended."
+            "note": "Ministry Of Time (Shubham) 41 Unextended."
           },
           {
             "date": "15 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-24)",
-            "note": "Queen Caroline (Shubham), Ministry Of Time (app ), 51 600 38, Former finished 2Ls ahead."
+            "note": "Queen Caroline (Shubham), Ministry Of Time (app), 51 600 38, Former finished 2Ls ahead."
           }
         ]
       }
@@ -3989,7 +3989,7 @@ export const races: Race[] = [
         "last5": "2-4-6-2-.",
         "tissue": "29/5",
         "rank": 5,
-        "verdict": "Last: 15 Nov 26 PUN 1200M 2/14 beaten 1.25 at 11/2 off 27, 54.5kg. 21 days out. HCP 25. Latest work 28 Nov MUM: Caradoc (N.Bhosale), Chilton Lodge (Mosin ), 1-04 800/52, 600/40 Pair moved well",
+        "verdict": "Last: 15 Nov 26 PUN 1200M 2/14 beaten 1.25 at 11/2 off 27, 54.5kg. 21 days out. HCP 25. Latest work 28 Nov MUM: Caradoc (N.Bhosale), Chilton Lodge (Mosin), 1-04 800/52, 600/40 Pair moved well",
         "similar": "Nearest trip: 15 Nov 26 PUN 1200M Maiden, 2/14 beaten 1.25 vs STYX.",
         "form": [
           {
@@ -4046,25 +4046,25 @@ export const races: Race[] = [
             "date": "28 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-11)",
-            "note": "Caradoc (N.Bhosale), Chilton Lodge (Mosin ), 1-04 800/52, 600/40 Pair moved well"
+            "note": "Caradoc (N.Bhosale), Chilton Lodge (Mosin), 1-04 800/52, 600/40 Pair moved well"
           },
           {
             "date": "04 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-10)",
-            "note": "Chilton Lodge (Mosin ) 1-5 800 In 51 600 In 39 Pleased."
+            "note": "Chilton Lodge (Mosin) 1-5 800 In 51 600 In 39 Pleased."
           },
           {
             "date": "24 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-9)",
-            "note": "Chilton Lodge (N. Bhosale), Lion Heart (Shelar ), 51 600 38, Former moved well & finished 5Ls ahead"
+            "note": "Chilton Lodge (N. Bhosale), Lion Heart (Shelar), 51 600 38, Former moved well & finished 5Ls ahead"
           },
           {
             "date": "28 Sep",
             "venue": "PUN",
             "clock": "1400m inner sand (-7)",
-            "note": "Chilton Lodge (Neeraj ) 1-38 1200 1-23, 1000 1-08, 800 54, 600 41, Pleased."
+            "note": "Chilton Lodge (Neeraj) 1-38 1200 1-23, 1000 1-08, 800 54, 600 41, Pleased."
           }
         ]
       },
@@ -4092,25 +4092,25 @@ export const races: Race[] = [
             "date": "29 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-5)",
-            "note": "Lopez Y Fernandez/Indrahar (Mustakim), Cashel King (Ramswarup ), 1-10 800/56, 600/42 Former finished 2ls ahead"
+            "note": "Lopez Y Fernandez/Indrahar (Mustakim), Cashel King (Ramswarup), 1-10 800/56, 600/42 Former finished 2ls ahead"
           },
           {
             "date": "05 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-7)",
-            "note": "Gray (Ramswarup), Cashel King (Sandesh ), 1-8 800 In 53 600 In 39 Pair moved freely."
+            "note": "Gray (Ramswarup), Cashel King (Sandesh), 1-8 800 In 53 600 In 39 Pair moved freely."
           },
           {
             "date": "22 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-6)",
-            "note": "Nicolo (Ramswarup), Cashel King (Neeraj ), 1-09 800/53, 600/40, pair moved together."
+            "note": "Nicolo (Ramswarup), Cashel King (Neeraj), 1-09 800/53, 600/40, pair moved together."
           },
           {
             "date": "11 Sep",
             "venue": "PUN",
             "clock": "800m inner sand (-3)",
-            "note": "Shimmer (Md.Akram), Cashel King (Ramswarup ), 57 600 43, Pair level."
+            "note": "Shimmer (Md.Akram), Cashel King (Ramswarup), 57 600 43, Pair level."
           }
         ]
       },
@@ -4130,7 +4130,7 @@ export const races: Race[] = [
         "last5": "2-9-5-3-2-.",
         "tissue": "11/4",
         "rank": 1,
-        "verdict": "Last: 31 Oct 26 PUN 1400M 2/14 beaten 0 at 9/2 off 31, 54.5kg. 36 days out. HCP 31. Latest work 28 Nov MUM: Menorca (Mosin), Mystica (N.Bhosale ), 1-05 800/51, 600/38 Pair moved nicely",
+        "verdict": "Last: 31 Oct 26 PUN 1400M 2/14 beaten 0 at 9/2 off 31, 54.5kg. 36 days out. HCP 31. Latest work 28 Nov MUM: Menorca (Mosin), Mystica (N.Bhosale), 1-05 800/51, 600/38 Pair moved nicely",
         "similar": "Nearest trip: 31 Oct 26 PUN 1400M Maiden, 2/14 beaten 0 vs MYRINA.",
         "form": [
           {
@@ -4187,25 +4187,25 @@ export const races: Race[] = [
             "date": "28 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-10)",
-            "note": "Menorca (Mosin), Mystica (N.Bhosale ), 1-05 800/51, 600/38 Pair moved nicely"
+            "note": "Menorca (Mosin), Mystica (N.Bhosale), 1-05 800/51, 600/38 Pair moved nicely"
           },
           {
-            "date": "25 Nov",
-            "venue": "HYD",
-            "clock": "800m sand (-1)",
-            "note": "Mystical Dawn (P Ajeeth K), Victory Run (Kuldeep Jr ), 59 600/44, Pair Moved Well."
+            "date": "24 Oct",
+            "venue": "PUN",
+            "clock": "1000m inner sand (-10)",
+            "note": "Mystica (Mosin) 1-05 800 52, 600 40, Urged"
           },
           {
-            "date": "10 Nov",
-            "venue": "HYD",
-            "clock": "1000m monsoon outer race grass (-12)",
-            "note": "Gloria (App), Mystical Dawn (P Ajeeth K ), 1-3 800 In 50 600 In 38 Pair worked well."
+            "date": "17 Oct",
+            "venue": "PUN",
+            "clock": "1200m inner sand (-9)",
+            "note": "Mystica (Gore) 1-21 1000 1-07, 800 53, 600 41, Urged."
           },
           {
-            "date": "08 Nov",
-            "venue": "BAN",
-            "clock": "1400m mock race (-14)",
-            "note": "Royal Vanguard (P Surya), Hidden Dreams (Rushal G A), Ashwa New York (Md Tahlib), Jailer (J H Arul), Virtuous (Darshan R N), Turkoman (B Nayak), Kazing (Y S Srinath), Mystical Grace (Md Ashraf Reza ), 1-30.04 Won By:1 3/4,8 3/4,4 3/4,Nk,3/4,9 1/4 & 8 1/4 1st Two Named Impressed."
+            "date": "24 Sep",
+            "venue": "PUN",
+            "clock": "1000m inner sand (-10)",
+            "note": "Mystica (Mosin) 1-05 800 51, 600 39, Moved nicely."
           }
         ]
       },
@@ -4225,7 +4225,7 @@ export const races: Race[] = [
         "last5": "5-.",
         "tissue": "24/1",
         "rank": 11,
-        "verdict": "Last: 21 Mar 26 MUM 1200M 5/10 beaten 16.5 at 20 off ?, 56kg. 260 days out. HCP -3. Latest work 30 Nov MUM: Wyoming (C.S. Jodha), Nashville (T.S. Jodha ), 1-20 1000/1-05, 800/50, 600/35 Pair moved freely",
+        "verdict": "Last: 21 Mar 26 MUM 1200M 5/10 beaten 16.5 at 20 off ?, 56kg. 260 days out. HCP -3. Latest work 30 Nov MUM: Wyoming (C.S. Jodha), Nashville (T.S. Jodha), 1-20 1000/1-05, 800/50, 600/35 Pair moved freely",
         "similar": "Nearest trip: 21 Mar 26 MUM 1200M Maiden, 5/10 beaten 16.5 vs ORGANISED CHAOS.",
         "form": [
           {
@@ -4246,25 +4246,25 @@ export const races: Race[] = [
             "date": "30 Nov",
             "venue": "MUM",
             "clock": "1200m outer sand (-10)",
-            "note": "Wyoming (C.S. Jodha), Nashville (T.S. Jodha ), 1-20 1000/1-05, 800/50, 600/35 Pair moved freely"
+            "note": "Wyoming (C.S. Jodha), Nashville (T.S. Jodha), 1-20 1000/1-05, 800/50, 600/35 Pair moved freely"
           },
           {
             "date": "15 Nov",
             "venue": "PUN",
             "clock": "800m inner sand (-3)",
-            "note": "Wyoming (T.S.Jodha), Liam (Omkar ), 57 600/42 Former started 2ls behind & finished a length ahead"
+            "note": "Wyoming (T.S.Jodha), Liam (Omkar), 57 600/42 Former started 2ls behind & finished a length ahead"
           },
           {
             "date": "13 Nov",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Bayridge (Omkar), Wyoming (T.S.Jodha ), 52 600 In 38 Latter pushed & finished level."
+            "note": "Bayridge (Omkar), Wyoming (T.S.Jodha), 52 600 In 38 Latter pushed & finished level."
           },
           {
             "date": "11 Nov",
             "venue": "PUN",
             "clock": "600m inner sand (-3)",
-            "note": "Bayridge (T.S.Jodha), Wyoming (Omkar ), 42 Pair easy."
+            "note": "Bayridge (T.S.Jodha), Wyoming (Omkar), 42 Pair easy."
           }
         ]
       },
@@ -4284,7 +4284,7 @@ export const races: Race[] = [
         "last5": "12-.",
         "tissue": "24/1",
         "rank": 10,
-        "verdict": "Last: 15 Nov 26 PUN 1200M 12/14 beaten 16.25 at 20 off ?, 54.5kg. 21 days out. HCP -2. Latest work 02 Dec MUM: Flip That Switch (RB ) 49 600/36 Speedy display",
+        "verdict": "Last: 15 Nov 26 PUN 1200M 12/14 beaten 16.25 at 20 off ?, 54.5kg. 21 days out. HCP -2. Latest work 02 Dec MUM: Flip That Switch (RB) 49 600/36 Speedy display",
         "similar": "Nearest trip: 15 Nov 26 PUN 1200M Maiden, 12/14 beaten 16.25 vs STYX.",
         "form": [
           {
@@ -4305,25 +4305,25 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "800m inner sand (-11)",
-            "note": "Flip That Switch (RB ) 49 600/36 Speedy display"
+            "note": "Flip That Switch (RB) 49 600/36 Speedy display"
           },
           {
             "date": "26 Nov",
             "venue": "MUM",
             "clock": "800m inner sand (-6)",
-            "note": "Flip That Switch (RB ) 54 600/39 Moved freely"
+            "note": "Flip That Switch (RB) 54 600/39 Moved freely"
           },
           {
             "date": "06 Nov",
             "venue": "PUN",
             "clock": "1000m gate practice (-10)",
-            "note": "Flip That Switch (Rb ) 1-5 800 In 51 600 In 39 Good jump & was pushed."
+            "note": "Flip That Switch (Rb) 1-5 800 In 51 600 In 39 Good jump & was pushed."
           },
           {
             "date": "30 Oct",
             "venue": "PUN",
             "clock": "1000m gate practice (-7)",
-            "note": "Flip That Switch (Rb ) 1-8 800 In 53 600 In 40 Good jump."
+            "note": "Flip That Switch (Rb) 1-8 800 In 53 600 In 40 Good jump."
           }
         ]
       },
@@ -4351,25 +4351,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "800m inner sand (-8)",
-            "note": "Gold Classic (A. Gaikwad ) 52 600/38 Moved well"
+            "note": "Gold Classic (A. Gaikwad) 52 600/38 Moved well"
           },
           {
             "date": "13 Nov",
             "venue": "PUN",
             "clock": "600m inner sand (-3)",
-            "note": "Gold Classic (Shubham ) 42 Easy."
+            "note": "Gold Classic (Shubham) 42 Easy."
           },
           {
             "date": "30 Jul",
             "venue": "PUN",
             "clock": "800m inner sand (-5)",
-            "note": "Gold Classic (Shubham ) 55 600 41, Unextended."
+            "note": "Gold Classic (Shubham) 55 600 41, Unextended."
           },
           {
             "date": "16 Jul",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Mother's Gift (Prasad), Gold Classic (app ), 52 600 37, Former started 2Ls behind & trounced latter."
+            "note": "Mother's Gift (Prasad), Gold Classic (app), 52 600 37, Former started 2Ls behind & trounced latter."
           }
         ]
       },
@@ -4389,7 +4389,7 @@ export const races: Race[] = [
         "last5": "9-6-3-3-.",
         "tissue": "239/10",
         "rank": 7,
-        "verdict": "Last: 05 Nov 26 PUN 1400M 3/14 beaten 3.75 at 8 off 27, 52.5kg. 31 days out. HCP 12. Latest work 03 Dec MUM: Jumanah (Mustakim), Lucinda (Sam James ), 1-11 800/56, 600/41 Pair moved together",
+        "verdict": "Last: 05 Nov 26 PUN 1400M 3/14 beaten 3.75 at 8 off 27, 52.5kg. 31 days out. HCP 12. Latest work 03 Dec MUM: Jumanah (Mustakim), Lucinda (Sam James), 1-11 800/56, 600/41 Pair moved together",
         "similar": "Nearest trip: 05 Nov 26 PUN 1400M Class 4, 3/14 beaten 3.75 vs TOUCH OF MYSTIC.",
         "form": [
           {
@@ -4446,25 +4446,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "1000m inner sand (-4)",
-            "note": "Jumanah (Mustakim), Lucinda (Sam James ), 1-11 800/56, 600/41 Pair moved together"
+            "note": "Jumanah (Mustakim), Lucinda (Sam James), 1-11 800/56, 600/41 Pair moved together"
           },
           {
             "date": "18 Nov",
             "venue": "PUN",
             "clock": "1200m inner sand (-9)",
-            "note": "Jumanah (Shekhawat), Avener (Ramswarup ), 1-21 1000/1-06, 800/51, 600/38 Pair moved nicely"
+            "note": "Jumanah (Shekhawat), Avener (Ramswarup), 1-21 1000/1-06, 800/51, 600/38 Pair moved nicely"
           },
           {
             "date": "03 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-5)",
-            "note": "Jumanah (Dashrath), Santana Row (Santosh G ), 55 600 41, Former finished a length ahead."
+            "note": "Jumanah (Dashrath), Santana Row (Santosh G), 55 600 41, Former finished a length ahead."
           },
           {
             "date": "22 Sep",
             "venue": "PUN",
             "clock": "800m inner sand (-9)",
-            "note": "Jumanah (Dashrath), Vermeer (Shekhawat ), 51 600 38, Former moved well & finished 2Ls ahead."
+            "note": "Jumanah (Dashrath), Vermeer (Shekhawat), 51 600 38, Former moved well & finished 2Ls ahead."
           }
         ]
       },
@@ -4484,7 +4484,7 @@ export const races: Race[] = [
         "last5": "8-.",
         "tissue": "127/10",
         "rank": 6,
-        "verdict": "Last: 31 Oct 26 PUN 1400M 8/14 beaten 5 at 16/10 off ?, 54.5kg. 36 days out. HCP 18. Latest work 30 Nov MUM: Admirable (Bhawani), Priority Road (Kaviraj ), 1-03 800/48, 600/36 Pair moved impressively",
+        "verdict": "Last: 31 Oct 26 PUN 1400M 8/14 beaten 5 at 16/10 off ?, 54.5kg. 36 days out. HCP 18. Latest work 04 Dec MUM: Priority Road (Kaviraj) 56 600/41 Easy",
         "similar": "Nearest trip: 31 Oct 26 PUN 1400M Maiden, 8/14 beaten 5 vs MYRINA.",
         "form": [
           {
@@ -4502,28 +4502,28 @@ export const races: Race[] = [
         ],
         "work": [
           {
+            "date": "04 Dec",
+            "venue": "MUM",
+            "clock": "800m inner sand (-4)",
+            "note": "Priority Road (Kaviraj) 56 600/41 Easy"
+          },
+          {
             "date": "30 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-12)",
-            "note": "Admirable (Bhawani), Priority Road (Kaviraj ), 1-03 800/48, 600/36 Pair moved impressively"
+            "note": "Admirable (Bhawani), Priority Road (Kaviraj), 1-03 800/48, 600/36 Pair moved impressively"
           },
           {
             "date": "25 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-10)",
-            "note": "Priority Road (Kaviraj), Funny Bunny (Kamble ), 1-05 800 50, 600 37, Pair moved fluently & finished level"
+            "note": "Priority Road (Kaviraj), Funny Bunny (Kamble), 1-05 800 50, 600 37, Pair moved fluently & finished level"
           },
           {
             "date": "19 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-11)",
-            "note": "Priority Road (N.B.Kuldeep), Azaadi (Shrikant ), 49 600 36, Latter started 2Ls behind & finished level, pair to note."
-          },
-          {
-            "date": "04 Oct",
-            "venue": "PUN",
-            "clock": "1200m inner sand (-8)",
-            "note": "Priority Road (Kaviraj), Sukoon (Shrikant ), 1-22 1000 1-06, 800 51, 600 38, Pair moved well."
+            "note": "Priority Road (N.B.Kuldeep), Azaadi (Shrikant), 49 600 36, Latter started 2Ls behind & finished level, pair to note."
           }
         ]
       },
@@ -4551,19 +4551,19 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "1000m inner sand (-8)",
-            "note": "Cosmology (Siddharth), Valle'e Dela Loire (Neeraj ), 1-07 800/52, 600/39 Former moved well"
+            "note": "Cosmology (Siddharth), Valle'e Dela Loire (Neeraj), 1-07 800/52, 600/39 Former moved well"
           },
           {
             "date": "02 Dec",
             "venue": "MUM",
             "clock": "1200m inner sand (-5)",
-            "note": "Valle'e Dela Loire (Neeraj), Zanele (Yash ), 1-25 1000/1-10, 800/55, 600/41 Pair level"
+            "note": "Valle'e Dela Loire (Neeraj), Zanele (Yash), 1-25 1000/1-10, 800/55, 600/41 Pair level"
           },
           {
             "date": "06 Nov",
             "venue": "PUN",
             "clock": "1000m gate practice (-4)",
-            "note": "Money Spinner (Kirtish), Valle'e Dela Loire (Neeraj ), 1-11 800 In 56 600 In 42 Level jump, former finished 3ls ahead."
+            "note": "Money Spinner (Kirtish), Valle'e Dela Loire (Neeraj), 1-11 800 In 56 600 In 42 Level jump, former finished 3ls ahead."
           }
         ]
       },
@@ -4583,7 +4583,7 @@ export const races: Race[] = [
         "last5": "6-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 15 Nov 26 PUN 1200M 6/14 beaten 10.25 at 12 off ?, 54.5kg. 21 days out. HCP 10. Latest work 03 Dec MUM: Whispering Angel (Vivek G ) 39 Moved freely",
+        "verdict": "Last: 15 Nov 26 PUN 1200M 6/14 beaten 10.25 at 12 off ?, 54.5kg. 21 days out. HCP 10. Latest work 03 Dec MUM: Whispering Angel (Vivek G) 39 Moved freely",
         "similar": "Nearest trip: 15 Nov 26 PUN 1200M Maiden, 6/14 beaten 10.25 vs QUEEN'S COVENANT.",
         "form": [
           {
@@ -4616,25 +4616,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "MUM",
             "clock": "600m inner sand (-6)",
-            "note": "Whispering Angel (Vivek G ) 39 Moved freely"
+            "note": "Whispering Angel (Vivek G) 39 Moved freely"
           },
           {
             "date": "28 Nov",
             "venue": "MUM",
             "clock": "1000m inner sand (-10)",
-            "note": "Dash (RB), Whispering Angel (Aditya ), 1-05 800/51, 600/38 Pair moved together"
+            "note": "Dash (RB), Whispering Angel (Aditya), 1-05 800/51, 600/38 Pair moved together"
           },
           {
             "date": "27 Nov",
             "venue": "MUM",
             "clock": "600m inner sand (-3)",
-            "note": "Whispering Angel (Aditya ) 42 Easy"
+            "note": "Whispering Angel (Aditya) 42 Easy"
           },
           {
             "date": "07 Nov",
             "venue": "PUN",
             "clock": "1000m inner sand (-11)",
-            "note": "Golden Hues (Aditya), Whispering Angel (Zeeshan ), 1-4 800 In 50 600 In 37 Pair moved fluently."
+            "note": "Golden Hues (Aditya), Whispering Angel (Zeeshan), 1-4 800 In 50 600 In 37 Pair moved fluently."
           }
         ]
       },
@@ -4654,7 +4654,7 @@ export const races: Race[] = [
         "last5": "5-5-7-5-5-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 15 Nov 26 PUN 1200M 5/14 beaten 9 at 12 off 22, 54.5kg. 21 days out. HCP 4. Latest work 07 Oct PUN: Tempest (Aditya ) 55 600 40, Easy.",
+        "verdict": "Last: 15 Nov 26 PUN 1200M 5/14 beaten 9 at 12 off 22, 54.5kg. 21 days out. HCP 4. Latest work 07 Oct PUN: Tempest (Aditya) 55 600 40, Easy.",
         "similar": "Nearest trip: 15 Nov 26 PUN 1200M Maiden, 5/14 beaten 9 vs QUEEN'S COVENANT.",
         "form": [
           {
@@ -4711,25 +4711,25 @@ export const races: Race[] = [
             "date": "07 Oct",
             "venue": "PUN",
             "clock": "800m inner sand (-5)",
-            "note": "Tempest (Aditya ) 55 600 40, Easy."
+            "note": "Tempest (Aditya) 55 600 40, Easy."
           },
           {
             "date": "03 Oct",
             "venue": "PUN",
             "clock": "1200m inner sand (-7)",
-            "note": "Dedication (Mosin), Tempest (Aditya ), 1-23 1000 1-07, 800 52, 600 39, Former finished a length ahead."
+            "note": "Dedication (Mosin), Tempest (Aditya), 1-23 1000 1-07, 800 52, 600 39, Former finished a length ahead."
           },
           {
             "date": "05 Sep",
             "venue": "PUN",
             "clock": "1000m inner sand (-8)",
-            "note": "Tempest (Aditya), Rogue (Zeeshan ), 1-07 800 52, 600 38, Pair moved well."
+            "note": "Tempest (Aditya), Rogue (Zeeshan), 1-07 800 52, 600 38, Pair moved well."
           },
           {
             "date": "11 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-6)",
-            "note": "Tempest (Aditya ) 54 600 41, Easy."
+            "note": "Tempest (Aditya) 54 600 41, Easy."
           }
         ]
       }

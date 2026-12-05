@@ -48,7 +48,7 @@ export const races: Race[] = [
         "last5": "5-3-4-4-2-.",
         "tissue": "29/4",
         "rank": 4,
-        "verdict": "Last: 22 Nov 26 HYD 1200M 2/8 beaten 2.5 at 5 off 30, 53kg. 14 days out. HCP 21. Latest work 05 Nov HYD: Sporting Touch (App), Gacchanmanasvin (Santhosh Raj ), 59 600/44 pair well in hand",
+        "verdict": "Last: 22 Nov 26 HYD 1200M 2/8 beaten 2.5 at 5 off 30, 53kg. 14 days out. HCP 21. Latest work 05 Nov HYD: Sporting Touch (App), Gacchanmanasvin (Santhosh Raj), 59 600/44 pair well in hand",
         "similar": "Nearest trip: 22 Nov 26 HYD 1200M Class 4, 2/8 beaten 2.5 vs MY WAY MY RULES.",
         "form": [
           {
@@ -105,25 +105,25 @@ export const races: Race[] = [
             "date": "05 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Sporting Touch (App), Gacchanmanasvin (Santhosh Raj ), 59 600/44 pair well in hand"
+            "note": "Sporting Touch (App), Gacchanmanasvin (Santhosh Raj), 59 600/44 pair well in hand"
           },
           {
             "date": "11 Sep",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Gacchanmanasvin (App ) 58 600/44, fit and well."
+            "note": "Gacchanmanasvin (App) 58 600/44, fit and well."
           },
           {
             "date": "06 Aug",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Gacchanmanasvin (Md Ismail), Veera's Lakshmi (Ajay Kumar ), 1-0 600/45, pair moved well."
+            "note": "Gacchanmanasvin (Md Ismail), Veera's Lakshmi (Ajay Kumar), 1-0 600/45, pair moved well."
           },
           {
             "date": "22 Jul",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Vinfast (Santhosh Raj), Gacchanmanasvin (Md Ismail ), 58 600/44 Pair Worked Well."
+            "note": "Vinfast (Santhosh Raj), Gacchanmanasvin (Md Ismail), 58 600/44 Pair Worked Well."
           }
         ]
       },
@@ -143,7 +143,7 @@ export const races: Race[] = [
         "last5": "7-7-3-2-2-.",
         "tissue": "29/4",
         "rank": 5,
-        "verdict": "Last: 23 Nov 26 HYD 1200M 2/8 beaten 3.5 at 10 off 29, 54.5kg. 13 days out. HCP 21. Latest work 03 Dec HYD: Ashwa Vivegam (Trainer ) 59 600/43, Worked Well.",
+        "verdict": "Last: 23 Nov 26 HYD 1200M 2/8 beaten 3.5 at 10 off 29, 54.5kg. 13 days out. HCP 21. Latest work 03 Dec HYD: Ashwa Vivegam (Trainer) 59 600/43, Worked Well.",
         "similar": "Nearest trip: 23 Nov 26 HYD 1200M Class 4, 2/8 beaten 3.5 vs CASSPIAN.",
         "form": [
           {
@@ -200,25 +200,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Ashwa Vivegam (Trainer ) 59 600/43, Worked Well."
+            "note": "Ashwa Vivegam (Trainer) 59 600/43, Worked Well."
           },
           {
             "date": "17 Nov",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-8)",
-            "note": "Ashwa Vivegam (Trainer), Ashwa Denali (Gaurav Singh ), 1-7 800/53, 600/40 Former moved well"
+            "note": "Ashwa Vivegam (Trainer), Ashwa Denali (Gaurav Singh), 1-7 800/53, 600/40 Former moved well"
           },
           {
             "date": "05 Nov",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Ashwa Vivegam (Gaurav Singh ) 1-1 600/46 unextended"
+            "note": "Ashwa Vivegam (Gaurav Singh) 1-1 600/46 unextended"
           },
           {
             "date": "25 Oct",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Ashwa Vivegam (RB ) 1-1 600/45, handy."
+            "note": "Ashwa Vivegam (RB) 1-1 600/45, handy."
           }
         ]
       },
@@ -238,7 +238,7 @@ export const races: Race[] = [
         "last5": "6-4-6-6-2-.",
         "tissue": "7/4",
         "rank": 1,
-        "verdict": "Last: 05 Oct 26 HYD 1400M 2/9 beaten 0.75 at 6 off 27, 58kg. 62 days out. HCP 32. Latest work 01 Dec HYD: High Command (App), Twilight King (P Ajeeth K), All Nighter (Surya Prakash ), 1-4 800/48, 600/37, First Two Named Good.",
+        "verdict": "Last: 05 Oct 26 HYD 1400M 2/9 beaten 0.75 at 6 off 27, 58kg. 62 days out. HCP 32. Latest work 01 Dec HYD: High Command (App), Twilight King (P Ajeeth K), All Nighter (Surya Prakash), 1-4 800/48, 600/37, First Two Named Good.",
         "similar": "Nearest trip: 05 Oct 26 HYD 1400M Class 4, 2/9 beaten 0.75 vs CHAMPION REEF.",
         "form": [
           {
@@ -295,25 +295,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-11)",
-            "note": "High Command (App), Twilight King (P Ajeeth K), All Nighter (Surya Prakash ), 1-4 800/48, 600/37, First Two Named Good."
+            "note": "High Command (App), Twilight King (P Ajeeth K), All Nighter (Surya Prakash), 1-4 800/48, 600/37, First Two Named Good."
           },
           {
             "date": "25 Nov",
             "venue": "HYD",
             "clock": "800m sand (-3)",
-            "note": "Gods Gift (Surya Prakash), Twilight King (App ), 57 600/43, Former Coming Up."
+            "note": "Gods Gift (Surya Prakash), Twilight King (App), 57 600/43, Former Coming Up."
           },
           {
             "date": "19 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Twilight King (Surya Prakash), Goods Gift (P Ajeeth K ), 58 600/44, Latter Coming Up."
+            "note": "Twilight King (Surya Prakash), Goods Gift (P Ajeeth K), 58 600/44, Latter Coming Up."
           },
           {
             "date": "30 Sep",
             "venue": "HYD",
             "clock": "800m sand (-4)",
-            "note": "Twilight King (Surya Prakash ) 56 600/42, impressed."
+            "note": "Twilight King (Surya Prakash) 56 600/42, impressed."
           }
         ]
       },
@@ -333,7 +333,7 @@ export const races: Race[] = [
         "last5": "6-4-5-2-3-.",
         "tissue": "7/2",
         "rank": 2,
-        "verdict": "Last: 09 Nov 26 HYD 1400M 3/8 beaten 0.75 at 20 off 28, 55.5kg. 27 days out. HCP 27. Latest work 05 Nov HYD: Golden Aura (RB ) 1-0 600/44 hady",
+        "verdict": "Last: 09 Nov 26 HYD 1400M 3/8 beaten 0.75 at 20 off 28, 55.5kg. 27 days out. HCP 27. Latest work 05 Nov HYD: Golden Aura (RB) 1-0 600/44 hady",
         "similar": "Nearest trip: 09 Nov 26 HYD 1400M Class 4, 3/8 beaten 0.75 vs DIGITAL EMPRESS.",
         "form": [
           {
@@ -390,13 +390,13 @@ export const races: Race[] = [
             "date": "05 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Golden Aura (RB ) 1-0 600/44 hady"
+            "note": "Golden Aura (RB) 1-0 600/44 hady"
           },
           {
             "date": "30 Sep",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Golden Aura (App ) 59 600/44, improving."
+            "note": "Golden Aura (App) 59 600/44, improving."
           }
         ]
       },
@@ -416,7 +416,7 @@ export const races: Race[] = [
         "last5": "11-9-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 15 Nov 26 HYD 1200M 9/12 beaten 14.25 at 10 off 30, 52.5kg. 21 days out. HCP -3. Latest work 01 Dec HYD: Prince Of Wales (Afroz Khan), Stronghold (App ), 1-15 800/59, 600/45, Pair Finished Level.",
+        "verdict": "Last: 15 Nov 26 HYD 1200M 9/12 beaten 14.25 at 10 off 30, 52.5kg. 21 days out. HCP -3. Latest work 01 Dec HYD: Prince Of Wales (Afroz Khan), Stronghold (App), 1-15 800/59, 600/45, Pair Finished Level.",
         "similar": "Nearest trip: 15 Nov 26 HYD 1200M Class 4, 9/12 beaten 14.25 vs HER LADYSHIP.",
         "form": [
           {
@@ -449,25 +449,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m sand (Even)",
-            "note": "Prince Of Wales (Afroz Khan), Stronghold (App ), 1-15 800/59, 600/45, Pair Finished Level."
+            "note": "Prince Of Wales (Afroz Khan), Stronghold (App), 1-15 800/59, 600/45, Pair Finished Level."
           },
           {
             "date": "12 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Dino (K Mukesh), Stronghold (App ), 59 600 In 44 Pair looks well."
+            "note": "Dino (K Mukesh), Stronghold (App), 59 600 In 44 Pair looks well."
           },
           {
             "date": "03 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Dino (Afroz Khan), Stronghold (App ), 1-0 600 In 44 Pair well in hand."
+            "note": "Dino (Afroz Khan), Stronghold (App), 1-0 600 In 44 Pair well in hand."
           },
           {
             "date": "19 Sep",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Stronghold (Afroz Khan), Prince Of Wales (Shivam ), 59 600/44, Pair Moved Well."
+            "note": "Stronghold (Afroz Khan), Prince Of Wales (Shivam), 59 600/44, Pair Moved Well."
           }
         ]
       },
@@ -495,25 +495,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-8)",
-            "note": "Cuartetera (Rb), Bandit Queen (App ), 1-7 800/54, 600/40, Pair Handy."
+            "note": "Cuartetera (Rb), Bandit Queen (App), 1-7 800/54, 600/40, Pair Handy."
           },
           {
             "date": "13 Nov",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Bandit Queen (Arjun Singh), Copper King (Gaurav Singh ), 1-2 600/46, pair finished level."
+            "note": "Bandit Queen (Arjun Singh), Copper King (Gaurav Singh), 1-2 600/46, pair finished level."
           },
           {
             "date": "04 Nov",
             "venue": "HYD",
             "clock": "1000m outer race grass (-3)",
-            "note": "Bandit Queen (App), Cuartetera (Gaurav Singh ), 1-12 800/58, 600/44, Moved Together."
+            "note": "Bandit Queen (App), Cuartetera (Gaurav Singh), 1-12 800/58, 600/44, Moved Together."
           },
           {
             "date": "14 Oct",
             "venue": "HYD",
             "clock": "1000m sand (+3)",
-            "note": "Bandit Queen (Gaurav Singh ) 1-18 800/1-0, 600/45, moved well."
+            "note": "Bandit Queen (Gaurav Singh) 1-18 800/1-0, 600/45, moved well."
           }
         ]
       },
@@ -533,7 +533,7 @@ export const races: Race[] = [
         "last5": "9-6-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 15 Nov 26 HYD 1200M 6/12 beaten 12 at 20 off 27, 51kg. 21 days out. HCP -5. Latest work 18 Jul HYD: Fighter Wings (Rs Jodha), Goddess of Light (App ), 1-16 800/1-0, 600/45, Pair Finished Level.",
+        "verdict": "Last: 15 Nov 26 HYD 1200M 6/12 beaten 12 at 20 off 27, 51kg. 21 days out. HCP -5. Latest work 18 Jul HYD: Fighter Wings (Rs Jodha), Goddess of Light (App), 1-16 800/1-0, 600/45, Pair Finished Level.",
         "similar": "Nearest trip: 15 Nov 26 HYD 1200M Class 4, 6/12 beaten 12 vs HER LADYSHIP.",
         "form": [
           {
@@ -566,13 +566,13 @@ export const races: Race[] = [
             "date": "18 Jul",
             "venue": "HYD",
             "clock": "1000m sand (+1)",
-            "note": "Fighter Wings (Rs Jodha), Goddess of Light (App ), 1-16 800/1-0, 600/45, Pair Finished Level."
+            "note": "Fighter Wings (Rs Jodha), Goddess of Light (App), 1-16 800/1-0, 600/45, Pair Finished Level."
           },
           {
             "date": "11 Jul",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Fighter Wings (Md Ekram Alam), Goddess of Light (Rs Jodha ), 1-1 600/46 Moved Tother."
+            "note": "Fighter Wings (Md Ekram Alam), Goddess of Light (Rs Jodha), 1-1 600/46 Moved Tother."
           }
         ]
       },
@@ -592,7 +592,7 @@ export const races: Race[] = [
         "last5": "4-8-11-11-7-.",
         "tissue": "95/4",
         "rank": 7,
-        "verdict": "Last: 29 Nov 26 HYD 1200M 7/11 beaten 8.75 at 20 off 27, 52.5kg. 7 days out. 2.5kg claim. HCP 10. Latest work 25 Nov HYD: Mystical Dawn (P Ajeeth K), Victory Run (Kuldeep Jr ), 59 600/44, Pair Moved Well.",
+        "verdict": "Last: 29 Nov 26 HYD 1200M 7/11 beaten 8.75 at 20 off 27, 52.5kg. 7 days out. 2.5kg claim. HCP 10. Latest work 25 Nov HYD: Mystical Dawn (P Ajeeth K), Victory Run (Kuldeep Jr), 59 600/44, Pair Moved Well.",
         "similar": "Nearest trip: 29 Nov 26 HYD 1200M Class 4, 7/11 beaten 8.75 vs NIGHT WHISPER.",
         "form": [
           {
@@ -649,25 +649,25 @@ export const races: Race[] = [
             "date": "25 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Mystical Dawn (P Ajeeth K), Victory Run (Kuldeep Jr ), 59 600/44, Pair Moved Well."
+            "note": "Mystical Dawn (P Ajeeth K), Victory Run (Kuldeep Jr), 59 600/44, Pair Moved Well."
           },
           {
             "date": "30 Oct",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Materiality (P Ajeeth K), Victory Run (App ), 1-1 600/45, Pair Finished Level."
+            "note": "Materiality (P Ajeeth K), Victory Run (App), 1-1 600/45, Pair Finished Level."
           },
           {
             "date": "29 Oct",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Victory Run (P Ajeeth K ) 1-1 600/45, Unextended."
+            "note": "Victory Run (P Ajeeth K) 1-1 600/45, Unextended."
           },
           {
             "date": "16 Oct",
             "venue": "HYD",
             "clock": "800m sand (+3)",
-            "note": "Victory Run (Kuldeep Jr ) 1-3 600/46.5, Moved Easy."
+            "note": "Victory Run (Kuldeep Jr) 1-3 600/46.5, Moved Easy."
           }
         ]
       },
@@ -687,7 +687,7 @@ export const races: Race[] = [
         "last5": "8-7-7-10-9-.",
         "tissue": "81/8",
         "rank": 6,
-        "verdict": "Last: 23 Nov 26 HYD 1400M 9/10 beaten 13.25 at 20 off 24, 59.5kg. 13 days out. 5kg claim. HCP 18. Latest work 31 Oct HYD: Ruby Tuesday (Rb), Heba (Rb ), 1-17 800/1-0, 600/45, Pair Finished Level.",
+        "verdict": "Last: 23 Nov 26 HYD 1400M 9/10 beaten 13.25 at 20 off 24, 59.5kg. 13 days out. 5kg claim. HCP 18. Latest work 31 Oct HYD: Ruby Tuesday (Rb), Heba (Rb), 1-17 800/1-0, 600/45, Pair Finished Level.",
         "similar": "Nearest trip: 23 Nov 26 HYD 1400M Class 5, 9/10 beaten 13.25 vs N R I SUNPOWER.",
         "form": [
           {
@@ -744,25 +744,25 @@ export const races: Race[] = [
             "date": "31 Oct",
             "venue": "HYD",
             "clock": "1000m sand (+2)",
-            "note": "Ruby Tuesday (Rb), Heba (Rb ), 1-17 800/1-0, 600/45, Pair Finished Level."
+            "note": "Ruby Tuesday (Rb), Heba (Rb), 1-17 800/1-0, 600/45, Pair Finished Level."
           },
           {
             "date": "14 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Ruby Tuesday (RB), Real Thalaivaa (Arjun ), 1-0 600/45, pair finished level."
+            "note": "Ruby Tuesday (RB), Real Thalaivaa (Arjun), 1-0 600/45, pair finished level."
           },
           {
             "date": "08 Sep",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Ruby Tuesday (Rb), Noble Fella (Rb ), 1-2 600/46, Pair Finished Level."
+            "note": "Ruby Tuesday (Rb), Noble Fella (Rb), 1-2 600/46, Pair Finished Level."
           },
           {
             "date": "27 Aug",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Noble Fella (App), Ruby Tuesday (Rb ), 1-0 600/44 Former Moved Well."
+            "note": "Noble Fella (App), Ruby Tuesday (Rb), 1-0 600/44 Former Moved Well."
           }
         ]
       }
@@ -800,7 +800,7 @@ export const races: Race[] = [
         "last5": "4-2-2-6-2-.",
         "tissue": "7/10",
         "rank": 1,
-        "verdict": "Last: 12 Oct 26 HYD 1100M 2/8 beaten 3.75 at 6 off 57, 58.5kg. 55 days out. 5kg claim. HCP 67. Latest work 01 Dec HYD: Ek (Mohit Singh), Arthisha (K Mukesh ), 1-5 800/51, 600/39, Former In Good Form.",
+        "verdict": "Last: 12 Oct 26 HYD 1100M 2/8 beaten 3.75 at 6 off 57, 58.5kg. 55 days out. 5kg claim. HCP 67. Latest work 01 Dec HYD: Ek (Mohit Singh), Arthisha (K Mukesh), 1-5 800/51, 600/39, Former In Good Form.",
         "similar": "Nearest trip: 12 Oct 26 HYD 1100M Class 3, 2/8 beaten 3.75 vs VITAL SIGN.",
         "form": [
           {
@@ -857,25 +857,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-10)",
-            "note": "Ek (Mohit Singh), Arthisha (K Mukesh ), 1-5 800/51, 600/39, Former In Good Form."
+            "note": "Ek (Mohit Singh), Arthisha (K Mukesh), 1-5 800/51, 600/39, Former In Good Form."
           },
           {
             "date": "23 Sep",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Arthisha (Dhanu Singh), Varada (Afroz Khan ), 1-0 600/45, Pair Moved Well."
+            "note": "Arthisha (Dhanu Singh), Varada (Afroz Khan), 1-0 600/45, Pair Moved Well."
           },
           {
             "date": "09 Sep",
             "venue": "HYD",
             "clock": "1000m sand (+1)",
-            "note": "Arthisha (Dhanu Singh), Varada (B Nikhil ), 1-16 800/1-0, 600/45, Pair Moved Well."
+            "note": "Arthisha (Dhanu Singh), Varada (B Nikhil), 1-16 800/1-0, 600/45, Pair Moved Well."
           },
           {
             "date": "01 Sep",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-6)",
-            "note": "Arthisha (Rb), Black Onyx (Rb ), 1-9 800/55, 600/41, Pair Finished Level."
+            "note": "Arthisha (Rb), Black Onyx (Rb), 1-9 800/55, 600/41, Pair Finished Level."
           }
         ]
       },
@@ -895,7 +895,7 @@ export const races: Race[] = [
         "last5": "5-4-13-5-6-.",
         "tissue": "191/8",
         "rank": 7,
-        "verdict": "Last: 15 Nov 26 HYD 1400M 6/9 beaten 3.75 at 10 off 60, 50kg. 21 days out. HCP 40. Latest work 02 Dec HYD: Leather Back (Rafique Sk ) 1-0 600/45 Moved easy",
+        "verdict": "Last: 15 Nov 26 HYD 1400M 6/9 beaten 3.75 at 10 off 60, 50kg. 21 days out. HCP 40. Latest work 02 Dec HYD: Leather Back (Rafique Sk) 1-0 600/45 Moved easy",
         "similar": "Nearest trip: 12 Oct 26 HYD 1100M Class 3, 5/9 beaten 10 vs SHOOLIN.",
         "form": [
           {
@@ -952,25 +952,25 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Leather Back (Rafique Sk ) 1-0 600/45 Moved easy"
+            "note": "Leather Back (Rafique Sk) 1-0 600/45 Moved easy"
           },
           {
             "date": "12 Nov",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Leather Back (Rafique Sk ) 1-1 600 In 45 Well in hand."
+            "note": "Leather Back (Rafique Sk) 1-1 600 In 45 Well in hand."
           },
           {
             "date": "18 Sep",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Leather Back (Ashhad Asbar ) 1-0 600/45, Well In Hand."
+            "note": "Leather Back (Ashhad Asbar) 1-0 600/45, Well In Hand."
           },
           {
             "date": "25 Aug",
             "venue": "HYD",
             "clock": "1200m monsoon outer race grass (-5)",
-            "note": "Leather Back (Rafique Sk), Win Me Over (Ashhad Asbar ), 1-25 1000/1-9, 800/53, 600/40, Pair Finished Level."
+            "note": "Leather Back (Rafique Sk), Win Me Over (Ashhad Asbar), 1-25 1000/1-9, 800/53, 600/40, Pair Finished Level."
           }
         ]
       },
@@ -1060,7 +1060,7 @@ export const races: Race[] = [
         "last5": "7-3-11-6-12-.",
         "tissue": "9/2",
         "rank": 2,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 12/12 beaten 10 at 12 off 60, 57.5kg. 20 days out. 5kg claim. HCP 55. Latest work 03 Dec HYD: Shadow Fax (Afroz Khan ) 59 600/44, Speedy.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 12/12 beaten 10 at 12 off 60, 57.5kg. 20 days out. 5kg claim. HCP 55. Latest work 03 Dec HYD: Shadow Fax (Afroz Khan) 59 600/44, Speedy.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M Class 3, 12/12 beaten 10 vs SHOOLIN.",
         "form": [
           {
@@ -1117,25 +1117,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Shadow Fax (Afroz Khan ) 59 600/44, Speedy."
+            "note": "Shadow Fax (Afroz Khan) 59 600/44, Speedy."
           },
           {
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-10)",
-            "note": "Ragnarok (App), Shadow Fax (Afroz Khan ), 1-5 800/52, 600/39, A Notable Pair."
+            "note": "Ragnarok (App), Shadow Fax (Afroz Khan), 1-5 800/52, 600/39, A Notable Pair."
           },
           {
             "date": "26 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Osaka (Afroz Khan), Shadow Fax (Afroz Kjhan ), 59 600/44, Pair Fit And Well."
+            "note": "Osaka (Afroz Khan), Shadow Fax (Afroz Kjhan), 59 600/44, Pair Fit And Well."
           },
           {
             "date": "14 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Shadow Fax (App), My Honey (Afroz Khan ), 59 600/44 Pair looks well"
+            "note": "Shadow Fax (App), My Honey (Afroz Khan), 59 600/44 Pair looks well"
           }
         ]
       },
@@ -1155,7 +1155,7 @@ export const races: Race[] = [
         "last5": "12-13-7-10-4-.",
         "tissue": "23/4",
         "rank": 3,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 4/12 beaten 3 at 20 off 57, 56kg. 20 days out. HCP 53. Latest work 04 Nov HYD: Sporting Chance/Emilia Romagna (Sonu Kumar), Golden Gazelle (Rb ), 1-8 800/52, 600/40, Pair Finished Level.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 4/12 beaten 3 at 20 off 57, 56kg. 20 days out. HCP 53. Latest work 04 Nov HYD: Sporting Chance/Emilia Romagna (Sonu Kumar), Golden Gazelle (Rb), 1-8 800/52, 600/40, Pair Finished Level.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M Class 3, 4/12 beaten 3 vs SHOOLIN.",
         "form": [
           {
@@ -1212,25 +1212,25 @@ export const races: Race[] = [
             "date": "04 Nov",
             "venue": "HYD",
             "clock": "1000m outer race grass (-7)",
-            "note": "Sporting Chance/Emilia Romagna (Sonu Kumar), Golden Gazelle (Rb ), 1-8 800/52, 600/40, Pair Finished Level."
+            "note": "Sporting Chance/Emilia Romagna (Sonu Kumar), Golden Gazelle (Rb), 1-8 800/52, 600/40, Pair Finished Level."
           },
           {
             "date": "23 Jul",
             "venue": "HYD",
             "clock": "1000m sand (+3)",
-            "note": "Golden Gazelle (Afroz Khan ) 1-18 800/1-0, 600/45, Moved Well."
+            "note": "Golden Gazelle (Afroz Khan) 1-18 800/1-0, 600/45, Moved Well."
           },
           {
             "date": "18 Jul",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Golden Gazelle (Afroz Khan ) 59 600/45, Well In Hand."
+            "note": "Golden Gazelle (Afroz Khan) 59 600/45, Well In Hand."
           },
           {
             "date": "10 Jul",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Golden Gazelle (Afroz Khan ) 1-0 600/45, urged-a-bit."
+            "note": "Golden Gazelle (Afroz Khan) 1-0 600/45, urged-a-bit."
           }
         ]
       },
@@ -1250,7 +1250,7 @@ export const races: Race[] = [
         "last5": "2-6-4-3-11-.",
         "tissue": "101/8",
         "rank": 4,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 11/12 beaten 7.5 at 5 off 53, 54kg. 20 days out. 5kg claim. HCP 46. Latest work 28 Nov HYD: Arion One (Deepak Singh ) 1-2 600/46, Handy.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 11/12 beaten 7.5 at 5 off 53, 54kg. 20 days out. 5kg claim. HCP 46. Latest work 28 Nov HYD: Arion One (Deepak Singh) 1-2 600/46, Handy.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M Class 3, 11/12 beaten 7.5 vs SHOOLIN.",
         "form": [
           {
@@ -1307,25 +1307,25 @@ export const races: Race[] = [
             "date": "28 Nov",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Arion One (Deepak Singh ) 1-2 600/46, Handy."
+            "note": "Arion One (Deepak Singh) 1-2 600/46, Handy."
           },
           {
             "date": "10 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Arion One (Rb ) 58 600 In 44 Strode out well."
+            "note": "Arion One (Rb) 58 600 In 44 Strode out well."
           },
           {
             "date": "03 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Arion One (B R Kumar ) 58 600 In 44 Handy."
+            "note": "Arion One (B R Kumar) 58 600 In 44 Handy."
           },
           {
             "date": "30 Oct",
             "venue": "HYD",
             "clock": "1000m sand (+1)",
-            "note": "Arion One (Deepak Singh ) 1-16 800/1-0, 600/45, Moved Well."
+            "note": "Arion One (Deepak Singh) 1-16 800/1-0, 600/45, Moved Well."
           }
         ]
       },
@@ -1345,7 +1345,7 @@ export const races: Race[] = [
         "last5": "1-4-3-4-3-.",
         "tissue": "155/8",
         "rank": 6,
-        "verdict": "Last: 29 Nov 26 HYD 1200M 3/8 beaten 4.25 at 12 off 50, 55kg. 7 days out. HCP 42. Latest work 11 Nov HYD: Deavville/Speedster (Dhanu Singh), Mix The Magic (K Mukesh ), 1-0 600 In 44 Moved together.",
+        "verdict": "Last: 29 Nov 26 HYD 1200M 3/8 beaten 4.25 at 12 off 50, 55kg. 7 days out. HCP 42. Latest work 11 Nov HYD: Deavville/Speedster (Dhanu Singh), Mix The Magic (K Mukesh), 1-0 600 In 44 Moved together.",
         "similar": "Nearest trip: 29 Nov 26 HYD 1200M Class 3, 3/8 beaten 4.25 vs BRAVE HEART.",
         "form": [
           {
@@ -1402,25 +1402,25 @@ export const races: Race[] = [
             "date": "11 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Deavville/Speedster (Dhanu Singh), Mix The Magic (K Mukesh ), 1-0 600 In 44 Moved together."
+            "note": "Deavville/Speedster (Dhanu Singh), Mix The Magic (K Mukesh), 1-0 600 In 44 Moved together."
           },
           {
             "date": "06 Nov",
             "venue": "HYD",
             "clock": "1000m sand (+2)",
-            "note": "Mix The Magic (K Mukesh ) 1-17 800 In 1-1 600 In 46 Moved easy."
+            "note": "Mix The Magic (K Mukesh) 1-17 800 In 1-1 600 In 46 Moved easy."
           },
           {
             "date": "05 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Angel (Ikram Alam), Mix The Magic (K Mukesh ), 1-0 600/44 pair handy"
+            "note": "Angel (Ikram Alam), Mix The Magic (K Mukesh), 1-0 600/44 pair handy"
           },
           {
             "date": "04 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Mix The Magic (K Mukesh ) 1-0 600/45, Well In Hand."
+            "note": "Mix The Magic (K Mukesh) 1-0 600/45, Well In Hand."
           }
         ]
       },
@@ -1440,7 +1440,7 @@ export const races: Race[] = [
         "last5": "13-12-8-7-2-.",
         "tissue": "125/8",
         "rank": 5,
-        "verdict": "Last: 23 Nov 26 HYD 1200M 2/11 beaten 3.75 at 6 off 43, 59kg. 13 days out. HCP 44. Latest work 20 Nov HYD: Normui (Rb ) 1-1 600/45, Moved Well.",
+        "verdict": "Last: 23 Nov 26 HYD 1200M 2/11 beaten 3.75 at 6 off 43, 59kg. 13 days out. HCP 44. Latest work 20 Nov HYD: Normui (Rb) 1-1 600/45, Moved Well.",
         "similar": "Nearest trip: 23 Nov 26 HYD 1200M Class 4, 2/11 beaten 3.75 vs RIVAL.",
         "form": [
           {
@@ -1497,25 +1497,25 @@ export const races: Race[] = [
             "date": "20 Nov",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Normui (Rb ) 1-1 600/45, Moved Well."
+            "note": "Normui (Rb) 1-1 600/45, Moved Well."
           },
           {
             "date": "07 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Normui (RB ) 1-0 600/45, handy."
+            "note": "Normui (RB) 1-0 600/45, handy."
           },
           {
             "date": "25 Aug",
             "venue": "HYD",
             "clock": "1200m monsoon outer race grass (-7)",
-            "note": "Normui (B Nikhil), Petra Act (K Mukesh ), 1-23 1000/1-8, 800/55, 600/41, Pair Finished Level."
+            "note": "Normui (B Nikhil), Petra Act (K Mukesh), 1-23 1000/1-8, 800/55, 600/41, Pair Finished Level."
           },
           {
             "date": "01 Aug",
             "venue": "HYD",
             "clock": "1000m sand (+2)",
-            "note": "Normui (K Mukesh), Shoolin (RB ), 1-17 800/1-0, 600/46, pair moved well."
+            "note": "Normui (K Mukesh), Shoolin (RB), 1-17 800/1-0, 600/46, pair moved well."
           }
         ]
       },
@@ -1535,7 +1535,7 @@ export const races: Race[] = [
         "last5": "8-3-4-1-9-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 9/12 beaten 5.5 at 10 off 46, 50.5kg. 20 days out. HCP 26. Latest work 01 Dec HYD: Zendaya (Aa Vikrant), Exclusive Black (Rb ), 1-7 800/52, 600/41, Pair Moved Well.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 9/12 beaten 5.5 at 10 off 46, 50.5kg. 20 days out. HCP 26. Latest work 01 Dec HYD: Zendaya (Aa Vikrant), Exclusive Black (Rb), 1-7 800/52, 600/41, Pair Moved Well.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M Class 3, 9/12 beaten 5.5 vs SHOOLIN.",
         "form": [
           {
@@ -1592,13 +1592,13 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-8)",
-            "note": "Zendaya (Aa Vikrant), Exclusive Black (Rb ), 1-7 800/52, 600/41, Pair Moved Well."
+            "note": "Zendaya (Aa Vikrant), Exclusive Black (Rb), 1-7 800/52, 600/41, Pair Moved Well."
           },
           {
             "date": "06 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Orionvale (Rb), Zendaya (App ), 1-0 600/44, Pair Moved Well."
+            "note": "Orionvale (Rb), Zendaya (App), 1-0 600/44, Pair Moved Well."
           }
         ]
       }
@@ -1636,7 +1636,7 @@ export const races: Race[] = [
         "last5": "9-5-7-2-1-.",
         "tissue": "1/4",
         "rank": 1,
-        "verdict": "Last: 23 Nov 26 HYD 1400M 1/9 beaten won at 20 off 31, 53.5kg. 13 days out. HCP 41. Latest work 22 Sep HYD: Lion's Gate (G Naresh), Bayone (Arjun ), 1-10 800/55, 600/43, pair finished level.",
+        "verdict": "Last: 23 Nov 26 HYD 1400M 1/9 beaten won at 20 off 31, 53.5kg. 13 days out. HCP 41. Latest work 22 Sep HYD: Lion's Gate (G Naresh), Bayone (Arjun), 1-10 800/55, 600/43, pair finished level.",
         "similar": "Nearest trip: 23 Nov 26 HYD 1400M Class 4, 1/9 beaten 0 vs LION'S GATE.",
         "form": [
           {
@@ -1693,13 +1693,13 @@ export const races: Race[] = [
             "date": "22 Sep",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-5)",
-            "note": "Lion's Gate (G Naresh), Bayone (Arjun ), 1-10 800/55, 600/43, pair finished level."
+            "note": "Lion's Gate (G Naresh), Bayone (Arjun), 1-10 800/55, 600/43, pair finished level."
           },
           {
             "date": "01 Sep",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-7)",
-            "note": "Lion's Gate (Gaurav Singh), Star Councillor (Rb ), 1-8 800/53, 600/40, Pair Moved Well."
+            "note": "Lion's Gate (Gaurav Singh), Star Councillor (Rb), 1-8 800/53, 600/40, Pair Moved Well."
           }
         ]
       },
@@ -1719,7 +1719,7 @@ export const races: Race[] = [
         "last5": "3-3-4-4-5-.",
         "tissue": "103/10",
         "rank": 3,
-        "verdict": "Last: 22 Nov 26 HYD 1200M 5/8 beaten 12.5 at 15 off 39, 57.5kg. 14 days out. HCP 19. Latest work 03 Dec HYD: American Affair (App ) 59 600/44, Handy.",
+        "verdict": "Last: 22 Nov 26 HYD 1200M 5/8 beaten 12.5 at 15 off 39, 57.5kg. 14 days out. HCP 19. Latest work 03 Dec HYD: American Affair (App) 59 600/44, Handy.",
         "similar": "Nearest trip: 22 Nov 26 HYD 1200M Class 4, 5/8 beaten 12.5 vs MY WAY MY RULES.",
         "form": [
           {
@@ -1776,25 +1776,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "American Affair (App ) 59 600/44, Handy."
+            "note": "American Affair (App) 59 600/44, Handy."
           },
           {
             "date": "02 Oct",
             "venue": "HYD",
             "clock": "1000m sand (+2)",
-            "note": "American Affair (App ) 1-17 800/1-0, 600/45, Handy."
+            "note": "American Affair (App) 1-17 800/1-0, 600/45, Handy."
           },
           {
             "date": "15 Sep",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-7)",
-            "note": "American Affair (App ) 1-8 800/52, 600/39, Good."
+            "note": "American Affair (App) 1-8 800/52, 600/39, Good."
           },
           {
             "date": "11 Sep",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "American Affair (P Ajeeth K ) 1-1 600/45, handy."
+            "note": "American Affair (P Ajeeth K) 1-1 600/45, handy."
           }
         ]
       },
@@ -1814,7 +1814,7 @@ export const races: Race[] = [
         "last5": "8-2-2-3-5-.",
         "tissue": "141/8",
         "rank": 5,
-        "verdict": "Last: 22 Nov 26 HYD 1200M 5/8 beaten 13 at 20 off 37, 56.5kg. 14 days out. HCP 14. Latest work 11 Nov HYD: Elegant Lady (Rb ) 1-18 800 In 1-1 600 In 47 Handy.",
+        "verdict": "Last: 22 Nov 26 HYD 1200M 5/8 beaten 13 at 20 off 37, 56.5kg. 14 days out. HCP 14. Latest work 11 Nov HYD: Elegant Lady (Rb) 1-18 800 In 1-1 600 In 47 Handy.",
         "similar": "Nearest trip: 22 Nov 26 HYD 1200M Class 4, 5/8 beaten 13 vs SURYAVANSHI.",
         "form": [
           {
@@ -1871,7 +1871,7 @@ export const races: Race[] = [
             "date": "11 Nov",
             "venue": "HYD",
             "clock": "1000m sand (+3)",
-            "note": "Elegant Lady (Rb ) 1-18 800 In 1-1 600 In 47 Handy."
+            "note": "Elegant Lady (Rb) 1-18 800 In 1-1 600 In 47 Handy."
           }
         ]
       },
@@ -1961,7 +1961,7 @@ export const races: Race[] = [
         "last5": "7-3-4-6-4-.",
         "tissue": "59/8",
         "rank": 2,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 4/11 beaten 5.75 at 20 off 33, 55kg. 20 days out. HCP 22. Latest work 29 Nov HYD: Don Cherie (App), Aquatone (Aa Vikrant ), 58 600/44, Former Moved Well.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 4/11 beaten 5.75 at 20 off 33, 55kg. 20 days out. HCP 22. Latest work 29 Nov HYD: Don Cherie (App), Aquatone (Aa Vikrant), 58 600/44, Former Moved Well.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M Class 4, 4/11 beaten 5.75 vs ADVAIT.",
         "form": [
           {
@@ -2018,25 +2018,25 @@ export const races: Race[] = [
             "date": "29 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Don Cherie (App), Aquatone (Aa Vikrant ), 58 600/44, Former Moved Well."
+            "note": "Don Cherie (App), Aquatone (Aa Vikrant), 58 600/44, Former Moved Well."
           },
           {
             "date": "26 Nov",
             "venue": "HYD",
             "clock": "1000m sand (Even)",
-            "note": "Aquatone (Aa Vikrant ) 1-15 800/59, 600/45, Handy."
+            "note": "Aquatone (Aa Vikrant) 1-15 800/59, 600/45, Handy."
           },
           {
             "date": "12 Nov",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Aquatone (A A Vikrant ) 1-2 600 In 46 Moved freely."
+            "note": "Aquatone (A A Vikrant) 1-2 600 In 46 Moved freely."
           },
           {
             "date": "10 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Knotty Circuit (Rb), Aquatone (App ), 58 600 In 44 Former moved well."
+            "note": "Knotty Circuit (Rb), Aquatone (App), 58 600 In 44 Former moved well."
           }
         ]
       },
@@ -2056,7 +2056,7 @@ export const races: Race[] = [
         "last5": "4-6-1-4-4-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 30 Nov 26 HYD 1400M 4/9 beaten 11 at 20 off 33, 55kg. 6 days out. HCP 7. Latest work 28 Nov HYD: December Caspian (Mohit Singh ) 1-0 600/45, Moved Well.",
+        "verdict": "Last: 30 Nov 26 HYD 1400M 4/9 beaten 11 at 20 off 33, 55kg. 6 days out. HCP 7. Latest work 28 Nov HYD: December Caspian (Mohit Singh) 1-0 600/45, Moved Well.",
         "similar": "Nearest trip: 30 Nov 26 HYD 1400M Class 4, 4/9 beaten 11 vs LINDA.",
         "form": [
           {
@@ -2113,25 +2113,25 @@ export const races: Race[] = [
             "date": "28 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "December Caspian (Mohit Singh ) 1-0 600/45, Moved Well."
+            "note": "December Caspian (Mohit Singh) 1-0 600/45, Moved Well."
           },
           {
             "date": "18 Nov",
             "venue": "HYD",
             "clock": "1000m sand (+3)",
-            "note": "December Caspian (Mohit Singh ) 1-18 800/1-2, 600/46 Moved freely"
+            "note": "December Caspian (Mohit Singh) 1-18 800/1-2, 600/46 Moved freely"
           },
           {
             "date": "26 Sep",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "December Caspian (Mohit Singh), Belgium Waffle (App ), 1-0 600/44, Pair Finished Level."
+            "note": "December Caspian (Mohit Singh), Belgium Waffle (App), 1-0 600/44, Pair Finished Level."
           },
           {
             "date": "22 Sep",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-2)",
-            "note": "Alpine Girl (Arjun), December Caspian (Mohit Singh ), 1-13 800/55, 600/42, pair unextended."
+            "note": "Alpine Girl (Arjun), December Caspian (Mohit Singh), 1-13 800/55, 600/42, pair unextended."
           }
         ]
       },
@@ -2151,7 +2151,7 @@ export const races: Race[] = [
         "last5": "14-3-4-6-7-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 22 Nov 26 HYD 1200M 0/8 beaten 0 at ? off 32, 54kg. 14 days out. Latest work 27 Nov HYD: Beverley (App ) 1-15 800/1-0, 600/45, Eased Up.",
+        "verdict": "Last: 22 Nov 26 HYD 1200M 0/8 beaten 0 at ? off 32, 54kg. 14 days out. Latest work 27 Nov HYD: Beverley (App) 1-15 800/1-0, 600/45, Eased Up.",
         "similar": "Nearest trip: 22 Nov 26 HYD 1200M Class 4, 0/8 beaten 0 vs SURYAVANSHI.",
         "form": [
           {
@@ -2208,25 +2208,25 @@ export const races: Race[] = [
             "date": "27 Nov",
             "venue": "HYD",
             "clock": "1000m sand (Even)",
-            "note": "Beverley (App ) 1-15 800/1-0, 600/45, Eased Up."
+            "note": "Beverley (App) 1-15 800/1-0, 600/45, Eased Up."
           },
           {
             "date": "12 Nov",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Beverley (App ) 1-2 600 In 47 Moved easy."
+            "note": "Beverley (App) 1-2 600 In 47 Moved easy."
           },
           {
             "date": "15 Oct",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Beverley (Arjun ) 59 600/45, Unextended."
+            "note": "Beverley (Arjun) 59 600/45, Unextended."
           },
           {
             "date": "29 Sep",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-8)",
-            "note": "Beverley (App ) 1-7 800/51, 600/39, worked well."
+            "note": "Beverley (App) 1-7 800/51, 600/39, worked well."
           }
         ]
       },
@@ -2246,7 +2246,7 @@ export const races: Race[] = [
         "last5": "13-3-7-6-7-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 7/11 beaten 10.75 at 20 off 29, 53kg. 20 days out. HCP 4. Latest work 08 Oct HYD: Windsor (Surya Prakash ) 1-0 600/44, Moved Well.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 7/11 beaten 10.75 at 20 off 29, 53kg. 20 days out. HCP 4. Latest work 08 Oct HYD: Windsor (Surya Prakash) 1-0 600/44, Moved Well.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M Class 4, 7/11 beaten 10.75 vs ADVAIT.",
         "form": [
           {
@@ -2303,19 +2303,19 @@ export const races: Race[] = [
             "date": "08 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Windsor (Surya Prakash ) 1-0 600/44, Moved Well."
+            "note": "Windsor (Surya Prakash) 1-0 600/44, Moved Well."
           },
           {
             "date": "03 Oct",
             "venue": "HYD",
             "clock": "1000m sand (Even)",
-            "note": "Windsor (Surya Prakash ) 1-15 800/59, 600/44, Good."
+            "note": "Windsor (Surya Prakash) 1-15 800/59, 600/44, Good."
           },
           {
             "date": "05 Sep",
             "venue": "HYD",
             "clock": "800m sand (+3)",
-            "note": "Windsor (Surya Prakash ) 1-3 600/46, Moved Easy."
+            "note": "Windsor (Surya Prakash) 1-3 600/46, Moved Easy."
           }
         ]
       },
@@ -2335,7 +2335,7 @@ export const races: Race[] = [
         "last5": "4-4-2-6-6-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 30 Nov 26 HYD 1400M 6/9 beaten 14.5 at 15 off 28, 52.5kg. 6 days out. HCP -12. Latest work 26 Nov HYD: Exclusive Luck (Rb ) 1-2 600/45, Moved Well.",
+        "verdict": "Last: 30 Nov 26 HYD 1400M 6/9 beaten 14.5 at 15 off 28, 52.5kg. 6 days out. HCP -12. Latest work 26 Nov HYD: Exclusive Luck (Rb) 1-2 600/45, Moved Well.",
         "similar": "Nearest trip: 30 Nov 26 HYD 1400M Class 4, 6/9 beaten 14.5 vs LINDA.",
         "form": [
           {
@@ -2392,25 +2392,25 @@ export const races: Race[] = [
             "date": "26 Nov",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Exclusive Luck (Rb ) 1-2 600/45, Moved Well."
+            "note": "Exclusive Luck (Rb) 1-2 600/45, Moved Well."
           },
           {
             "date": "12 Nov",
             "venue": "HYD",
             "clock": "800m sand (-3)",
-            "note": "Exclusive Luck (Kuldeep Singh ) 57 600 In 43 Can upset."
+            "note": "Exclusive Luck (Kuldeep Singh) 57 600 In 43 Can upset."
           },
           {
             "date": "14 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Exclusive Luck (RB ) 1-0 600/45, well in hand."
+            "note": "Exclusive Luck (RB) 1-0 600/45, well in hand."
           },
           {
             "date": "14 Aug",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Exclusive Luck (App ) 1-0 600/44, Good."
+            "note": "Exclusive Luck (App) 1-0 600/44, Good."
           }
         ]
       }
@@ -2448,7 +2448,7 @@ export const races: Race[] = [
         "last5": "7-3-9-15-8-.",
         "tissue": "77/8",
         "rank": 2,
-        "verdict": "Last: 31 Aug 26 HYD 1200M 8/9 beaten 15.75 at 20 off 65, 61kg. 97 days out. HCP 46. Latest work 27 Aug HYD: Pacific Heights (Ajay Kumar ) 1-1 600/46 Moved Well.",
+        "verdict": "Last: 31 Aug 26 HYD 1200M 8/9 beaten 15.75 at 20 off 65, 61kg. 97 days out. HCP 46. Latest work 27 Aug HYD: Pacific Heights (Ajay Kumar) 1-1 600/46 Moved Well.",
         "similar": "Nearest trip: 31 Aug 26 HYD 1200M Class 3, 8/9 beaten 15.75 vs DARING SPIRIT.",
         "form": [
           {
@@ -2505,25 +2505,25 @@ export const races: Race[] = [
             "date": "27 Aug",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Pacific Heights (Ajay Kumar ) 1-1 600/46 Moved Well."
+            "note": "Pacific Heights (Ajay Kumar) 1-1 600/46 Moved Well."
           },
           {
             "date": "18 Aug",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Pacific Heights (Ajay Kumar ) 1-2 600/45, Handy."
+            "note": "Pacific Heights (Ajay Kumar) 1-2 600/45, Handy."
           },
           {
             "date": "13 Aug",
             "venue": "HYD",
             "clock": "800m sand (+3)",
-            "note": "Pacific Heights (Ajay Kumar ) 1-3 600/47, Moved Freely."
+            "note": "Pacific Heights (Ajay Kumar) 1-3 600/47, Moved Freely."
           },
           {
             "date": "25 Jul",
             "venue": "HYD",
             "clock": "800m sand (-3)",
-            "note": "Pacific Heights (Ajay Kumar), Star Forever (App ), 57 600/43, Former To Note."
+            "note": "Pacific Heights (Ajay Kumar), Star Forever (App), 57 600/43, Former To Note."
           }
         ]
       },
@@ -2543,7 +2543,7 @@ export const races: Race[] = [
         "last5": "9-9-9-5-10-.",
         "tissue": "1/4",
         "rank": 1,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 10/12 beaten 6.75 at 10 off 63, 59kg. 20 days out. 5kg claim. HCP 68. Latest work 03 Dec HYD: Detective (Gaurav Singh ) 1-0 600/46, Looks Well.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 10/12 beaten 6.75 at 10 off 63, 59kg. 20 days out. 5kg claim. HCP 68. Latest work 03 Dec HYD: Detective (Gaurav Singh) 1-0 600/46, Looks Well.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M Class 3, 10/12 beaten 6.75 vs SHOOLIN.",
         "form": [
           {
@@ -2600,25 +2600,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Detective (Gaurav Singh ) 1-0 600/46, Looks Well."
+            "note": "Detective (Gaurav Singh) 1-0 600/46, Looks Well."
           },
           {
             "date": "25 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Detective (Gaurav Singh ) 59 600/44, Good."
+            "note": "Detective (Gaurav Singh) 59 600/44, Good."
           },
           {
             "date": "12 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Detective (Gaurav Singh ) 58 600 In 44 Good."
+            "note": "Detective (Gaurav Singh) 58 600 In 44 Good."
           },
           {
             "date": "07 Nov",
             "venue": "HYD",
             "clock": "1000m sand (-2)",
-            "note": "Detective (Gaurav Singh ) 1-13 800/57, 600/44, note."
+            "note": "Detective (Gaurav Singh) 1-13 800/57, 600/44, note."
           }
         ]
       },
@@ -2638,7 +2638,7 @@ export const races: Race[] = [
         "last5": "5-1-3-6-7-.",
         "tissue": "102/5",
         "rank": 5,
-        "verdict": "Last: 23 Nov 26 HYD 1400M 7/8 beaten 12 at 2 off 56, 55.5kg. 13 days out. 5kg claim. HCP 39. Latest work 19 Nov HYD: Beech Wood (Gaurav Singh), Pride Aside (App ), 59 600/44, Pair Worked Well.",
+        "verdict": "Last: 23 Nov 26 HYD 1400M 7/8 beaten 12 at 2 off 56, 55.5kg. 13 days out. 5kg claim. HCP 39. Latest work 19 Nov HYD: Beech Wood (Gaurav Singh), Pride Aside (App), 59 600/44, Pair Worked Well.",
         "similar": "Nearest trip: 23 Nov 26 HYD 1400M Class 3, 7/8 beaten 12 vs DARING SPIRIT.",
         "form": [
           {
@@ -2695,25 +2695,25 @@ export const races: Race[] = [
             "date": "19 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Beech Wood (Gaurav Singh), Pride Aside (App ), 59 600/44, Pair Worked Well."
+            "note": "Beech Wood (Gaurav Singh), Pride Aside (App), 59 600/44, Pair Worked Well."
           },
           {
             "date": "12 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Pride Aside (Gaurav Singh), Ashwa Simran (Rb ), 59 600 In 44 Pair finished level."
+            "note": "Pride Aside (Gaurav Singh), Ashwa Simran (Rb), 59 600 In 44 Pair finished level."
           },
           {
             "date": "25 Oct",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Pride Aside (RB ) 59 600/44, strode out well."
+            "note": "Pride Aside (RB) 59 600/44, strode out well."
           },
           {
             "date": "01 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Ashwa Jaffna (Gaurav Singh), Pride Aside (App ), 1-0 600/45, pair moved well."
+            "note": "Ashwa Jaffna (Gaurav Singh), Pride Aside (App), 1-0 600/45, pair moved well."
           }
         ]
       },
@@ -2733,7 +2733,7 @@ export const races: Race[] = [
         "last5": "1-1-5-3-5-.",
         "tissue": "12/1",
         "rank": 4,
-        "verdict": "Last: 29 Nov 26 HYD 1200M 5/8 beaten 10.5 at 15 off 55, 60kg. 7 days out. HCP 44. Latest work 10 Nov HYD: Atherton (Kuldeep Singh), Equine Power (P Sai Kumar ), 1-0 600 In 45 Moved together.",
+        "verdict": "Last: 29 Nov 26 HYD 1200M 5/8 beaten 10.5 at 15 off 55, 60kg. 7 days out. HCP 44. Latest work 10 Nov HYD: Atherton (Kuldeep Singh), Equine Power (P Sai Kumar), 1-0 600 In 45 Moved together.",
         "similar": "Nearest trip: 29 Nov 26 HYD 1200M Class 3, 5/8 beaten 10.5 vs N R I CRYPTO POWER.",
         "form": [
           {
@@ -2790,25 +2790,25 @@ export const races: Race[] = [
             "date": "10 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Atherton (Kuldeep Singh), Equine Power (P Sai Kumar ), 1-0 600 In 45 Moved together."
+            "note": "Atherton (Kuldeep Singh), Equine Power (P Sai Kumar), 1-0 600 In 45 Moved together."
           },
           {
             "date": "07 Nov",
             "venue": "HYD",
             "clock": "800m sand (+3)",
-            "note": "Equine Power (Ajay Kumar), Marina Del Ray (P Sai Kumar ), 1-3 600/47, moved together."
+            "note": "Equine Power (Ajay Kumar), Marina Del Ray (P Sai Kumar), 1-3 600/47, moved together."
           },
           {
             "date": "09 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Equine Power (Ajay Kumar ) 1-0 600/45, Unextended."
+            "note": "Equine Power (Ajay Kumar) 1-0 600/45, Unextended."
           },
           {
             "date": "07 Oct",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Equine Power (Ajay Kumar ) 1-1 600/46 Moved Easy."
+            "note": "Equine Power (Ajay Kumar) 1-1 600/46 Moved Easy."
           }
         ]
       },
@@ -2828,7 +2828,7 @@ export const races: Race[] = [
         "last5": "3-1-1-4-7-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 16 Nov 26 HYD 1600M 7/9 beaten 8.75 at 7 off 53, 54kg. 20 days out. HCP 27. Latest work 04 Sep HYD: La Fleuriere (Abhay Singh ) 59 600/44, In Good Form.",
+        "verdict": "Last: 16 Nov 26 HYD 1600M 7/9 beaten 8.75 at 7 off 53, 54kg. 20 days out. HCP 27. Latest work 04 Sep HYD: La Fleuriere (Abhay Singh) 59 600/44, In Good Form.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1600M Class 3, 7/9 beaten 8.75 vs YOU TUBER.",
         "form": [
           {
@@ -2885,25 +2885,25 @@ export const races: Race[] = [
             "date": "04 Sep",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "La Fleuriere (Abhay Singh ) 59 600/44, In Good Form."
+            "note": "La Fleuriere (Abhay Singh) 59 600/44, In Good Form."
           },
           {
             "date": "04 Sep",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "La Fleuriere (Abhay Singh ) 59 600/44, In Good Form."
+            "note": "La Fleuriere (Abhay Singh) 59 600/44, In Good Form."
           },
           {
             "date": "29 Aug",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "La Fleuriere (Abhay Singh ) 1-1 600/46, Handy."
+            "note": "La Fleuriere (Abhay Singh) 1-1 600/46, Handy."
           },
           {
             "date": "27 Aug",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "La Fleuriere (Rb ) 1-2 600/48 Moved Freely."
+            "note": "La Fleuriere (Rb) 1-2 600/48 Moved Freely."
           }
         ]
       },
@@ -2923,7 +2923,7 @@ export const races: Race[] = [
         "last5": "2-7-1-8-6-.",
         "tissue": "43/4",
         "rank": 3,
-        "verdict": "Last: 09 Nov 26 HYD 1200M 6/12 beaten 4.75 at 20 off 52, 54.5kg. 27 days out. 1.5kg claim. HCP 45. Latest work 01 Dec HYD: Divine Tiger (App), Champion Reef (Abhay Singh ), 1-14 800/58, 600/44, Former Moved Well.",
+        "verdict": "Last: 09 Nov 26 HYD 1200M 6/12 beaten 4.75 at 20 off 52, 54.5kg. 27 days out. 1.5kg claim. HCP 45. Latest work 01 Dec HYD: Divine Tiger (App), Champion Reef (Abhay Singh), 1-14 800/58, 600/44, Former Moved Well.",
         "similar": "Nearest trip: 09 Nov 26 HYD 1200M Class 3, 6/12 beaten 4.75 vs OJAS MAXIMUS.",
         "form": [
           {
@@ -2980,25 +2980,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m sand (-1)",
-            "note": "Divine Tiger (App), Champion Reef (Abhay Singh ), 1-14 800/58, 600/44, Former Moved Well."
+            "note": "Divine Tiger (App), Champion Reef (Abhay Singh), 1-14 800/58, 600/44, Former Moved Well."
           },
           {
             "date": "30 Oct",
             "venue": "HYD",
             "clock": "1000m sand (-1)",
-            "note": "Divine Tiger (P Ajeeth K ) 1-14 800/57, 600/43, Strode Out Well."
+            "note": "Divine Tiger (P Ajeeth K) 1-14 800/57, 600/43, Strode Out Well."
           },
           {
             "date": "30 Sep",
             "venue": "HYD",
             "clock": "800m sand (-3)",
-            "note": "Divine Tiger (Surya Prakash ) 57 600/43, maintains form."
+            "note": "Divine Tiger (Surya Prakash) 57 600/43, maintains form."
           },
           {
             "date": "24 Sep",
             "venue": "HYD",
             "clock": "800m sand (-3)",
-            "note": "Divine Tiger (Surya Prakash ) 57 600/42, Maintains Form."
+            "note": "Divine Tiger (Surya Prakash) 57 600/42, Maintains Form."
           }
         ]
       },
@@ -3088,7 +3088,7 @@ export const races: Race[] = [
         "last5": "5-8-2-5-6-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 15 Nov 26 HYD 1200M 6/10 beaten 6 at 10 off 48, 54.5kg. 21 days out. HCP 35. Latest work 15 Sep HYD: Red Hot Punch (App ) 1-8 800/54, 600/40, Moved Well.",
+        "verdict": "Last: 15 Nov 26 HYD 1200M 6/10 beaten 6 at 10 off 48, 54.5kg. 21 days out. HCP 35. Latest work 15 Sep HYD: Red Hot Punch (App) 1-8 800/54, 600/40, Moved Well.",
         "similar": "Nearest trip: 15 Nov 26 HYD 1200M Class 3, 6/10 beaten 6 vs EK.",
         "form": [
           {
@@ -3145,13 +3145,13 @@ export const races: Race[] = [
             "date": "15 Sep",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-7)",
-            "note": "Red Hot Punch (App ) 1-8 800/54, 600/40, Moved Well."
+            "note": "Red Hot Punch (App) 1-8 800/54, 600/40, Moved Well."
           },
           {
             "date": "20 Aug",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Red Hot Punch (App ) 1-0 600/47 Moved Easy."
+            "note": "Red Hot Punch (App) 1-0 600/47 Moved Easy."
           }
         ]
       }
@@ -3189,7 +3189,7 @@ export const races: Race[] = [
         "last5": "1-3-1-5-8-.",
         "tissue": "11/5",
         "rank": 2,
-        "verdict": "Last: 15 Nov 26 HYD 1200M 8/8 beaten 23 at 20 off 110, 50.5kg. 21 days out. 5kg claim. HCP 107. Latest work 02 Dec HYD: Ashwa Denoli (Gaurav Singh), Ashwa Simran (RB ), 59 600/44 Pair well in hand",
+        "verdict": "Last: 15 Nov 26 HYD 1200M 8/8 beaten 23 at 20 off 110, 50.5kg. 21 days out. 5kg claim. HCP 107. Latest work 02 Dec HYD: Ashwa Denoli (Gaurav Singh), Ashwa Simran (RB), 59 600/44 Pair well in hand",
         "similar": "Nearest trip: 15 Nov 26 HYD 1200M For Horses, 8/8 beaten 23 vs ESPIONAGE.",
         "form": [
           {
@@ -3246,19 +3246,19 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Ashwa Denoli (Gaurav Singh), Ashwa Simran (RB ), 59 600/44 Pair well in hand"
+            "note": "Ashwa Denoli (Gaurav Singh), Ashwa Simran (RB), 59 600/44 Pair well in hand"
           },
           {
             "date": "28 Nov",
             "venue": "HYD",
             "clock": "1000m sand (+1)",
-            "note": "Ashwa Simran (Rb), Calista Girl (Gaurav Singh ), 1-16 800/1-0, 600/45, Pair Not Extended."
+            "note": "Ashwa Simran (Rb), Calista Girl (Gaurav Singh), 1-16 800/1-0, 600/45, Pair Not Extended."
           },
           {
             "date": "12 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Pride Aside (Gaurav Singh), Ashwa Simran (Rb ), 59 600 In 44 Pair finished level."
+            "note": "Pride Aside (Gaurav Singh), Ashwa Simran (Rb), 59 600 In 44 Pair finished level."
           }
         ]
       },
@@ -3278,7 +3278,7 @@ export const races: Race[] = [
         "last5": "7-2-2-1-1-.",
         "tissue": "13/8",
         "rank": 1,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 1/6 beaten won at 6 off 91, 58kg. 20 days out. 5kg claim. HCP 109. Latest work 01 Dec HYD: Ragnarok (App), Shadow Fax (Afroz Khan ), 1-5 800/52, 600/39, A Notable Pair.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 1/6 beaten won at 6 off 91, 58kg. 20 days out. 5kg claim. HCP 109. Latest work 01 Dec HYD: Ragnarok (App), Shadow Fax (Afroz Khan), 1-5 800/52, 600/39, A Notable Pair.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M For Horses, 1/6 beaten 0 vs RAGNAROK.",
         "form": [
           {
@@ -3335,25 +3335,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-10)",
-            "note": "Ragnarok (App), Shadow Fax (Afroz Khan ), 1-5 800/52, 600/39, A Notable Pair."
+            "note": "Ragnarok (App), Shadow Fax (Afroz Khan), 1-5 800/52, 600/39, A Notable Pair."
           },
           {
             "date": "28 Nov",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Ragnarok (App ) 1-1 600/45, Moved Well."
+            "note": "Ragnarok (App) 1-1 600/45, Moved Well."
           },
           {
             "date": "14 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Ragnarok (K Mukesh ) 59 600/45 Handy"
+            "note": "Ragnarok (K Mukesh) 59 600/45 Handy"
           },
           {
             "date": "12 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Ragnarok (App), Shadow Fax (K Mukesh ), 58 600 In 44 A notable pair."
+            "note": "Ragnarok (App), Shadow Fax (K Mukesh), 58 600 In 44 A notable pair."
           }
         ]
       },
@@ -3443,7 +3443,7 @@ export const races: Race[] = [
         "last5": "5-1-4-4-4-.",
         "tissue": "29/10",
         "rank": 3,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 4/6 beaten 6.25 at 20 off 96, 60.5kg. 20 days out. 5kg claim. HCP 105. Latest work 10 Sep HYD: Reigning Beauty (App), Vinfast (Santhosh Raj ), 1-16 800/1-0, 600/45, Former Moved Well.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 4/6 beaten 6.25 at 20 off 96, 60.5kg. 20 days out. 5kg claim. HCP 105. Latest work 10 Sep HYD: Reigning Beauty (App), Vinfast (Santhosh Raj), 1-16 800/1-0, 600/45, Former Moved Well.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M For Horses, 4/6 beaten 6.25 vs RAGNAROK.",
         "form": [
           {
@@ -3500,13 +3500,13 @@ export const races: Race[] = [
             "date": "10 Sep",
             "venue": "HYD",
             "clock": "1000m sand (+1)",
-            "note": "Reigning Beauty (App), Vinfast (Santhosh Raj ), 1-16 800/1-0, 600/45, Former Moved Well."
+            "note": "Reigning Beauty (App), Vinfast (Santhosh Raj), 1-16 800/1-0, 600/45, Former Moved Well."
           },
           {
             "date": "01 Aug",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Hanumanmahabala (Santhosh Raj), Reigning Beauty (RB ), 1-2 600/45, former moved well."
+            "note": "Hanumanmahabala (Santhosh Raj), Reigning Beauty (RB), 1-2 600/45, former moved well."
           }
         ]
       },
@@ -3526,7 +3526,7 @@ export const races: Race[] = [
         "last5": "4-2-4-6-1-.",
         "tissue": "43/4",
         "rank": 4,
-        "verdict": "Last: 09 Nov 26 HYD 1100M 1/8 beaten won at 2 1/2 off 85, 60kg. 27 days out. HCP 94. Latest work 01 Dec HYD: Diligence (Arjun), Timeless Vision (Gaurav Singh ), 1-13 800/56, 600/41, Moved Together.",
+        "verdict": "Last: 09 Nov 26 HYD 1100M 1/8 beaten won at 2 1/2 off 85, 60kg. 27 days out. HCP 94. Latest work 01 Dec HYD: Diligence (Arjun), Timeless Vision (Gaurav Singh), 1-13 800/56, 600/41, Moved Together.",
         "similar": "Nearest trip: 09 Nov 26 HYD 1100M Class 2, 1/8 beaten 0 vs TIMELESS VISION.",
         "form": [
           {
@@ -3583,25 +3583,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-2)",
-            "note": "Diligence (Arjun), Timeless Vision (Gaurav Singh ), 1-13 800/56, 600/41, Moved Together."
+            "note": "Diligence (Arjun), Timeless Vision (Gaurav Singh), 1-13 800/56, 600/41, Moved Together."
           },
           {
             "date": "04 Nov",
             "venue": "HYD",
             "clock": "1000m outer race grass (-10)",
-            "note": "Timeless Vision (Rohit Kumar), Diligence (App ), 1-5 800/53, 600/40, Former Moved Well."
+            "note": "Timeless Vision (Rohit Kumar), Diligence (App), 1-5 800/53, 600/40, Former Moved Well."
           },
           {
             "date": "29 Sep",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-8)",
-            "note": "Certanity (Arjun), Timeless Vision (Kuldeep Singh ), 1-7 800/53, 600/39, former started 5L behind and finished level."
+            "note": "Certanity (Arjun), Timeless Vision (Kuldeep Singh), 1-7 800/53, 600/39, former started 5L behind and finished level."
           },
           {
             "date": "27 Sep",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Timeless Vision (App), Certanity (App ), 1-0 600/46, Pair Finished Level."
+            "note": "Timeless Vision (App), Certanity (App), 1-0 600/46, Pair Finished Level."
           }
         ]
       },
@@ -3621,7 +3621,7 @@ export const races: Race[] = [
         "last5": "9-6-6-7-9-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 22 Nov 26 HYD 1400M 9/9 beaten 20.75 at 20 off 93, 52.5kg. 14 days out. Latest work 14 Oct HYD: Diablo (P Sai Kumar), Cherie Chevalier (Ajay Kumar ), 1-0 600/45, former handy.",
+        "verdict": "Last: 22 Nov 26 HYD 1400M 9/9 beaten 20.75 at 20 off 93, 52.5kg. 14 days out. Latest work 14 Oct HYD: Diablo (P Sai Kumar), Cherie Chevalier (Ajay Kumar), 1-0 600/45, former handy.",
         "similar": "Nearest trip: 22 Nov 26 HYD 1400M Class 1, 9/9 beaten 20.75 vs CORINTHIAN.",
         "form": [
           {
@@ -3678,25 +3678,25 @@ export const races: Race[] = [
             "date": "14 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Diablo (P Sai Kumar), Cherie Chevalier (Ajay Kumar ), 1-0 600/45, former handy."
+            "note": "Diablo (P Sai Kumar), Cherie Chevalier (Ajay Kumar), 1-0 600/45, former handy."
           },
           {
             "date": "20 Aug",
             "venue": "HYD",
             "clock": "800m sand (-3)",
-            "note": "Diablo (P Sai Kumar ) 57 600/43 Maintains Form."
+            "note": "Diablo (P Sai Kumar) 57 600/43 Maintains Form."
           },
           {
             "date": "24 Jul",
             "venue": "HYD",
             "clock": "800m sand (-3)",
-            "note": "Diablo (Ajay Kumar ) 57 600/43, Fit And Well."
+            "note": "Diablo (Ajay Kumar) 57 600/43, Fit And Well."
           },
           {
             "date": "21 Jul",
             "venue": "HYD",
             "clock": "800m sand (+3)",
-            "note": "Diablo (P Sai Kumar ) 1-3 600/47 moved freely."
+            "note": "Diablo (P Sai Kumar) 1-3 600/47 moved freely."
           }
         ]
       },
@@ -3786,7 +3786,7 @@ export const races: Race[] = [
         "last5": "1-1-2-3-1-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 22 Nov 26 HYD 1200M 1/10 beaten won at 6/10 off 78, 58.5kg. 14 days out. HCP 86. Latest work 01 Dec HYD: Star Of Opera (Afroz Khan), Cable Bay/Excelsior (K Mukesh ), 1-10 800/56, 600/43, Moved Together.",
+        "verdict": "Last: 22 Nov 26 HYD 1200M 1/10 beaten won at 6/10 off 78, 58.5kg. 14 days out. HCP 86. Latest work 01 Dec HYD: Star Of Opera (Afroz Khan), Cable Bay/Excelsior (K Mukesh), 1-10 800/56, 600/43, Moved Together.",
         "similar": "Nearest trip: 22 Nov 26 HYD 1200M Class 2, 1/10 beaten 0 vs STAR OF OPERA.",
         "form": [
           {
@@ -3843,25 +3843,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-5)",
-            "note": "Star Of Opera (Afroz Khan), Cable Bay/Excelsior (K Mukesh ), 1-10 800/56, 600/43, Moved Together."
+            "note": "Star Of Opera (Afroz Khan), Cable Bay/Excelsior (K Mukesh), 1-10 800/56, 600/43, Moved Together."
           },
           {
             "date": "06 Nov",
             "venue": "HYD",
             "clock": "800m sand (-3)",
-            "note": "Star Of Opera (App ) 57 600 In 43 Impressed."
+            "note": "Star Of Opera (App) 57 600 In 43 Impressed."
           },
           {
             "date": "23 Oct",
             "venue": "HYD",
             "clock": "1000m sand (Even)",
-            "note": "Star Of Opera (App ) 1-15 800/59, 600/45, Fit And Well."
+            "note": "Star Of Opera (App) 1-15 800/59, 600/45, Fit And Well."
           },
           {
             "date": "01 Oct",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Star Of Opera (App ) 58 600/43, shaped well."
+            "note": "Star Of Opera (App) 58 600/43, shaped well."
           }
         ]
       },
@@ -3881,7 +3881,7 @@ export const races: Race[] = [
         "last5": "2-1-2-7-3-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 16 Nov 26 HYD 1200M 3/6 beaten 2.75 at 20 off 80, 55kg. 20 days out. HCP 75. Latest work 30 Nov HYD: Knight Crusader (Rb ) 1-0 600/46, Moved Well.",
+        "verdict": "Last: 16 Nov 26 HYD 1200M 3/6 beaten 2.75 at 20 off 80, 55kg. 20 days out. HCP 75. Latest work 30 Nov HYD: Knight Crusader (Rb) 1-0 600/46, Moved Well.",
         "similar": "Nearest trip: 16 Nov 26 HYD 1200M For Horses, 3/6 beaten 2.75 vs RAGNAROK.",
         "form": [
           {
@@ -3938,25 +3938,25 @@ export const races: Race[] = [
             "date": "30 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Knight Crusader (Rb ) 1-0 600/46, Moved Well."
+            "note": "Knight Crusader (Rb) 1-0 600/46, Moved Well."
           },
           {
             "date": "03 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Knight Crusader (Deepak Singh ) 1-0 600 In 44 Handy."
+            "note": "Knight Crusader (Deepak Singh) 1-0 600 In 44 Handy."
           },
           {
             "date": "28 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Knight Crusader (Deepak Singh ) 1-0 600 In 45 Well in hand."
+            "note": "Knight Crusader (Deepak Singh) 1-0 600 In 45 Well in hand."
           },
           {
             "date": "29 Sep",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Knight Crusader (BR Kumar ) 58 600/44, good."
+            "note": "Knight Crusader (BR Kumar) 58 600/44, good."
           }
         ]
       }
@@ -3994,7 +3994,7 @@ export const races: Race[] = [
         "last5": "3-1-13-1-.",
         "tissue": "21/1",
         "rank": 4,
-        "verdict": "Last: 15 Nov 26 HYD 1600M 1/8 beaten won at 45/100 off 38, 57.5kg. 21 days out. HCP 54. Latest work 13 Nov HYD: Classy Touch (Santhosh Raj), Quality Warrior (App ), 1-0 600/44, former moved well.",
+        "verdict": "Last: 15 Nov 26 HYD 1600M 1/8 beaten won at 45/100 off 38, 57.5kg. 21 days out. HCP 54. Latest work 02 Dec HYD: Emerald Touch (Santhosh Raj), Classy Touch (Kuldeep Singh), 59 600/44, pair unextended.",
         "similar": "Nearest trip: 15 Nov 26 HYD 1600M Class 4, 1/8 beaten 0 vs CLASSY TOUCH.",
         "form": [
           {
@@ -4048,28 +4048,28 @@ export const races: Race[] = [
         ],
         "work": [
           {
+            "date": "02 Dec",
+            "venue": "HYD",
+            "clock": "800m sand (-1)",
+            "note": "Emerald Touch (Santhosh Raj), Classy Touch (Kuldeep Singh), 59 600/44, pair unextended."
+          },
+          {
             "date": "13 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Classy Touch (Santhosh Raj), Quality Warrior (App ), 1-0 600/44, former moved well."
+            "note": "Classy Touch (Santhosh Raj), Quality Warrior (App), 1-0 600/44, former moved well."
           },
           {
             "date": "29 Sep",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-9)",
-            "note": "Classy Touch (Santhosh Raj), Aprameya (Md Ismail ), 1-6 800/52, 600/39, former started 5L behind and finished 2L in front."
+            "note": "Classy Touch (Santhosh Raj), Aprameya (Md Ismail), 1-6 800/52, 600/39, former started 5L behind and finished 2L in front."
           },
           {
             "date": "28 Sep",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Classy Touch (Md Ismail ) 1-0 600/45, Handy."
-          },
-          {
-            "date": "26 Sep",
-            "venue": "HYD",
-            "clock": "800m sand (-1)",
-            "note": "Classy Touch (Md Ismail ) 59 600/45, Strode Out Well."
+            "note": "Classy Touch (Md Ismail) 1-0 600/45, Handy."
           }
         ]
       },
@@ -4089,7 +4089,7 @@ export const races: Race[] = [
         "last5": "7-6-1-6-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 08 Nov 26 BAN 1400M 6/12 beaten 4.5 at 4 off 37, 58.5kg. 28 days out. HCP 35. Latest work 27 Nov BAN: Como (Suhas.K ) 1-45 1200 In 1-30 1000 In 1-15.5 600 In 46 Moved Freely.",
+        "verdict": "Last: 08 Nov 26 BAN 1400M 6/12 beaten 4.5 at 4 off 37, 58.5kg. 28 days out. HCP 35. Latest work 27 Nov BAN: Como (Suhas.K) 1-45 1200 In 1-30 1000 In 1-15.5 600 In 46 Moved Freely.",
         "similar": "Nearest trip: 08 Nov 26 BAN 1400M Class 4, 6/12 beaten 4.5 vs FORTISSIMA.",
         "form": [
           {
@@ -4146,25 +4146,25 @@ export const races: Race[] = [
             "date": "27 Nov",
             "venue": "BAN",
             "clock": "1400m outer sand (Even)",
-            "note": "Como (Suhas.K ) 1-45 1200 In 1-30 1000 In 1-15.5 600 In 46 Moved Freely."
-          },
-          {
-            "date": "30 Oct",
-            "venue": "PUN",
-            "clock": "1000m inner sand (-10)",
-            "note": "Giacomo (Mosin), Algonquin (Gore ), 1-5 800 In 51 600 In 39 Former finished 3ls ahead."
-          },
-          {
-            "date": "24 Oct",
-            "venue": "PUN",
-            "clock": "1200m inner sand (-9)",
-            "note": "Giacomo (Mosin), Caradoc (N. Bhosale ), 1-21 1000 1-06, 800 52, 600 39, Pair moved freely"
+            "note": "Como (Suhas.K) 1-45 1200 In 1-30 1000 In 1-15.5 600 In 46 Moved Freely."
           },
           {
             "date": "15 Oct",
             "venue": "BAN",
             "clock": "1000m inner sand (-5)",
-            "note": "Como (Aliyar), Zobel (Salman Khan ), 1-10 600 In 39.5 They Moved Well."
+            "note": "Como (Aliyar), Zobel (Salman Khan), 1-10 600 In 39.5 They Moved Well."
+          },
+          {
+            "date": "12 Sep",
+            "venue": "BAN",
+            "clock": "1000m outer sand (-3)",
+            "note": "Como (Shreyas Singh) 1-12 600 In 44 Stretched."
+          },
+          {
+            "date": "08 Aug",
+            "venue": "BAN",
+            "clock": "1400m outer sand (-2)",
+            "note": "Como (Shreyas Singh) 1-43 1200 In 1-27.5 1000 In 1-12.5 600 In 45.5 Extended."
           }
         ]
       },
@@ -4184,7 +4184,7 @@ export const races: Race[] = [
         "last5": "6-1-1-2-1-.",
         "tissue": "45/8",
         "rank": 2,
-        "verdict": "Last: 30 Oct 26 HYD 1600M 1/6 beaten won at 4/10 off 53, 58.5kg. 37 days out. HCP 66. Latest work 28 Nov HYD: Love All (Rs Jodha ) 59 600/45, Strode Out Well.",
+        "verdict": "Last: 30 Oct 26 HYD 1600M 1/6 beaten won at 4/10 off 53, 58.5kg. 37 days out. HCP 66. Latest work 28 Nov HYD: Love All (Rs Jodha) 59 600/45, Strode Out Well.",
         "similar": "Nearest trip: 30 Oct 26 HYD 1600M Class 3, 1/6 beaten 0 vs LOVE ALL.",
         "form": [
           {
@@ -4241,25 +4241,25 @@ export const races: Race[] = [
             "date": "28 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Love All (Rs Jodha ) 59 600/45, Strode Out Well."
+            "note": "Love All (Rs Jodha) 59 600/45, Strode Out Well."
           },
           {
             "date": "18 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Love All (RS Jodha), White Pearl (Abhay Singh ), 58 600/44 Former impressed"
+            "note": "Love All (RS Jodha), White Pearl (Abhay Singh), 58 600/44 Former impressed"
           },
           {
             "date": "20 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Love All (RS Jodha ) 1-0 600/45, handy."
+            "note": "Love All (RS Jodha) 1-0 600/45, handy."
           },
           {
             "date": "21 Sep",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Love All (Rs Jodha ) 58 600/44 In Good Form."
+            "note": "Love All (Rs Jodha) 58 600/44 In Good Form."
           }
         ]
       },
@@ -4279,7 +4279,7 @@ export const races: Race[] = [
         "last5": "5-1-2-5-6-.",
         "tissue": "24/1",
         "rank": 5,
-        "verdict": "Last: 24 Oct 26 MYS 2000M 6/11 beaten 13.75 at 12 off ?, 54.5kg. 43 days out. HCP 43. Latest work 03 Dec HYD: Madante (Surya Prakash ) 1-0 600/45, Handy.",
+        "verdict": "Last: 24 Oct 26 MYS 2000M 6/11 beaten 13.75 at 12 off ?, 54.5kg. 43 days out. HCP 43. Latest work 03 Dec HYD: Madante (Surya Prakash) 1-0 600/45, Handy.",
         "similar": "Nearest trip: 30 Aug 26 HYD 1600M Term Race, 2/8 beaten 0 vs MOONVEIL.",
         "form": [
           {
@@ -4336,25 +4336,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Madante (Surya Prakash ) 1-0 600/45, Handy."
+            "note": "Madante (Surya Prakash) 1-0 600/45, Handy."
           },
           {
             "date": "30 Nov",
             "venue": "HYD",
             "clock": "1000m sand (-2)",
-            "note": "Madante (P Trevor ) 1-13 800/58, 600/43, Moved On The Bit."
+            "note": "Madante (P Trevor) 1-13 800/58, 600/43, Moved On The Bit."
           },
           {
             "date": "26 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Madante (Surya Prakash), Digital Empress (P Ajeeth K ), 58 600/43, A Fit Pair."
+            "note": "Madante (Surya Prakash), Digital Empress (P Ajeeth K), 58 600/43, A Fit Pair."
           },
           {
             "date": "20 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Madante (P Ajeeth K ) 1-0 600/45, Handy."
+            "note": "Madante (P Ajeeth K) 1-0 600/45, Handy."
           }
         ]
       },
@@ -4374,7 +4374,7 @@ export const races: Race[] = [
         "last5": "7-12-1-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 31 Oct 26 PUN 1400M 1/14 beaten won at 10 off 26, 54.5kg. 36 days out. HCP 36. Latest work 01 Dec BAN: Myrina (Shreyas Singh), Zayyan (Aleemuddin ), 1-40 1200 In 1-25 1000 In 1-10.5 600 In 42.5 Former Started 3 Lengths Behind And Finished Level.",
+        "verdict": "Last: 31 Oct 26 PUN 1400M 1/14 beaten won at 10 off 26, 54.5kg. 36 days out. HCP 36. Latest work 01 Dec BAN: Myrina (Shreyas Singh), Zayyan (Aleemuddin), 1-40 1200 In 1-25 1000 In 1-10.5 600 In 42.5 Former Started 3 Lengths Behind And Finished Level.",
         "similar": "Nearest trip: 31 Oct 26 PUN 1400M Maiden, 1/14 beaten 0 vs MYRINA.",
         "form": [
           {
@@ -4419,25 +4419,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1400m outer sand (-5)",
-            "note": "Myrina (Shreyas Singh), Zayyan (Aleemuddin ), 1-40 1200 In 1-25 1000 In 1-10.5 600 In 42.5 Former Started 3 Lengths Behind And Finished Level."
+            "note": "Myrina (Shreyas Singh), Zayyan (Aleemuddin), 1-40 1200 In 1-25 1000 In 1-10.5 600 In 42.5 Former Started 3 Lengths Behind And Finished Level."
           },
           {
             "date": "27 Nov",
             "venue": "BAN",
             "clock": "1600m outer sand (-2)",
-            "note": "Myrina (Shreyas Singh), Zuniga (G.Vivek ), 1-57.5 1400 In 1-39.5 1200 In 1-25 1000 In 1-11.5 600 In 43.5 Latter Started 3 Lengths Behind And Finished Level."
+            "note": "Myrina (Shreyas Singh), Zuniga (G.Vivek), 1-57.5 1400 In 1-39.5 1200 In 1-25 1000 In 1-11.5 600 In 43.5 Latter Started 3 Lengths Behind And Finished Level."
           },
           {
             "date": "19 Nov",
             "venue": "BAN",
             "clock": "1400m outer sand (Even)",
-            "note": "Myrina (Shreyas Singh), Zuniga (G.Vivek ), 1-45 1200 In 1-29.5 1000 In 1-14.5 600 In 45 Former 3 Lengths Ahead."
+            "note": "Myrina (Shreyas Singh), Zuniga (G.Vivek), 1-45 1200 In 1-29.5 1000 In 1-14.5 600 In 45 Former 3 Lengths Ahead."
           },
           {
             "date": "18 Nov",
             "venue": "BAN",
             "clock": "1400m outer sand (-4)",
-            "note": "Myrina (Shreyas Singh), Mahogany (G.vivek ), 1-41 1200/1-26.5, 1000/1-13, 600/44 They worked well"
+            "note": "Myrina (Shreyas Singh), Mahogany (G.vivek), 1-41 1200/1-26.5, 1000/1-13, 600/44 They worked well"
           }
         ]
       },
@@ -4457,7 +4457,7 @@ export const races: Race[] = [
         "last5": "1-7-2-2-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 20 Nov 26 BAN 1600M 2/10 beaten 0 at 15 off 47, 53.5kg. 16 days out. HCP 43. Latest work 01 Dec BAN: Quantum (Suraj Narredu ) 1-12 600 In 40.5 Impressed.",
+        "verdict": "Last: 20 Nov 26 BAN 1600M 2/10 beaten 0 at 15 off 47, 53.5kg. 16 days out. HCP 43. Latest work 01 Dec BAN: Quantum (Suraj Narredu) 1-12 600 In 40.5 Impressed.",
         "similar": "Nearest trip: 20 Nov 26 BAN 1600M Class 3, 2/10 beaten 0 vs KNOTTY EMPEROR.",
         "form": [
           {
@@ -4514,25 +4514,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1000m outer sand (-3)",
-            "note": "Quantum (Suraj Narredu ) 1-12 600 In 40.5 Impressed."
-          },
-          {
-            "date": "01 Dec",
-            "venue": "BAN",
-            "clock": "1000m outer sand (-2)",
-            "note": "Surge Phoenix (Suraj Narredu), Surge Quantum (G.Praveen ), 1-13 600 In 43 They Moved Well."
+            "note": "Quantum (Suraj Narredu) 1-12 600 In 40.5 Impressed."
           },
           {
             "date": "30 Nov",
             "venue": "BAN",
             "clock": "600m outer sand (-1)",
-            "note": "Quantum (RB ) 44 Stretched"
+            "note": "Quantum (RB) 44 Stretched"
           },
           {
-            "date": "24 Nov",
+            "date": "18 Nov",
             "venue": "BAN",
-            "clock": "1200m gate practice inner sand (-4)",
-            "note": "Surge Quantum (Md Tahlib), Surge Phoenix (Darshan R N ), 1-25.5 600/43.5 They jumped out well"
+            "clock": "1400m outer sand (-1)",
+            "note": "Quantum (Antony Raj) 1-44 1200/1-29, 1000/1-14, 600/44.5 Moved well"
+          },
+          {
+            "date": "11 Nov",
+            "venue": "BAN",
+            "clock": "1200m outer sand (-6)",
+            "note": "Quantum (Ashhad Asbar) 1-23.5 1000 In 1-8 600 In 41.5 Caught the eye."
           }
         ]
       },
@@ -4552,7 +4552,7 @@ export const races: Race[] = [
         "last5": "1-2-1-4-1-.",
         "tissue": "1/4",
         "rank": 1,
-        "verdict": "Last: 08 Nov 26 BAN 1400M 1/6 beaten won at 55/100 off 66, 55.5kg. 28 days out. HCP 83. Latest work 01 Dec BAN: Quattro (Ashhad Asbar ) 1-42.5 1200 In 1-26.5 1000 In 1-11.5 600 In 42 Good.",
+        "verdict": "Last: 08 Nov 26 BAN 1400M 1/6 beaten won at 55/100 off 66, 55.5kg. 28 days out. HCP 83. Latest work 01 Dec BAN: Quattro (Ashhad Asbar) 1-42.5 1200 In 1-26.5 1000 In 1-11.5 600 In 42 Good.",
         "similar": "Nearest trip: 08 Nov 26 BAN 1400M Class 2, 1/6 beaten 0 vs QUATTRO.",
         "form": [
           {
@@ -4609,25 +4609,25 @@ export const races: Race[] = [
             "date": "01 Dec",
             "venue": "BAN",
             "clock": "1400m outer sand (-2)",
-            "note": "Quattro (Ashhad Asbar ) 1-42.5 1200 In 1-26.5 1000 In 1-11.5 600 In 42 Good."
+            "note": "Quattro (Ashhad Asbar) 1-42.5 1200 In 1-26.5 1000 In 1-11.5 600 In 42 Good."
           },
           {
             "date": "22 Nov",
             "venue": "BAN",
             "clock": "1200m outer sand (-7)",
-            "note": "Quattro (Ashhad Asbar ) 1-23 1000 In 1-8 600 In 41.5 Impressed."
+            "note": "Quattro (Ashhad Asbar) 1-23 1000 In 1-8 600 In 41.5 Impressed."
           },
           {
             "date": "18 Nov",
             "venue": "BAN",
             "clock": "600m outer sand (Even)",
-            "note": "Quattro (RB ) 45 Handy"
+            "note": "Quattro (RB) 45 Handy"
           },
           {
             "date": "01 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Quattro (App ) 1-0 600/45, handy."
+            "note": "Quattro (App) 1-0 600/45, handy."
           }
         ]
       },
@@ -4647,7 +4647,7 @@ export const races: Race[] = [
         "last5": "6-1-3-6-1-.",
         "tissue": "71/10",
         "rank": 3,
-        "verdict": "Last: 15 Nov 26 PUN 1400M 1/9 beaten won at 6/10 off 50, 56kg. 21 days out. HCP 64. Latest work 03 Dec HYD: Vortex (Rb ) 42 Impressed.",
+        "verdict": "Last: 15 Nov 26 PUN 1400M 1/9 beaten won at 6/10 off 50, 56kg. 21 days out. HCP 64. Latest work 03 Dec HYD: Vortex (Rb) 42 Impressed.",
         "similar": "Nearest trip: 15 Nov 26 PUN 1400M Class 3, 1/9 beaten 0 vs VORTEX.",
         "form": [
           {
@@ -4704,25 +4704,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "HYD",
             "clock": "600m sand (-3)",
-            "note": "Vortex (Rb ) 42 Impressed."
+            "note": "Vortex (Rb) 42 Impressed."
           },
           {
             "date": "28 Nov",
             "venue": "MUM",
             "clock": "800m inner sand (-10)",
-            "note": "Dedication (Mosin), Vortex (Zeeshan ), 50 600/37 Pair moved fluently"
+            "note": "Dedication (Mosin), Vortex (Zeeshan), 50 600/37 Pair moved fluently"
           },
           {
             "date": "12 Nov",
             "venue": "PUN",
             "clock": "800m inner sand (-5)",
-            "note": "Vortex (Zeeshan ) 55 600 In 40 Unextended."
+            "note": "Vortex (Zeeshan) 55 600 In 40 Unextended."
           },
           {
             "date": "07 Nov",
             "venue": "PUN",
             "clock": "1400m inner sand (-12)",
-            "note": "Vortex (Zeeshan), Dash (Aditya ), 1-33 1200 In 1-18 1000 In 1-5 800 In 51 600 In 37 Former excelled."
+            "note": "Vortex (Zeeshan), Dash (Aditya), 1-33 1200 In 1-18 1000 In 1-5 800 In 51 600 In 37 Former excelled."
           }
         ]
       },
@@ -4742,7 +4742,7 @@ export const races: Race[] = [
         "last5": "1-4-3-3-11-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 24 Oct 26 MYS 2000M 11/11 beaten 23.5 at 15 off 42, 54.5kg. 43 days out. HCP 39. Latest work 28 Nov BAN: Yarra Yarra (Antony Raj ) 1-56 1400 In 1-41 1200 In 1-26 1000 In 1-11.5 600 In 42.5 Worked Well.",
+        "verdict": "Last: 24 Oct 26 MYS 2000M 11/11 beaten 23.5 at 15 off 42, 54.5kg. 43 days out. HCP 39. Latest work 28 Nov BAN: Yarra Yarra (Antony Raj) 1-56 1400 In 1-41 1200 In 1-26 1000 In 1-11.5 600 In 42.5 Worked Well.",
         "similar": "Nearest trip: 18 Sep 26 MYS 1600M Term Race, 3/6 beaten 2 vs ROYAL LEGACY.",
         "form": [
           {
@@ -4799,25 +4799,25 @@ export const races: Race[] = [
             "date": "28 Nov",
             "venue": "BAN",
             "clock": "1600m outer sand (-4)",
-            "note": "Yarra Yarra (Antony Raj ) 1-56 1400 In 1-41 1200 In 1-26 1000 In 1-11.5 600 In 42.5 Worked Well."
+            "note": "Yarra Yarra (Antony Raj) 1-56 1400 In 1-41 1200 In 1-26 1000 In 1-11.5 600 In 42.5 Worked Well."
           },
           {
             "date": "16 Nov",
             "venue": "BAN",
             "clock": "1200m outer sand (-6)",
-            "note": "Yarra Yarra (Aleemuddin ) 1-24 1000/1-10 600/42.5 In Fine Display."
+            "note": "Yarra Yarra (Aleemuddin) 1-24 1000/1-10 600/42.5 In Fine Display."
           },
           {
             "date": "22 Oct",
             "venue": "BAN",
             "clock": "600m outer sand (+0)",
-            "note": "Yarra Yarra (Antony Raj ) 45.5 Freely."
+            "note": "Yarra Yarra (Antony Raj) 45.5 Freely."
           },
           {
             "date": "18 Oct",
             "venue": "BAN",
             "clock": "1200m outer sand (-7)",
-            "note": "Yarra Yarra (Aleemuddin ) 1-23 1000 In 1-9.5, 600 In 41.5 Good."
+            "note": "Yarra Yarra (Aleemuddin) 1-23 1000 In 1-9.5, 600 In 41.5 Good."
           }
         ]
       }
@@ -4855,7 +4855,7 @@ export const races: Race[] = [
         "last5": "6-4-2-2-3-.",
         "tissue": "13/4",
         "rank": 2,
-        "verdict": "Last: 22 Nov 26 HYD 1600M 3/10 beaten 2.75 at 1 1/2 off 38, 57.5kg. 14 days out. HCP 37. Latest work 03 Dec HYD: Grit 'N' Grace (K Mukesh ) 59 600/44, Good.",
+        "verdict": "Last: 22 Nov 26 HYD 1600M 3/10 beaten 2.75 at 1 1/2 off 38, 57.5kg. 14 days out. HCP 37. Latest work 03 Dec HYD: Grit 'N' Grace (K Mukesh) 59 600/44, Good.",
         "similar": "Nearest trip: 22 Nov 26 HYD 1600M Class 4, 3/10 beaten 2.75 vs VALLEDONNA.",
         "form": [
           {
@@ -4912,25 +4912,25 @@ export const races: Race[] = [
             "date": "03 Dec",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Grit 'N' Grace (K Mukesh ) 59 600/44, Good."
+            "note": "Grit 'N' Grace (K Mukesh) 59 600/44, Good."
           },
           {
             "date": "01 Dec",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-9)",
-            "note": "Grit 'N' Grace (K Mukesh ) 1-6 800/52, 600/40, Good."
+            "note": "Grit 'N' Grace (K Mukesh) 1-6 800/52, 600/40, Good."
           },
           {
             "date": "19 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Grit 'N' Grace (K Mukesh ) 59 600/44, Looks Well."
+            "note": "Grit 'N' Grace (K Mukesh) 59 600/44, Looks Well."
           },
           {
             "date": "17 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Grit 'N' Grace (App ) 1-0 600/46 Moved well"
+            "note": "Grit 'N' Grace (App) 1-0 600/46 Moved well"
           }
         ]
       },
@@ -4950,7 +4950,7 @@ export const races: Race[] = [
         "last5": "7-2-2-4-4-.",
         "tissue": "47/10",
         "rank": 4,
-        "verdict": "Last: 30 Nov 26 HYD 1100M 4/10 beaten 4 at 4 off 33, 54kg. 6 days out. 5kg claim. HCP 34. Latest work 07 Oct HYD: Goddess Of Light (Ekram Alam ) 1-0 600/45 Moved Well.",
+        "verdict": "Last: 30 Nov 26 HYD 1100M 4/10 beaten 4 at 4 off 33, 54kg. 6 days out. 5kg claim. HCP 34. Latest work 07 Oct HYD: Goddess Of Light (Ekram Alam) 1-0 600/45 Moved Well.",
         "similar": "Nearest trip: 12 Oct 26 HYD 1200M Class 4, 2/11 beaten 5.5 vs STAR COUNCILLOR.",
         "form": [
           {
@@ -5007,25 +5007,25 @@ export const races: Race[] = [
             "date": "07 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Goddess Of Light (Ekram Alam ) 1-0 600/45 Moved Well."
+            "note": "Goddess Of Light (Ekram Alam) 1-0 600/45 Moved Well."
           },
           {
             "date": "07 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Goddess Of Light (Ekram Alam ) 1-0 600/45, Moved Well."
+            "note": "Goddess Of Light (Ekram Alam) 1-0 600/45, Moved Well."
           },
           {
             "date": "19 Sep",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Goddess Of Light (Md Ekram Alam), Rolls Royce (Rs Jodha ), 58 600/44, Former Moved Well."
+            "note": "Goddess Of Light (Md Ekram Alam), Rolls Royce (Rs Jodha), 58 600/44, Former Moved Well."
           },
           {
             "date": "12 Sep",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Goddess Of Light (RS Jodha), Genie (Md Ekram Alam ), 59 600/44, former moved well."
+            "note": "Goddess Of Light (RS Jodha), Genie (Md Ekram Alam), 59 600/44, former moved well."
           }
         ]
       },
@@ -5103,7 +5103,7 @@ export const races: Race[] = [
         "last5": "11-5-6-2-.",
         "tissue": "18/1",
         "rank": 6,
-        "verdict": "Last: 19 Oct 26 HYD 1200M 2/9 beaten 2 at 10 off 28, 54kg. 48 days out. HCP 22. Latest work 27 Nov HYD: Wildstar (App), Aprameya (Santhosh Raj ), 59 600/44, Former Handy.",
+        "verdict": "Last: 19 Oct 26 HYD 1200M 2/9 beaten 2 at 10 off 28, 54kg. 48 days out. HCP 22. Latest work 27 Nov HYD: Wildstar (App), Aprameya (Santhosh Raj), 59 600/44, Former Handy.",
         "similar": "Nearest trip: 19 Oct 26 HYD 1200M Class 4, 2/9 beaten 2 vs RAJENDRA.",
         "form": [
           {
@@ -5160,25 +5160,25 @@ export const races: Race[] = [
             "date": "27 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Wildstar (App), Aprameya (Santhosh Raj ), 59 600/44, Former Handy."
+            "note": "Wildstar (App), Aprameya (Santhosh Raj), 59 600/44, Former Handy."
           },
           {
             "date": "26 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Wildstar (Santhosh Raj), Paththku (Kuldeep Singh ), 1-0 600/45, Pair Handy."
+            "note": "Wildstar (Santhosh Raj), Paththku (Kuldeep Singh), 1-0 600/45, Pair Handy."
           },
           {
             "date": "22 Nov",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Aprameya (Neerajrawal), Wildstar (Kuldeep Singh ), 59 600/44 A fit pair"
+            "note": "Aprameya (Neerajrawal), Wildstar (Kuldeep Singh), 59 600/44 A fit pair"
           },
           {
             "date": "19 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Wildstar (Santhosh Raj ) 1-0 600/45, Handy."
+            "note": "Wildstar (Santhosh Raj) 1-0 600/45, Handy."
           }
         ]
       },
@@ -5198,7 +5198,7 @@ export const races: Race[] = [
         "last5": "6-13-4-7-2-.",
         "tissue": "13/10",
         "rank": 1,
-        "verdict": "Last: 23 Nov 26 HYD 1400M 2/10 beaten 1.5 at 10 off 25, 60kg. 13 days out. 2.5kg claim. HCP 43. Latest work 22 Nov HYD: Bodhi (P Ajeeth K ) 1-2 600/45, Moved Easy.",
+        "verdict": "Last: 23 Nov 26 HYD 1400M 2/10 beaten 1.5 at 10 off 25, 60kg. 13 days out. 2.5kg claim. HCP 43. Latest work 22 Nov HYD: Bodhi (P Ajeeth K) 1-2 600/45, Moved Easy.",
         "similar": "Nearest trip: 23 Nov 26 HYD 1400M Class 5, 2/10 beaten 1.5 vs N R I SUNPOWER.",
         "form": [
           {
@@ -5255,25 +5255,25 @@ export const races: Race[] = [
             "date": "22 Nov",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Bodhi (P Ajeeth K ) 1-2 600/45, Moved Easy."
+            "note": "Bodhi (P Ajeeth K) 1-2 600/45, Moved Easy."
           },
           {
             "date": "21 Nov",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Bodhi (P Ajeeth K ) 1-2 600/45, Moved Easy."
+            "note": "Bodhi (P Ajeeth K) 1-2 600/45, Moved Easy."
           },
           {
             "date": "18 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Bodhi (Kuldeep Jr ) 58 600/44 Good"
+            "note": "Bodhi (Kuldeep Jr) 58 600/44 Good"
           },
           {
             "date": "05 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Bodhi (Kuldeep Jr), Grey Angel (P Ajeeth K ), 1-0 600/44 pair moved well"
+            "note": "Bodhi (Kuldeep Jr), Grey Angel (P Ajeeth K), 1-0 600/44 pair moved well"
           }
         ]
       },
@@ -5293,7 +5293,7 @@ export const races: Race[] = [
         "last5": "4-4-8-3-6-.",
         "tissue": "131/10",
         "rank": 5,
-        "verdict": "Last: 16 Nov 26 HYD 1100M 6/12 beaten 9.5 at 8 off 28, 57.5kg. 20 days out. 5kg claim. HCP 25. Latest work 26 Nov HYD: Materiality (Surya Prakash), Speedy Queen (Kuldeep Jr ), 58 600/44, Pair Shaped Well.",
+        "verdict": "Last: 16 Nov 26 HYD 1100M 6/12 beaten 9.5 at 8 off 28, 57.5kg. 20 days out. 5kg claim. HCP 25. Latest work 26 Nov HYD: Materiality (Surya Prakash), Speedy Queen (Kuldeep Jr), 58 600/44, Pair Shaped Well.",
         "similar": "Nearest trip: 13 Sep 26 HYD 1600M Maiden, 3/8 beaten 3.5 vs TEAK.",
         "form": [
           {
@@ -5350,25 +5350,25 @@ export const races: Race[] = [
             "date": "26 Nov",
             "venue": "HYD",
             "clock": "800m sand (-2)",
-            "note": "Materiality (Surya Prakash), Speedy Queen (Kuldeep Jr ), 58 600/44, Pair Shaped Well."
+            "note": "Materiality (Surya Prakash), Speedy Queen (Kuldeep Jr), 58 600/44, Pair Shaped Well."
           },
           {
             "date": "10 Nov",
             "venue": "HYD",
             "clock": "1000m monsoon outer race grass (-8)",
-            "note": "French Lieutenant (App), Speedy Queen (P Ajeeth K), Linda (Kuldeep Jr ), 1-7 800 In 50 600 In 38 French Lieutenant to note."
+            "note": "French Lieutenant (App), Speedy Queen (P Ajeeth K), Linda (Kuldeep Jr), 1-7 800 In 50 600 In 38 French Lieutenant to note."
           },
           {
             "date": "04 Nov",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Speedy Queen (P Ajeeth K ) 1-1 600/47, Moved Freely."
+            "note": "Speedy Queen (P Ajeeth K) 1-1 600/47, Moved Freely."
           },
           {
             "date": "20 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Speedy Queen (Surya Prakash ) 1-0 600/45, moved easy."
+            "note": "Speedy Queen (Surya Prakash) 1-0 600/45, moved easy."
           }
         ]
       },
@@ -5422,7 +5422,7 @@ export const races: Race[] = [
         "last5": "8-3-5-7-9-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 22 Nov 26 HYD 1600M 9/10 beaten 21.25 at 20 off 28, 52.5kg. 14 days out. Latest work 17 Nov HYD: Vespucci (Arjun), Sara (Mohit Singh ), 1-10 800/56, 600/43 Pair finished level",
+        "verdict": "Last: 22 Nov 26 HYD 1600M 9/10 beaten 21.25 at 20 off 28, 52.5kg. 14 days out. Latest work 17 Nov HYD: Vespucci (Arjun), Sara (Mohit Singh), 1-10 800/56, 600/43 Pair finished level",
         "similar": "Nearest trip: 22 Nov 26 HYD 1600M Class 4, 9/10 beaten 21.25 vs VALLEDONNA.",
         "form": [
           {
@@ -5479,25 +5479,25 @@ export const races: Race[] = [
             "date": "17 Nov",
             "venue": "HYD",
             "clock": "1000m monsoon inner race grass (-5)",
-            "note": "Vespucci (Arjun), Sara (Mohit Singh ), 1-10 800/56, 600/43 Pair finished level"
+            "note": "Vespucci (Arjun), Sara (Mohit Singh), 1-10 800/56, 600/43 Pair finished level"
           },
           {
             "date": "27 Oct",
             "venue": "HYD",
             "clock": "800m sand (+2)",
-            "note": "Vespucci (Rb ) 1-2 600 In 46 Moved well."
+            "note": "Vespucci (Rb) 1-2 600 In 46 Moved well."
           },
           {
             "date": "23 Oct",
             "venue": "HYD",
             "clock": "1000m sand (+2)",
-            "note": "Vespucci (App ) 1-17 800/1-1, 600/45, Looks Well."
+            "note": "Vespucci (App) 1-17 800/1-1, 600/45, Looks Well."
           },
           {
             "date": "07 Oct",
             "venue": "HYD",
             "clock": "1000m sand (+1)",
-            "note": "Vespucci (Mohit Singh ) 1-16 800/1-0, 600/45 Handy."
+            "note": "Vespucci (Mohit Singh) 1-16 800/1-0, 600/45 Handy."
           }
         ]
       },
@@ -5517,7 +5517,7 @@ export const races: Race[] = [
         "last5": "8-7-8-2-8-.",
         "tissue": "21/5",
         "rank": 3,
-        "verdict": "Last: 09 Nov 26 HYD 1400M 8/8 beaten 22.25 at 20 off 24, 54kg. 27 days out. HCP 35. Latest work 17 Nov HYD: See My Attitude (Surya Prakash ) 1-0 600/45 Unextended",
+        "verdict": "Last: 09 Nov 26 HYD 1400M 8/8 beaten 22.25 at 20 off 24, 54kg. 27 days out. HCP 35. Latest work 17 Nov HYD: See My Attitude (Surya Prakash) 1-0 600/45 Unextended",
         "similar": "Nearest trip: 09 Nov 26 HYD 1400M Class 4, 8/8 beaten 22.25 vs APRAMEYA.",
         "form": [
           {
@@ -5574,25 +5574,25 @@ export const races: Race[] = [
             "date": "17 Nov",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "See My Attitude (Surya Prakash ) 1-0 600/45 Unextended"
+            "note": "See My Attitude (Surya Prakash) 1-0 600/45 Unextended"
           },
           {
             "date": "09 Oct",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "See My Attitude (Surya Prakash ) 1-0 600/45, Moved Well."
+            "note": "See My Attitude (Surya Prakash) 1-0 600/45, Moved Well."
           },
           {
             "date": "07 Oct",
             "venue": "HYD",
             "clock": "1000m sand (Even)",
-            "note": "See My Attitude (Surya Prakash ) 1-15 800/59, 600/44 Urged-A-Bit."
+            "note": "See My Attitude (Surya Prakash) 1-15 800/59, 600/44 Urged-A-Bit."
           },
           {
             "date": "07 Oct",
             "venue": "HYD",
             "clock": "1000m sand (Even)",
-            "note": "See My Attitude (Surya Prakash ) 1-15 800/59, 600/44, Urged-A-Bit."
+            "note": "See My Attitude (Surya Prakash) 1-15 800/59, 600/44, Urged-A-Bit."
           }
         ]
       }
