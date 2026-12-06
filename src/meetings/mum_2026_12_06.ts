@@ -7681,7 +7681,7 @@ export const NIGHT = {
       {
         "cloth": 1,
         "night": 1.6,
-        "morning": null,
+        "morning": 1.4,
         "opening": null,
         "call": "pos"
       },
@@ -7702,21 +7702,21 @@ export const NIGHT = {
       {
         "cloth": 4,
         "night": 1.2,
-        "morning": null,
+        "morning": 1.6,
         "opening": null,
         "call": "pos"
       },
       {
         "cloth": 5,
         "night": 4.5,
-        "morning": null,
+        "morning": 6,
         "opening": null,
         "call": "watch"
       },
       {
         "cloth": 6,
         "night": 6,
-        "morning": null,
+        "morning": 7,
         "opening": null,
         "call": "neg"
       }
@@ -7732,21 +7732,21 @@ export const NIGHT = {
       {
         "cloth": 4,
         "night": 3,
-        "morning": null,
+        "morning": 4,
         "opening": null,
         "call": "pos"
       },
       {
         "cloth": 5,
         "night": 0.7,
-        "morning": null,
+        "morning": 1.2,
         "opening": null,
         "call": "pos"
       },
       {
         "cloth": 6,
         "night": 3.5,
-        "morning": null,
+        "morning": 4,
         "opening": null,
         "call": "neg"
       }
@@ -7755,28 +7755,28 @@ export const NIGHT = {
       {
         "cloth": 1,
         "night": 0.2,
-        "morning": null,
+        "morning": 0.4,
         "opening": null,
         "call": "pos"
       },
       {
         "cloth": 2,
         "night": 8,
-        "morning": null,
+        "morning": 7,
         "opening": null,
         "call": "neg"
       },
       {
         "cloth": 4,
         "night": 8,
-        "morning": null,
+        "morning": 6,
         "opening": null,
         "call": "neg"
       },
       {
         "cloth": 5,
         "night": 4.5,
-        "morning": null,
+        "morning": 5,
         "opening": null,
         "call": "pos"
       }
@@ -7785,21 +7785,21 @@ export const NIGHT = {
       {
         "cloth": 1,
         "night": 3.5,
-        "morning": null,
+        "morning": 3,
         "opening": null,
         "call": "neg"
       },
       {
         "cloth": 3,
         "night": 1.2,
-        "morning": null,
+        "morning": 1.3,
         "opening": null,
         "call": "pos"
       },
       {
         "cloth": 5,
         "night": 2.75,
-        "morning": null,
+        "morning": 2.5,
         "opening": null,
         "call": "pos"
       }
@@ -7808,14 +7808,14 @@ export const NIGHT = {
       {
         "cloth": 2,
         "night": 1.6,
-        "morning": null,
+        "morning": 1.8,
         "opening": null,
         "call": "pos"
       },
       {
         "cloth": 3,
         "night": 3,
-        "morning": null,
+        "morning": 5,
         "opening": null,
         "call": "pos"
       },
@@ -7829,14 +7829,14 @@ export const NIGHT = {
       {
         "cloth": 5,
         "night": 5,
-        "morning": null,
+        "morning": 6,
         "opening": null,
         "call": "neg"
       },
       {
         "cloth": 7,
         "night": 6,
-        "morning": null,
+        "morning": 6,
         "opening": null,
         "call": "neg"
       }
@@ -7845,7 +7845,7 @@ export const NIGHT = {
       {
         "cloth": 1,
         "night": 3.5,
-        "morning": null,
+        "morning": 4.5,
         "opening": null,
         "call": "watch"
       },
@@ -7859,21 +7859,21 @@ export const NIGHT = {
       {
         "cloth": 5,
         "night": 1.6,
-        "morning": null,
+        "morning": 1.4,
         "opening": null,
         "call": "pos"
       },
       {
         "cloth": 6,
         "night": 1.6,
-        "morning": null,
+        "morning": 1.8,
         "opening": null,
         "call": "pos"
       },
       {
         "cloth": 9,
         "night": 5,
-        "morning": null,
+        "morning": 6,
         "opening": null,
         "call": "neg"
       }
