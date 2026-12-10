@@ -60,6 +60,9 @@ import { MEETING as mum20261206Meta, races as mum20261206Races, SHEET as mum2026
 import { MEETING as hyd20261207Meta, races as hyd20261207Races, SHEET as hyd20261207Sheet, NIGHT as hyd20261207Night } from "./hyd_2026_12_07.ts";
 import { MEETING as mys20261209Meta, races as mys20261209Races, SHEET as mys20261209Sheet, NIGHT as mys20261209Night } from "./mys_2026_12_09.ts";
 import { MEETING as mum20261210Meta, races as mum20261210Races, SHEET as mum20261210Sheet, NIGHT as mum20261210Night } from "./mum_2026_12_10.ts";
+import { MEETING as ban20261211Meta, races as ban20261211Races, SHEET as ban20261211Sheet, NIGHT as ban20261211Night } from "./ban_2026_12_11.ts";
+import { MEETING as ban20261212Meta, races as ban20261212Races, SHEET as ban20261212Sheet, NIGHT as ban20261212Night } from "./ban_2026_12_12.ts";
+import { MEETING as kol20261212Meta, races as kol20261212Races, SHEET as kol20261212Sheet, NIGHT as kol20261212Night } from "./kol_2026_12_12.ts";
 
 export const GENERATED_MEETINGS = [
   {
@@ -1030,5 +1033,56 @@ export const GENERATED_MEETINGS = [
     resultSource: "",
     swim: [] as SwimEntry[],
     night: mum20261210Night ?? undefined,
+  },
+  {
+    id: "ban-2026-12-11",
+    date: "2026-12-11",
+    dateTab: dateTab("2026-12-11"),
+    center: "ban",
+    centerLabel: labelForCenter("ban"),
+    short: "BAN",
+    hasNight: Boolean(ban20261211Night),
+    extraCopy: false,
+    meta: ban20261211Meta,
+    races: ban20261211Races as unknown as Race[],
+    sheet: ban20261211Sheet as unknown as SheetMeeting,
+    results: [] as RaceResult[],
+    resultSource: "",
+    swim: [] as SwimEntry[],
+    night: ban20261211Night ?? undefined,
+  },
+  {
+    id: "ban-2026-12-12",
+    date: "2026-12-12",
+    dateTab: dateTab("2026-12-12"),
+    center: "ban",
+    centerLabel: labelForCenter("ban"),
+    short: "BAN",
+    hasNight: Boolean(ban20261212Night),
+    extraCopy: false,
+    meta: ban20261212Meta,
+    races: ban20261212Races as unknown as Race[],
+    sheet: ban20261212Sheet as unknown as SheetMeeting,
+    results: [] as RaceResult[],
+    resultSource: "",
+    swim: [] as SwimEntry[],
+    night: ban20261212Night ?? undefined,
+  },
+  {
+    id: "kol-2026-12-12",
+    date: "2026-12-12",
+    dateTab: dateTab("2026-12-12"),
+    center: "kol",
+    centerLabel: labelForCenter("kol"),
+    short: "KOL",
+    hasNight: Boolean(kol20261212Night),
+    extraCopy: false,
+    meta: kol20261212Meta,
+    races: kol20261212Races as unknown as Race[],
+    sheet: kol20261212Sheet as unknown as SheetMeeting,
+    results: [] as RaceResult[],
+    resultSource: "",
+    swim: [] as SwimEntry[],
+    night: kol20261212Night ?? undefined,
   }
 ];
