@@ -11,14 +11,14 @@ export const MEETING = {
   "dayBestRace": 3,
   "nextBest": "DETECTIVE",
   "longshot": "DILIGENCE",
-  "irDayBest": "unpublished",
+  "irDayBest": "DARING SPIRIT 6 (1)",
   "feature": "The Challuri Susheela & Narasimha Reddy Memorial Trophy"
 };
 
 export const races: Race[] = [
   {
     "no": 1,
-    "official": 1,
+    "official": 66,
     "name": "The Next Move Plate",
     "class": "Class 5 / A Handicap For Horses Rated Up To 25, 4 Year Olds And Upward",
     "dist": "1100m",
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "09 Aug 2026 N R I CRYPTO POWER 54.5 Kgs 1:05.26 Secs",
     "shape": "9-runner. Class 5 / A Handicap For Horses Rated Up To 25, 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. FORTUNE ART (2) 2. MEADOW (4) 3. CHAR EK CHAR (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win MEADOW (4).",
-    "irPick": "unpublished",
+    "irPick": "1. FORTUNE ART (2) 2. MEADOW (4) 3. CHAR EK CHAR (3)",
     "ourPick": "MEADOW (4)",
     "nap": false,
     "runners": [
@@ -780,17 +780,17 @@ export const races: Race[] = [
   },
   {
     "no": 2,
-    "official": 2,
+    "official": 67,
     "name": "The Godolphin Barb Million",
     "class": "Term Race / For Horses 3 Year Olds Only (No allowance can be claimed)",
     "dist": "1400m",
     "time": "01:45 PM",
-    "purse": "₹0",
+    "purse": "₹1346800",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "4-runner. Term Race / For Horses 3 Year Olds Only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. KODANDA (3) 2. CARBON WARRIOR (1) 3. CAMEO STAR (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win CARBON WARRIOR (1).",
-    "irPick": "unpublished",
+    "irPick": "1. KODANDA (3) 2. CARBON WARRIOR (1) 3. CAMEO STAR (2)",
     "ourPick": "CARBON WARRIOR (1)",
     "nap": false,
     "runners": [
@@ -997,7 +997,7 @@ export const races: Race[] = [
   },
   {
     "no": 3,
-    "official": 3,
+    "official": 68,
     "name": "The Raja Narasimha Rao Memorial Trophy Div-2",
     "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
     "dist": "1200m",
@@ -1005,9 +1005,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "10-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. POLE STAR (1) 2. SURREALIST (6) 3. FOXY GIRL (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win FOXY GIRL (2).",
-    "irPick": "unpublished",
+    "irPick": "1. POLE STAR (1) 2. SURREALIST (6) 3. FOXY GIRL (2)",
     "ourPick": "FOXY GIRL (2)",
     "nap": true,
     "runners": [
@@ -1911,7 +1911,7 @@ export const races: Race[] = [
   },
   {
     "no": 4,
-    "official": 4,
+    "official": 69,
     "name": "The Challuri Susheela & Narasimha Reddy Memorial Trophy",
     "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 3 Year Olds And Upward",
     "dist": "2000m",
@@ -1919,9 +1919,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "02 Oct 2021 MIRACLE 54.5 Kgs 2:03.68 Secs",
     "shape": "6-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. VALLEDONNA (6) 2. ASHWA JAFFNA (3) 3. FLYING FURY (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win DETECTIVE (1).",
-    "irPick": "unpublished",
+    "irPick": "1. VALLEDONNA (6) 2. ASHWA JAFFNA (3) 3. FLYING FURY (4)",
     "ourPick": "DETECTIVE (1)",
     "nap": false,
     "runners": [
@@ -2474,7 +2474,7 @@ export const races: Race[] = [
   },
   {
     "no": 5,
-    "official": 5,
+    "official": 70,
     "name": "The Air Command Trophy Div-1",
     "class": "Class 4 / A Handicap For Maiden Horses Rated 20 to 45, 3 Year Olds And Upward",
     "dist": "1200m",
@@ -2482,9 +2482,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "11-runner. Class 4 / A Handicap For Maiden Horses Rated 20 to 45, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. OSAKA (1) 2. ASHWA VIVEGAM (2) 3. BODHI (6). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win OSAKA (1).",
-    "irPick": "unpublished",
+    "irPick": "1. OSAKA (1) 2. ASHWA VIVEGAM (2) 3. BODHI (6)",
     "ourPick": "OSAKA (1)",
     "nap": false,
     "runners": [
@@ -3379,7 +3379,7 @@ export const races: Race[] = [
   },
   {
     "no": 6,
-    "official": 6,
+    "official": 71,
     "name": "The Raja Narasimha Rao Memorial Trophy Div-1",
     "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
     "dist": "1200m",
@@ -3387,9 +3387,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "11-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. DARING SPIRIT (1) 2. DILIGENCE (4) 3. BASILICA (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win DARING SPIRIT (1).",
-    "irPick": "unpublished",
+    "irPick": "1. DARING SPIRIT (1) 2. DILIGENCE (4) 3. BASILICA (5)",
     "ourPick": "DARING SPIRIT (1)",
     "nap": false,
     "runners": [
@@ -4393,7 +4393,7 @@ export const races: Race[] = [
   },
   {
     "no": 7,
-    "official": 7,
+    "official": 72,
     "name": "The Air Command Trophy Div-2",
     "class": "Class 4 / A Handicap For Maiden Horses Rated 20 to 45, 3 Year Olds And Upward",
     "dist": "1200m",
@@ -4401,9 +4401,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "11-runner. Class 4 / A Handicap For Maiden Horses Rated 20 to 45, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. BAYONE (5) 2. VARTTAMAAN (3) 3. NORTHERN SKY (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win KHAMAGANI (10).",
-    "irPick": "unpublished",
+    "irPick": "1. BAYONE (5) 2. VARTTAMAAN (3) 3. NORTHERN SKY (2)",
     "ourPick": "KHAMAGANI (10)",
     "nap": false,
     "runners": [
@@ -5201,7 +5201,7 @@ export const SHEET: SheetMeeting = {
   "races": [
     {
       "no": 1,
-      "official": 1,
+      "official": 66,
       "name": "The Next Move Plate",
       "class": "Class 5 / A Handicap For Horses Rated Up To 25, 4 Year Olds And Upward",
       "dist": "1100m",
@@ -5697,7 +5697,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 2,
-      "official": 2,
+      "official": 67,
       "name": "The Godolphin Barb Million",
       "class": "Term Race / For Horses 3 Year Olds Only (No allowance can be claimed)",
       "dist": "1400m",
@@ -5916,7 +5916,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 3,
-      "official": 3,
+      "official": 68,
       "name": "The Raja Narasimha Rao Memorial Trophy Div-2",
       "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
       "dist": "1200m",
@@ -6463,7 +6463,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 4,
-      "official": 4,
+      "official": 69,
       "name": "The Challuri Susheela & Narasimha Reddy Memorial Trophy",
       "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 3 Year Olds And Upward",
       "dist": "2000m",
@@ -6806,7 +6806,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 5,
-      "official": 5,
+      "official": 70,
       "name": "The Air Command Trophy Div-1",
       "class": "Class 4 / A Handicap For Maiden Horses Rated 20 to 45, 3 Year Olds And Upward",
       "dist": "1200m",
@@ -7392,7 +7392,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 6,
-      "official": 6,
+      "official": 71,
       "name": "The Raja Narasimha Rao Memorial Trophy Div-1",
       "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
       "dist": "1200m",
@@ -7990,7 +7990,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 7,
-      "official": 7,
+      "official": 72,
       "name": "The Air Command Trophy Div-2",
       "class": "Class 4 / A Handicap For Maiden Horses Rated 20 to 45, 3 Year Olds And Upward",
       "dist": "1200m",
