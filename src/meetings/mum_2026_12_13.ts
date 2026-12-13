@@ -45,7 +45,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BLK",
         "rtg": "43 / 42",
-        "last5": "1-2-5-2-4-.",
+        "last5": "2-5-2-4-4-.",
         "tissue": "3/1",
         "rank": 2,
         "verdict": "Last: 27 Sep 26 PUN 1600M 4/4 beaten 4.25 at 5/2 off 43, 50.5kg. 77 days out. HCP 20. Latest work 05 Dec MUM: Romanos (Sam James), Caradoc (Gore), 1-06 800/52, 600/39 Former moved well & finished 2ls ahead",
@@ -140,7 +140,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-EP",
         "rtg": "25 / 40",
-        "last5": "5-1-3-1-7-.",
+        "last5": "1-3-1-7-5-.",
         "tissue": "7/5",
         "rank": 1,
         "verdict": "Last: 31 Oct 26 PUN 2400M 7/7 beaten 21 at 7/2 off 40, 59kg. 43 days out. HCP 25. Latest work 08 Dec MUM: Flash Mob (Umesh) 1-04 800/51, 600/38 Urged",
@@ -235,7 +235,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "0 / 30",
-        "last5": "7-.",
+        "last5": "7-1-.",
         "tissue": "39/10",
         "rank": 3,
         "verdict": "Last: 31 Oct 26 PUN 1400M 7/14 beaten 5 at 20 off ?, 56kg. 43 days out. HCP 18. Latest work 06 Dec MUM: Golden Gun (S.J.Sunil) 1-07 800/53, 600/39 Stretched out well",
@@ -294,7 +294,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-RB",
         "rtg": "0 / 29",
-        "last5": "6-2-.",
+        "last5": "6-2-2-.",
         "tissue": "22/5",
         "rank": 4,
         "verdict": "Last: 18 Oct 26 PUN 1600M 2/13 beaten 3.25 at 1 off 27, 54.5kg. 56 days out. HCP 17. Latest work 07 Dec MUM: Britannia (Vivek G), Legadema (Ajinkya), 1-11 800/56, 600/42 Pair easy",
@@ -365,7 +365,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "27 / 28",
-        "last5": "12-3-.",
+        "last5": "12-3-3-.",
         "tissue": "45/8",
         "rank": 5,
         "verdict": "Last: 29 Nov 26 MUM 1600M 3/8 beaten 0.5 at 7 off 27, 51kg. 14 days out. HCP 15. Latest work 26 Nov MUM: Delilah (Siddharth) 56 600/42 Unextended",
@@ -454,7 +454,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "46 / 43",
-        "last5": "5-6-5-6-7-.",
+        "last5": "6-5-6-7-2-.",
         "tissue": "7/10",
         "rank": 1,
         "verdict": "Last: 15 Nov 26 PUN 1200M 7/11 beaten 9.75 at 6 off 46, 62kg. 28 days out. 5kg claim. HCP 51. Latest work 03 Dec MUM: El Moran (J. Chinoy) 1-07 800/53, 600/39 Easy",
@@ -549,7 +549,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "44 / 42",
-        "last5": "10-8-11-3-7-.",
+        "last5": "8-11-3-7-7-.",
         "tissue": "24/1",
         "rank": 6,
         "verdict": "Last: 15 Nov 26 PUN 1400M 7/9 beaten 13.5 at 20 off 44, 53kg. 28 days out. 5kg claim. HCP 18. Latest work 06 Dec MUM: Victorious Omen (App) 1-37 1200/1-23, 1000/1-09, 800/56, 600/43 Easy",
@@ -644,7 +644,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BLK",
         "rtg": "32 / 40",
-        "last5": "6-8-6-4-1-.",
+        "last5": "8-6-4-1-3-.",
         "tissue": "41/10",
         "rank": 3,
         "verdict": "Last: 11 Oct 26 PUN 1400M 1/10 beaten won at 6 off 32, 55kg. 63 days out. HCP 40. Latest work 29 Nov MUM: Marius (App) 53 600/39 Easy",
@@ -739,7 +739,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "37 / 36",
-        "last5": "8-2-2-6-3-.",
+        "last5": "2-2-6-3-6-.",
         "tissue": "12/5",
         "rank": 2,
         "verdict": "Last: 15 Nov 26 PUN 1200M 3/11 beaten 4.25 at 10 off 37, 57.5kg. 28 days out. 5kg claim. HCP 44. Latest work 08 Dec MUM: Moonlight Kiss (RB) 53 600/40 Easy",
@@ -834,7 +834,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "35 / 34",
-        "last5": "4-5-7-1-10-.",
+        "last5": "5-7-1-10-4-.",
         "tissue": "24/1",
         "rank": 5,
         "verdict": "Last: 05 Nov 26 PUN 1400M 10/14 beaten 7 at 12 off 35, 56.5kg. 38 days out. HCP 22. Latest work 07 Dec MUM: Jagger (Vinod), Styx (T.S.Jodha), 1-18 1000/1-03, 800/50, 600/38 Former moved well & finished well clear. outer race grass",
@@ -929,7 +929,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BLK",
         "rtg": "35 / 33",
-        "last5": "1-6-7-4-6-.",
+        "last5": "6-7-4-6-5-.",
         "tissue": "143/10",
         "rank": 4,
         "verdict": "Last: 31 Oct 26 PUN 1200M 0/10 beaten 0 at ? off 33, 55.5kg. 43 days out. HCP 29. Latest work 27 Oct PUN: Hari Kripa (Ranjane), Brasilier (T.S.Jodha), 1-09 800 53, 600 40, Pair jumped out smartly & finished level",
@@ -1024,7 +1024,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "",
         "rtg": "28 / 25",
-        "last5": "9-9-10-10-13-.",
+        "last5": "9-10-10-13-1-.",
         "tissue": "24/1",
         "rank": 7,
         "verdict": "Last: 15 Nov 26 PUN 1600M 13/15 beaten 12 at 20 off 28, 52kg. 28 days out. 5kg claim. HCP -2. Latest work 25 Aug PUN: Treasure Gold (T.S.Jodha) 43 Easy.",
@@ -1119,7 +1119,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "57 / 65",
-        "last5": "5-2-1-1-1-.",
+        "last5": "2-1-1-1-6-.",
         "tissue": "2/5",
         "rank": 1,
         "verdict": "Last: 25 Oct 26 MYS 1200M 1/16 beaten won at 7/2 off 57, 58.5kg. 49 days out. 5kg claim. HCP 75. Latest work 29 Nov MUM: Spotlight (Shubham) 37 Unextended",
@@ -1214,7 +1214,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BLK",
         "rtg": "48 / 59",
-        "last5": "1-9-2-4-1-.",
+        "last5": "9-2-4-1-1-.",
         "tissue": "16/5",
         "rank": 2,
         "verdict": "Last: 22 Oct 26 PUN 1200M 1/8 beaten won at 4 off 48, 51kg. 52 days out. 2.5kg claim. HCP 64. Latest work 06 Dec MUM: Admirable (Kaviraj) 1-04 800/50, 600/38 Retains form",
@@ -1309,7 +1309,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "53 / 53",
-        "last5": "5-3-1-2-4-.",
+        "last5": "3-1-2-4-4-.",
         "tissue": "58/5",
         "rank": 4,
         "verdict": "Last: 05 Nov 26 PUN 1000M 4/8 beaten 1.5 at 11/2 off 53, 56.5kg. 38 days out. HCP 53. Latest work 31 Oct PUN: Neptune (Ramswarup) 42 Easy.",
@@ -1404,7 +1404,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BLK",
         "rtg": "50 / 49",
-        "last5": "9-6-6-3-6-.",
+        "last5": "6-6-3-6-3-.",
         "tissue": "24/1",
         "rank": 6,
         "verdict": "Last: 15 Nov 26 PUN 1400M 6/9 beaten 13.5 at 12 off 50, 56kg. 28 days out. 5kg claim. HCP 31. Latest work 08 Dec MUM: Storm Cloud (Avinash) 53 600/38 Moved freely",
@@ -1499,7 +1499,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "EP-TS",
         "rtg": "46 / 48",
-        "last5": "4-3-2-1-2-.",
+        "last5": "3-2-1-2-2-.",
         "tissue": "59/10",
         "rank": 3,
         "verdict": "Last: 02 Oct 26 PUN 1200M 0/11 beaten 0 at ? off 48, 53.5kg. 72 days out. HCP 59. Latest work 27 Sep PUN: Undercover (Umesh) 51 600 37, Pleased.",
@@ -1594,7 +1594,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "43 / 45",
-        "last5": "1-2-4-2-2-.",
+        "last5": "2-4-2-2-5-.",
         "tissue": "24/1",
         "rank": 5,
         "verdict": "Last: 05 Nov 26 PUN 1000M 2/8 beaten 1.5 at 11/10 off 43, 51.5kg. 38 days out. HCP 35. Latest work 04 Dec MUM: Dreams Come True (Gore) 36 Moved well",
@@ -1707,7 +1707,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-HOOD",
         "rtg": "113 / 116",
-        "last5": "1-1-2-2-1-.",
+        "last5": "1-2-2-1-2-.",
         "tissue": "27/10",
         "rank": 2,
         "verdict": "Last: 15 Nov 26 PUN 2000M 1/4 beaten won at 26/100 off 113, 59kg. 28 days out. HCP 116. Latest work 05 Dec MUM: Fynbos (Kirtish) 1-48 1400/1-32, 1200/1-17, 1000/1-03, 800/49, 600/38 Impressed",
@@ -1802,7 +1802,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "113 / 111",
-        "last5": "7-2-3-1-2-.",
+        "last5": "2-3-1-2-3-.",
         "tissue": "7/8",
         "rank": 1,
         "verdict": "Last: 02 Oct 26 PUN 1800M 2/7 beaten 0.75 at 90/100 off 113, 59kg. 72 days out. HCP 123. Latest work 05 Dec MUM: Kavya (Parmar) 50 600/37 Moved well",
@@ -1897,7 +1897,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "110 / 110",
-        "last5": "9-1-1-3-4-.",
+        "last5": "1-1-3-4-6-.",
         "tissue": "24/1",
         "rank": 8,
         "verdict": "Last: 25 Oct 26 MYS 2400M 4/7 beaten 14.5 at 12 off 110, 57kg. 49 days out. HCP 60. Latest work 04 Dec MUM: Sovereign King (Ramswarup) 1-18 1000/1-04, 800/50, 600/37 Worked well",
@@ -1992,7 +1992,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "EP-PACI",
         "rtg": "103 / 103",
-        "last5": "5-2-4-2-3-.",
+        "last5": "2-4-2-3-8-.",
         "tissue": "24/1",
         "rank": 7,
         "verdict": "Last: 24 Oct 26 MYS 3000M 3/6 beaten 6 at 12 off 103, 57kg. 50 days out. HCP 83. Latest work 06 Dec MUM: Dream Alliance (C.S.Jodha) 1-07 800/54, 600/41 Easy",
@@ -2087,7 +2087,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "CNB-BB",
         "rtg": "107 / 104",
-        "last5": "2-3-8-3-6-.",
+        "last5": "3-8-3-6-5-.",
         "tissue": "125/8",
         "rank": 4,
         "verdict": "Last: 08 Nov 26 BAN 1400M 6/7 beaten 7 at 4 off 107, 59.5kg. 35 days out. HCP 101. Latest work 05 Dec BAN: Once You Go Black (Ritesh.G) 1-41.5 1200 In 1-24 1000 In 1-10 600 In 44 Stretched In The Last Part.",
@@ -2182,7 +2182,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-EP",
         "rtg": "110 / 110",
-        "last5": "1-4-5-4-2-.",
+        "last5": "4-5-4-2-7-.",
         "tissue": "31/10",
         "rank": 3,
         "verdict": "Last: 25 Oct 26 MYS 1600M 2/7 beaten 0 at 12 off 110, 57kg. 49 days out. HCP 115. Latest work 06 Dec MUM: Pride's Prince (C.S.Jodha) 1-18 1000/1-04, 800/51, 600/38 Impressed",
@@ -2277,7 +2277,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-VISOR",
         "rtg": "96 / 95",
-        "last5": "1-1-3-1-3-.",
+        "last5": "1-3-1-3-1-.",
         "tissue": "24/1",
         "rank": 6,
         "verdict": "Last: 29 Nov 26 MUM 1400M 3/3 beaten 4.75 at 12 off 96, 55.5kg. 14 days out. HCP 86. Latest work 25 Oct PUN: Break Point (Kaviraj) 50 600 38, Good.",
@@ -2372,7 +2372,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "89 / 102",
-        "last5": "1-2-5-1-2-.",
+        "last5": "2-5-1-2-4-.",
         "tissue": "125/8",
         "rank": 5,
         "verdict": "Last: 31 Oct 26 PUN 1600M 2/4 beaten 4 at 4 off 101, 59kg. 43 days out. HCP 101. Latest work 08 Dec MUM: Chagall (Ajinkya), Namiri (Neeraj), 39 Pair moved together",
@@ -2485,7 +2485,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "78 / 77",
-        "last5": "5-2-6-2-4-.",
+        "last5": "2-6-2-4-3-.",
         "tissue": "7/2",
         "rank": 2,
         "verdict": "Last: 08 Aug 26 PUN 1800M 4/5 beaten 10.75 at 17/10 off 78, 58.5kg. 127 days out. HCP 56. Latest work 05 Dec MUM: Zacharias (Yash) 1-24 1000/1-08, 800/53, 600/39 Easy",
@@ -2580,7 +2580,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "71 / 71",
-        "last5": "7-10-3-6-4-.",
+        "last5": "10-3-6-4-1-.",
         "tissue": "81/10",
         "rank": 3,
         "verdict": "Last: 02 Oct 26 PUN 1800M 4/7 beaten 3.25 at 15 off 71, 51kg. 72 days out. HCP 49. Latest work 08 Dec MUM: Chagall (Ajinkya), Namiri (Neeraj), 39 Pair moved together",
@@ -2675,7 +2675,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "",
         "rtg": "60 / 69",
-        "last5": "2-6-3-4-1-.",
+        "last5": "6-3-4-1-2-.",
         "tissue": "1/4",
         "rank": 1,
         "verdict": "Last: 12 Sep 26 PUN 1400M 1/8 beaten won at 9 off 60, 49kg. 92 days out. HCP 69. Latest work 06 Dec MUM: Bee Magical (C.S.Jodha), Age Of Reason (Neeraj), 1-35 1200/1-19, 1000/1-04, 800/51, 600/39 Pair looks fit",
@@ -2770,7 +2770,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-HOOD",
         "rtg": "65 / 64",
-        "last5": "1-1-2-2-3-.",
+        "last5": "1-2-2-3-4-.",
         "tissue": "173/10",
         "rank": 4,
         "verdict": "Last: 29 Nov 26 MUM 1600M 3/3 beaten 6 at 25 off 65, 52.5kg. 14 days out. HCP 42. Latest work 23 Nov PUN: Little John (J.Chinoy), Wind Dancer (N.Bhosale), 1-06 800/52, 600/39 Pair moved together",
@@ -2883,7 +2883,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "",
         "rtg": "26 / 26",
-        "last5": "5-4-8-3-3-.",
+        "last5": "4-8-3-3-1-.",
         "tissue": "1/4",
         "rank": 1,
         "verdict": "Last: 10 Oct 26 PUN 1600M 3/10 beaten 5.5 at 4 off 26, 60kg. 64 days out. HCP 30.",
@@ -2953,7 +2953,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "27 / 26",
-        "last5": "4-4-4-8-.",
+        "last5": "4-4-4-8-4-.",
         "tissue": "24/1",
         "rank": 6,
         "verdict": "Last: 12 Sep 26 PUN 2000M 8/8 beaten 56.5 at 10 off 27, 54.5kg. 92 days out. HCP -3. Latest work 03 Dec MUM: Red Rose (Shubham) 1-08 800/53, 600/40 Moved freely",
@@ -3048,7 +3048,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "",
         "rtg": "27 / 25",
-        "last5": "4-6-7-5-.",
+        "last5": "4-6-7-5-3-.",
         "tissue": "97/5",
         "rank": 5,
         "verdict": "Last: 22 Oct 26 PUN 1600M 5/6 beaten 9.5 at 12 off 27, 56kg. 52 days out. HCP 2. Latest work 04 Dec MUM: Inheritance (N. Bhosale), Satyavan (Neeraj), 1-05 800/52, 600/39 Former finished 2ls ahead",
@@ -3321,7 +3321,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "24 / 22",
-        "last5": "11-5-4-10-.",
+        "last5": "11-5-4-10-2-.",
         "tissue": "24/1",
         "rank": 7,
         "verdict": "Last: 15 Nov 26 PUN 1600M 10/15 beaten 11 at 20 off 24, 50kg. 28 days out. HCP -19. Latest work 07 Dec MUM: Frenzy (Kaviraj), Rainbow Connection (Bhawani), 1-04 800/50, 600/37 Former urged & finished 4ls ahead",
@@ -3416,7 +3416,7 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "20 / 18",
-        "last5": "11-10-6-3-8-.",
+        "last5": "10-6-3-8-5-.",
         "tissue": "41/5",
         "rank": 3,
         "verdict": "Last: 12 Sep 26 PUN 1600M 8/9 beaten 9.25 at 8 off 20, 58.5kg. 92 days out. HCP 10. Latest work 06 Dec MUM: Luna (D.A.Naik), Exuma (RB), 1-21 1000/1-07, 800/54, 600/41 Former finished 6ls ahead",
@@ -3558,7 +3558,7 @@ export const SHEET: SheetMeeting = {
             "wt": 50.5
           },
           "nty": null,
-          "open": null,
+          "open": 7,
           "tissue": "3/1",
           "rank": 2,
           "speed": 12.48,
@@ -3656,7 +3656,7 @@ export const SHEET: SheetMeeting = {
             "wt": 56
           },
           "nty": null,
-          "open": null,
+          "open": 3,
           "tissue": "39/10",
           "rank": 3,
           "speed": 12.6,
@@ -3707,7 +3707,7 @@ export const SHEET: SheetMeeting = {
             "wt": 54.5
           },
           "nty": null,
-          "open": null,
+          "open": 0.85,
           "tissue": "22/5",
           "rank": 4,
           "speed": 12.56,
@@ -3758,7 +3758,7 @@ export const SHEET: SheetMeeting = {
             "wt": 51
           },
           "nty": null,
-          "open": null,
+          "open": 2.5,
           "tissue": "45/8",
           "rank": 5,
           "speed": 12.52,
@@ -3846,7 +3846,7 @@ export const SHEET: SheetMeeting = {
             "wt": 62
           },
           "nty": null,
-          "open": null,
+          "open": 2.5,
           "tissue": "7/10",
           "rank": 1,
           "speed": 11.98,
@@ -3897,7 +3897,7 @@ export const SHEET: SheetMeeting = {
             "wt": 53
           },
           "nty": null,
-          "open": null,
+          "open": 7,
           "tissue": "24/1",
           "rank": 6,
           "speed": 12.67,
@@ -3948,7 +3948,7 @@ export const SHEET: SheetMeeting = {
             "wt": 55
           },
           "nty": null,
-          "open": null,
+          "open": 1.8,
           "tissue": "41/10",
           "rank": 3,
           "speed": 12.1,
@@ -3999,7 +3999,7 @@ export const SHEET: SheetMeeting = {
             "wt": 57.5
           },
           "nty": null,
-          "open": null,
+          "open": 4.5,
           "tissue": "12/5",
           "rank": 2,
           "speed": 11.78,
@@ -4050,7 +4050,7 @@ export const SHEET: SheetMeeting = {
             "wt": 56.5
           },
           "nty": null,
-          "open": null,
+          "open": 8,
           "tissue": "24/1",
           "rank": 5,
           "speed": 12.57,
@@ -4101,7 +4101,7 @@ export const SHEET: SheetMeeting = {
             "wt": 55.5
           },
           "nty": null,
-          "open": null,
+          "open": 6,
           "tissue": "143/10",
           "rank": 4,
           "speed": null,
@@ -4240,7 +4240,7 @@ export const SHEET: SheetMeeting = {
             "wt": 58.5
           },
           "nty": null,
-          "open": null,
+          "open": 2,
           "tissue": "2/5",
           "rank": 1,
           "speed": 12.14,
@@ -4291,7 +4291,7 @@ export const SHEET: SheetMeeting = {
             "wt": 51
           },
           "nty": null,
-          "open": null,
+          "open": 2,
           "tissue": "16/5",
           "rank": 2,
           "speed": 11.37,
@@ -4342,7 +4342,7 @@ export const SHEET: SheetMeeting = {
             "wt": 56.5
           },
           "nty": null,
-          "open": null,
+          "open": 6,
           "tissue": "58/5",
           "rank": 4,
           "speed": 11.69,
@@ -4393,7 +4393,7 @@ export const SHEET: SheetMeeting = {
             "wt": 56
           },
           "nty": null,
-          "open": null,
+          "open": 6,
           "tissue": "24/1",
           "rank": 6,
           "speed": 12.66,
@@ -4444,7 +4444,7 @@ export const SHEET: SheetMeeting = {
             "wt": 53.5
           },
           "nty": null,
-          "open": null,
+          "open": 6,
           "tissue": "59/10",
           "rank": 3,
           "speed": null,
@@ -4495,7 +4495,7 @@ export const SHEET: SheetMeeting = {
             "wt": 51.5
           },
           "nty": null,
-          "open": null,
+          "open": 5,
           "tissue": "24/1",
           "rank": 5,
           "speed": 11.67,
@@ -4583,7 +4583,7 @@ export const SHEET: SheetMeeting = {
             "wt": 59
           },
           "nty": null,
-          "open": null,
+          "open": 0.3,
           "tissue": "27/10",
           "rank": 2,
           "speed": 12.71,
@@ -4634,7 +4634,7 @@ export const SHEET: SheetMeeting = {
             "wt": 59
           },
           "nty": null,
-          "open": null,
+          "open": 4,
           "tissue": "7/8",
           "rank": 1,
           "speed": 12.19,
@@ -4685,7 +4685,7 @@ export const SHEET: SheetMeeting = {
             "wt": 57
           },
           "nty": null,
-          "open": null,
+          "open": 8,
           "tissue": "24/1",
           "rank": 8,
           "speed": 13.33,
@@ -4838,7 +4838,7 @@ export const SHEET: SheetMeeting = {
             "wt": 57
           },
           "nty": null,
-          "open": null,
+          "open": 8,
           "tissue": "31/10",
           "rank": 3,
           "speed": 12.3,
@@ -5028,7 +5028,7 @@ export const SHEET: SheetMeeting = {
             "wt": 58.5
           },
           "nty": null,
-          "open": null,
+          "open": 0.9,
           "tissue": "7/2",
           "rank": 2,
           "speed": 12.75,
@@ -5079,7 +5079,7 @@ export const SHEET: SheetMeeting = {
             "wt": 51
           },
           "nty": null,
-          "open": null,
+          "open": 1.4,
           "tissue": "81/10",
           "rank": 3,
           "speed": 12.28,
@@ -5130,7 +5130,7 @@ export const SHEET: SheetMeeting = {
             "wt": 49
           },
           "nty": null,
-          "open": null,
+          "open": 10,
           "tissue": "1/4",
           "rank": 1,
           "speed": 12.08,
@@ -5181,7 +5181,7 @@ export const SHEET: SheetMeeting = {
             "wt": 52.5
           },
           "nty": null,
-          "open": null,
+          "open": 10,
           "tissue": "173/10",
           "rank": 4,
           "speed": 12.44,
@@ -5269,7 +5269,7 @@ export const SHEET: SheetMeeting = {
             "wt": 60
           },
           "nty": null,
-          "open": null,
+          "open": 4,
           "tissue": "1/4",
           "rank": 1,
           "speed": 12.8,
@@ -5320,7 +5320,7 @@ export const SHEET: SheetMeeting = {
             "wt": 54.5
           },
           "nty": null,
-          "open": null,
+          "open": 2.5,
           "tissue": "24/1",
           "rank": 6,
           "speed": 14.41,
@@ -5371,7 +5371,7 @@ export const SHEET: SheetMeeting = {
             "wt": 56
           },
           "nty": null,
-          "open": null,
+          "open": 6,
           "tissue": "97/5",
           "rank": 5,
           "speed": 12.81,
@@ -5422,7 +5422,7 @@ export const SHEET: SheetMeeting = {
             "wt": 52
           },
           "nty": null,
-          "open": null,
+          "open": 6,
           "tissue": "29/5",
           "rank": 2,
           "speed": 12.56,
@@ -5524,7 +5524,7 @@ export const SHEET: SheetMeeting = {
             "wt": 50
           },
           "nty": null,
-          "open": null,
+          "open": 1.6,
           "tissue": "24/1",
           "rank": 7,
           "speed": 12.85,
@@ -5617,4 +5617,236 @@ export const SHEET: SheetMeeting = {
   ]
 };
 
-export const NIGHT = null;
+export const NIGHT = {
+  "banner": "RWITC MUMBAI",
+  "title": "NIGHT / MORNING / OPENING ODDS",
+  "version": "AUTO",
+  "when": "13-12-2026 - MUM - SUNDAY - 6 CARD",
+  "source": "IndiaRace odds page: Night Odds, Morning Odds and Opening Odds, converted to the same to-1 scale.",
+  "note": "Green is a positive night call (two shortest), red is a fade (two longest), yellow is a watch. Morning and opening fill when IndiaRace posts them. After the race, Morning falls back to official SP.",
+  "odds": {
+    "1": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 6,
+        "opening": 7,
+        "call": "neg"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 2.5,
+        "opening": 3,
+        "call": "neg"
+      },
+      {
+        "cloth": 4,
+        "night": null,
+        "morning": 0.8,
+        "opening": 0.85,
+        "call": "pos"
+      },
+      {
+        "cloth": 5,
+        "night": null,
+        "morning": 1.8,
+        "opening": 2.5,
+        "call": "pos"
+      }
+    ],
+    "2": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 2.75,
+        "opening": 2.5,
+        "call": "pos"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 6,
+        "opening": 7,
+        "call": "neg"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 1.6,
+        "opening": 1.8,
+        "call": "pos"
+      },
+      {
+        "cloth": 4,
+        "night": null,
+        "morning": 4,
+        "opening": 4.5,
+        "call": "watch"
+      },
+      {
+        "cloth": 5,
+        "night": null,
+        "morning": 7,
+        "opening": 8,
+        "call": "neg"
+      },
+      {
+        "cloth": 6,
+        "night": null,
+        "morning": 5,
+        "opening": 6,
+        "call": "watch"
+      }
+    ],
+    "3": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 1.7,
+        "opening": 2,
+        "call": "pos"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 1.7,
+        "opening": 2,
+        "call": "pos"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 5,
+        "opening": 6,
+        "call": "watch"
+      },
+      {
+        "cloth": 4,
+        "night": null,
+        "morning": 5,
+        "opening": 6,
+        "call": "neg"
+      },
+      {
+        "cloth": 5,
+        "night": null,
+        "morning": 5,
+        "opening": 6,
+        "call": "neg"
+      },
+      {
+        "cloth": 6,
+        "night": null,
+        "morning": 4,
+        "opening": 5,
+        "call": "watch"
+      }
+    ],
+    "4": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 0.35,
+        "opening": 0.3,
+        "call": "pos"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 3.25,
+        "opening": 4,
+        "call": "pos"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 7,
+        "opening": 8,
+        "call": "neg"
+      },
+      {
+        "cloth": 6,
+        "night": null,
+        "morning": 8,
+        "opening": 8,
+        "call": "neg"
+      }
+    ],
+    "5": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 0.85,
+        "opening": 0.9,
+        "call": "pos"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 1.2,
+        "opening": 1.4,
+        "call": "pos"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 8,
+        "opening": 10,
+        "call": "neg"
+      },
+      {
+        "cloth": 4,
+        "night": null,
+        "morning": 8,
+        "opening": 10,
+        "call": "neg"
+      }
+    ],
+    "6": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 3.5,
+        "opening": 4,
+        "call": "watch"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 2.75,
+        "opening": 2.5,
+        "call": "pos"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 5,
+        "opening": 6,
+        "call": "neg"
+      },
+      {
+        "cloth": 4,
+        "night": null,
+        "morning": 5,
+        "opening": 6,
+        "call": "neg"
+      },
+      {
+        "cloth": 6,
+        "night": null,
+        "morning": 1.4,
+        "opening": 1.6,
+        "call": "pos"
+      }
+    ]
+  },
+  "gridCloths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+};
