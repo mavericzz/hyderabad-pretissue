@@ -5,13 +5,13 @@ export const MEETING = {
   "venue": "MYSORE (MYS)",
   "date": "Wednesday 16 December 2026",
   "first": "02:00 PM",
-  "source": "IndiaRace racecard, previous runs with track, and published trackwork as of 15 Dec 26.",
+  "source": "IndiaRace racecard, previous runs with track, and published trackwork as of 16 Dec 26.",
   "going": "Mysore turf. Auto-built from the IndiaRace card; going is not independently verified.",
   "dayBest": "CROWN DRIVE",
   "dayBestRace": 5,
   "nextBest": "FALCON FURY",
   "longshot": "DECACORN",
-  "irDayBest": "unpublished",
+  "irDayBest": "CHARLIE BROWN 1 (1)",
   "feature": "The Nagarjunasagar Plate"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹450000",
     "record": "01 Mar 2020 MULTIFACETED 57 Kgs 1:21.05 Secs",
     "shape": "12-runner. Class 4 / For Horses Rated 20 to 45 (Whips Not Allowed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. CHARLIE BROWN (1) 2. TRUMP BABY (12) 3. O MANCHALI (8). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win GREATNESS AWAITS (11).",
-    "irPick": "unpublished",
+    "irPick": "1. CHARLIE BROWN (1) 2. TRUMP BABY (12) 3. O MANCHALI (8)",
     "ourPick": "GREATNESS AWAITS (11)",
     "nap": false,
     "runners": [
@@ -1099,9 +1099,9 @@ export const races: Race[] = [
     "purse": "₹375000",
     "record": "05 Oct 2023 SHAMROCK 57.5 Kgs 1:33.45 Secs",
     "shape": "11-runner. Class 5 / For Horses Rated 00 to 25",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. BREAK AWAY (8) 2. GENTLEMAN'S WORD (11) 3. DARSHIL (6). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SANDAL QUEEN (4).",
-    "irPick": "unpublished",
+    "irPick": "1. BREAK AWAY (8) 2. GENTLEMAN'S WORD (11) 3. DARSHIL (6)",
     "ourPick": "SANDAL QUEEN (4)",
     "nap": false,
     "runners": [
@@ -2137,9 +2137,9 @@ export const races: Race[] = [
     "purse": "₹450000",
     "record": "01 Mar 2020 MULTIFACETED 57 Kgs 1:21.05 Secs",
     "shape": "12-runner. Class 4 / For Horses Rated 20 to 45 (Whips Not Allowed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SANDS OF DUBAI (2) 2. SHEER ELEGANCE (1) 3. LIME LIGHT (7). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SHEER ELEGANCE (1).",
-    "irPick": "unpublished",
+    "irPick": "1. SANDS OF DUBAI (2) 2. SHEER ELEGANCE (1) 3. LIME LIGHT (7)",
     "ourPick": "SHEER ELEGANCE (1)",
     "nap": false,
     "runners": [
@@ -3295,9 +3295,9 @@ export const races: Race[] = [
     "purse": "₹575000",
     "record": "29 Feb 2020 CORFE CASTLE 59 Kgs 1:08.79 Secs",
     "shape": "12-runner. Class 3 / For Horses Rated 40 to 65",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SURYAKRISHI (5) 2. WINDBORNE (3) 3. SHERPA (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SHERPA (1).",
-    "irPick": "unpublished",
+    "irPick": "1. SURYAKRISHI (5) 2. WINDBORNE (3) 3. SHERPA (1)",
     "ourPick": "SHERPA (1)",
     "nap": false,
     "runners": [
@@ -4441,9 +4441,9 @@ export const races: Race[] = [
     "purse": "₹1050000",
     "record": "29 Feb 2020 CORFE CASTLE 59 Kgs 1:08.79 Secs",
     "shape": "9-runner. Class 1 / For Horses Rated 80 and above",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. CROWN DRIVE (1) 2. RISE AGAIN (3) 3. CZAR (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win CROWN DRIVE (1).",
-    "irPick": "unpublished",
+    "irPick": "1. CROWN DRIVE (1) 2. RISE AGAIN (3) 3. CZAR (2)",
     "ourPick": "CROWN DRIVE (1)",
     "nap": true,
     "runners": [
@@ -5296,9 +5296,9 @@ export const races: Race[] = [
     "purse": "₹450000",
     "record": "05 Oct 2023 SHAMROCK 57.5 Kgs 1:33.45 Secs",
     "shape": "12-runner. Class 4 / For Horses Rated 20 to 45, 5 years old and over",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SANDAL KING (3) 2. NATURAL SPEED (2) 3. BROCSTON (12). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SANDAL KING (3).",
-    "irPick": "unpublished",
+    "irPick": "1. SANDAL KING (3) 2. NATURAL SPEED (2) 3. BROCSTON (12)",
     "ourPick": "SANDAL KING (3)",
     "nap": false,
     "runners": [
@@ -6454,9 +6454,9 @@ export const races: Race[] = [
     "purse": "₹575000",
     "record": "29 Feb 2020 CORFE CASTLE 59 Kgs 1:08.79 Secs",
     "shape": "12-runner. Class 3 / For Horses Rated 40 to 65",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SILENT ACHIEVER (2) 2. RAFFINATO (4) 3. WINTER AGENDA (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win FALCON FURY (3).",
-    "irPick": "unpublished",
+    "irPick": "1. SILENT ACHIEVER (2) 2. RAFFINATO (4) 3. WINTER AGENDA (5)",
     "ourPick": "FALCON FURY (3)",
     "nap": false,
     "runners": [
@@ -7584,7 +7584,7 @@ export const SHEET: SheetMeeting = {
   "banner": "MTC MYSORE",
   "title": "HANDICAP ANALYSIS & FORM RATING (LTO)",
   "when": "16-12-2026 - MYS - WEDNESDAY - 7 CARD",
-  "source": "IndiaRace racecard, previous runs with track, and published trackwork as of 15 Dec 26.",
+  "source": "IndiaRace racecard, previous runs with track, and published trackwork as of 16 Dec 26.",
   "note": "BNC RTG is the last published official mark. LTO and HCP use the Indian kg scale: 2 rating points = 1 kg, 1 length ≈ 0.17s, and 1 length = 1 kg at 1200m (scale factor = dist/1200). A beaten horse is mark-ran-off minus that kg-behind times 2. Last-run kg vs the class average (55 kg, or 53 kg in Class 5) is also scaled by dist/1200; maidens skip that so 56 vs 54.5 set-weights are not mixed in. HCP is that last-start figure plus 2 points per kg apprentice claim. Official allotted kg is Base + (Rating − topweight Rating)/2, capped 47–62 kg. Green HCP is well-in versus that allotted weight, red is well-out. First starters and runs beaten 20L+ show ###. Speed RTG is last winning time plus beaten lengths, per 200m (lower is faster). Tissue is a 120% book, not official odds.",
   "races": [
     {
