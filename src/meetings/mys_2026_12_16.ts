@@ -131,7 +131,7 @@ export const races: Race[] = [
         "last5": "2-5-5-3-8-.",
         "tissue": "16/1",
         "rank": 7,
-        "verdict": "Last: 02 Dec 26 MYS 1200M 8/12 beaten 11.75 at 10 off 28, 55.5kg. 14 days out. HCP 6. Latest work 26 Sep MYS: Mighty Hero (Rb) 55 600/41, Un-Extended.",
+        "verdict": "Last: 02 Dec 26 MYS 1200M 8/12 beaten 11.75 at 10 off 28, 55.5kg. 14 days out. HCP 6. Latest work 15 Dec MYS: Mighty Hero (RB), (), 1-14 800/58, 600/40, Fit & Fine",
         "similar": "Nearest trip: 02 Dec 26 MYS 1200M Class 4, 8/12 beaten 11.75 vs SIENNA PRINCESS.",
         "form": [
           {
@@ -184,6 +184,12 @@ export const races: Race[] = [
           }
         ],
         "work": [
+          {
+            "date": "15 Dec",
+            "venue": "MYS",
+            "clock": "1000mts outer sand track work *** (-46)",
+            "note": "Mighty Hero (RB), (), 1-14 800/58, 600/40, Fit & Fine"
+          },
           {
             "date": "26 Sep",
             "venue": "MYS",
