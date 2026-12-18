@@ -10,7 +10,7 @@ export const MEETING = {
   "dayBest": "RICARDO",
   "dayBestRace": 5,
   "nextBest": "SHINING WAYS",
-  "longshot": "PROMISEOFTHEFUTURE",
+  "longshot": "REGAL REALITY",
   "irDayBest": "REGAL REALITY 5 (3)",
   "feature": "The Virajpet Plate"
 };
@@ -20,16 +20,16 @@ export const races: Race[] = [
     "no": 1,
     "official": 64,
     "name": "The Seattle Slew Plate",
-    "class": "Maiden / Maiden Horses 2 Years Old Only",
+    "class": "Maiden / Maiden Horses 2 Years Old Only (No allowance can be claimed)",
     "dist": "1300m",
     "time": "01:30 PM",
     "purse": "₹750005",
     "record": "-",
-    "shape": "5-runner. Maiden / Maiden Horses 2 Years Old Only",
+    "shape": "5-runner. Maiden / Maiden Horses 2 Years Old Only (No allowance can be claimed)",
     "similarRace": "IndiaRace: 1. SURGE PHOENIX (5) 2. N R I SUPREMEPOWER (2) 3. DEMOCRAT (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
-    "tissueNote": "120% book from HCP ranks. Win DEMOCRAT (1).",
+    "tissueNote": "120% book from HCP ranks. Win SURGE PHOENIX (5).",
     "irPick": "1. SURGE PHOENIX (5) 2. N R I SUPREMEPOWER (2) 3. DEMOCRAT (1)",
-    "ourPick": "DEMOCRAT (1)",
+    "ourPick": "SURGE PHOENIX (5)",
     "nap": false,
     "runners": [
       {
@@ -45,12 +45,25 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "",
         "rtg": "0 / 0",
-        "last5": "-",
-        "tissue": "16/5",
-        "rank": 1,
-        "verdict": "No published form. First starter or unraced on the IndiaRace card. HCP 0.",
-        "similar": "No race form.",
-        "form": [],
+        "last5": "2-.",
+        "tissue": "2/1",
+        "rank": 2,
+        "verdict": "Last: 18 Dec 26 BAN 1300M 2/5 beaten 3.75 at 5/2 off ?, 56kg. 0 days out. HCP 22. Latest work 15 Dec BAN: The Archer (Saqlain S), Democrat (Trevor Patel), 1-11.5 600 In 43 They Moved Well.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1300M Maiden, 2/5 beaten 3.75 vs SURGE PHOENIX.",
+        "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1300m",
+            "cls": "Maiden",
+            "pos": "2",
+            "field": "5",
+            "beaten": "3.75L",
+            "wt": "56",
+            "odds": "5/2",
+            "winner": "SURGE PHOENIX"
+          }
+        ],
         "work": [
           {
             "date": "15 Dec",
@@ -91,12 +104,25 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "",
         "rtg": "0 / 0",
-        "last5": "-",
-        "tissue": "16/5",
-        "rank": 2,
-        "verdict": "No published form. First starter or unraced on the IndiaRace card. HCP 0.",
-        "similar": "No race form.",
-        "form": [],
+        "last5": "4-.",
+        "tissue": "24/1",
+        "rank": 5,
+        "verdict": "Last: 18 Dec 26 BAN 1300M 4/5 beaten 17 at 20 off ?, 56kg. 0 days out. HCP -7. Latest work 14 Dec BAN: Carter (Md Tahlib), N R I Supremepower (Sameer Qureshi), 1-12.5 600/44 They moved well",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1300M Maiden, 4/5 beaten 17 vs SURGE PHOENIX.",
+        "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1300m",
+            "cls": "Maiden",
+            "pos": "4",
+            "field": "5",
+            "beaten": "17L",
+            "wt": "56",
+            "odds": "20",
+            "winner": "SURGE PHOENIX"
+          }
+        ],
         "work": [
           {
             "date": "14 Dec",
@@ -132,11 +158,24 @@ export const races: Race[] = [
         "eq": "",
         "rtg": "0 / 0",
         "last5": "-",
-        "tissue": "16/5",
-        "rank": 3,
-        "verdict": "No published form. First starter or unraced on the IndiaRace card. HCP 0.",
-        "similar": "No race form.",
-        "form": [],
+        "tissue": "24/1",
+        "rank": 4,
+        "verdict": "Last: 18 Dec 26 BAN 1300M 0/5 beaten 0 at ? off ?, 56kg. 0 days out. HCP 0. Latest work 15 Dec BAN: Poseidon (Md Tahlib), Golden Days (G.Praveen), 1-31.5 1200 To 600 In 44 Level Jump And Former Finished 8 Lengths Ahead.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1300M Maiden, 0/5 beaten 0 vs SURGE PHOENIX.",
+        "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1300m",
+            "cls": "Maiden",
+            "pos": "0",
+            "field": "5",
+            "beaten": "0L",
+            "wt": "56",
+            "odds": "",
+            "winner": "SURGE PHOENIX"
+          }
+        ],
         "work": [
           {
             "date": "15 Dec",
@@ -159,12 +198,25 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "",
         "rtg": "0 / 0",
-        "last5": "-",
-        "tissue": "16/5",
-        "rank": 4,
-        "verdict": "No published form. First starter or unraced on the IndiaRace card. HCP 0.",
-        "similar": "No race form.",
-        "form": [],
+        "last5": "3-.",
+        "tissue": "69/5",
+        "rank": 3,
+        "verdict": "Last: 18 Dec 26 BAN 1300M 3/5 beaten 11.25 at 20 off ?, 56kg. 0 days out. HCP 6. Latest work 15 Dec BAN: Ruler Of Hearts (Akshay Kumar), Zariya (Shreyas Singh), Raw Justice (Saqlain S), 1-20.5 1200 To 600 In 41 Trio Good Jump 3 & 6 Length Seperated Them.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1300M Maiden, 3/5 beaten 11.25 vs SURGE PHOENIX.",
+        "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1300m",
+            "cls": "Maiden",
+            "pos": "3",
+            "field": "5",
+            "beaten": "11.25L",
+            "wt": "56",
+            "odds": "20",
+            "winner": "SURGE PHOENIX"
+          }
+        ],
         "work": [
           {
             "date": "15 Dec",
@@ -199,12 +251,25 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "0 / 0",
-        "last5": "-",
-        "tissue": "16/5",
-        "rank": 5,
-        "verdict": "No published form. First starter or unraced on the IndiaRace card. HCP 0.",
-        "similar": "No race form.",
-        "form": [],
+        "last5": "1-.",
+        "tissue": "3/8",
+        "rank": 1,
+        "verdict": "Last: 18 Dec 26 BAN 1300M 1/5 beaten won at 70/100 off ?, 54.5kg. 0 days out. HCP 30. Latest work 15 Dec BAN: Surge Phoenix (Suraj Narredu), Kiss Of Grey (Darshan R N), 1-27.5 1000 In 1-11.5 600 In 43 Former Started 2 Lengths Behind And Finished Level.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1300M Maiden, 1/5 beaten 0 vs SURGE PHOENIX.",
+        "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1300m",
+            "cls": "Maiden",
+            "pos": "1",
+            "field": "5",
+            "beaten": "won",
+            "wt": "54.5",
+            "odds": "70/100",
+            "winner": "SURGE PHOENIX"
+          }
+        ],
         "work": [
           {
             "date": "15 Dec",
@@ -245,9 +310,9 @@ export const races: Race[] = [
     "record": "01 Jan 1989 DIVINE LIGHT 59 Kgs 1:34.09 Secs",
     "shape": "8-runner. Maiden / For Horses 3 Years Old Only (No allowance can be claimed)",
     "similarRace": "IndiaRace: 1. HABOOB (1) 2. KISS N TELL (6) 3. SHINING DAWN (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
-    "tissueNote": "120% book from HCP ranks. Win SHINING DAWN (4).",
+    "tissueNote": "120% book from HCP ranks. Win HABOOB (1).",
     "irPick": "1. HABOOB (1) 2. KISS N TELL (6) 3. SHINING DAWN (4)",
-    "ourPick": "SHINING DAWN (4)",
+    "ourPick": "HABOOB (1)",
     "nap": false,
     "runners": [
       {
@@ -263,12 +328,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "30 / 35",
-        "last5": "8-4-6-8-2-.",
-        "tissue": "33/5",
-        "rank": 4,
-        "verdict": "Last: 28 Nov 26 BAN 1200M 2/10 beaten 4.5 at 25 off 30, 57kg. 20 days out. HCP 21. Latest work 15 Dec BAN: Haboob (Suraj Narredu), Qualify (Md Tahlib), 1-28.5 1000 In 1-13 600 In 43.5 Former Started 2 Lengths Behind And Finished Level.",
-        "similar": "Nearest trip: 18 Jul 26 BAN 1600M Maiden, 6/6 beaten 18.75 vs SHRISHTI.",
+        "last5": "4-6-8-2-1-.",
+        "tissue": "1/2",
+        "rank": 1,
+        "verdict": "Last: 18 Dec 26 BAN 1600M 1/8 beaten won at 5/2 off 35, 57kg. 0 days out. HCP 35. Latest work 15 Dec BAN: Haboob (Suraj Narredu), Qualify (Md Tahlib), 1-28.5 1000 In 1-13 600 In 43.5 Former Started 2 Lengths Behind And Finished Level.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1600M Maiden, 1/8 beaten 0 vs HABOOB.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1600m",
+            "cls": "Maiden",
+            "pos": "1",
+            "field": "8",
+            "beaten": "won",
+            "wt": "57",
+            "odds": "5/2",
+            "winner": "HABOOB"
+          },
           {
             "date": "28 Nov 26",
             "venue": "BAN",
@@ -304,18 +381,6 @@ export const races: Race[] = [
             "wt": "56",
             "odds": "40",
             "winner": "SHRISHTI"
-          },
-          {
-            "date": "13 Jun 26",
-            "venue": "BAN",
-            "dist": "1600m",
-            "cls": "Maiden",
-            "pos": "4",
-            "field": "6",
-            "beaten": "17.5L",
-            "wt": "56",
-            "odds": "25",
-            "winner": "PEARL STAR"
           }
         ],
         "work": [
@@ -358,12 +423,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "CNB",
         "rtg": "33 / 33",
-        "last5": "7-7-7-2-2-.",
-        "tissue": "37/4",
-        "rank": 5,
-        "verdict": "Last: 13 Nov 26 BAN 1600M 2/6 beaten 5.5 at 8 off 33, 57kg. 35 days out. HCP 18. Latest work 07 Nov BAN: Knightsbridge (Trevor Patel) 1-44 1200 In 1-27.5 1000 In 1-13 600 In 45 Extended.",
-        "similar": "Nearest trip: 13 Nov 26 BAN 1600M Maiden, 2/6 beaten 5.5 vs ROYAL VANGUARD.",
+        "last5": "7-7-2-2-5-.",
+        "tissue": "15/1",
+        "rank": 4,
+        "verdict": "Last: 18 Dec 26 BAN 1600M 5/8 beaten 8.25 at 6 off 33, 57kg. 0 days out. HCP 11. Latest work 07 Nov BAN: Knightsbridge (Trevor Patel) 1-44 1200 In 1-27.5 1000 In 1-13 600 In 45 Extended.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1600M Maiden, 5/8 beaten 8.25 vs HABOOB.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1600m",
+            "cls": "Maiden",
+            "pos": "5",
+            "field": "8",
+            "beaten": "8.25L",
+            "wt": "57",
+            "odds": "6",
+            "winner": "HABOOB"
+          },
           {
             "date": "13 Nov 26",
             "venue": "BAN",
@@ -399,18 +476,6 @@ export const races: Race[] = [
             "wt": "56",
             "odds": "20",
             "winner": "EMINENT GOLD"
-          },
-          {
-            "date": "24 May 26",
-            "venue": "BAN",
-            "dist": "1400m",
-            "cls": "Maiden",
-            "pos": "7",
-            "field": "7",
-            "beaten": "35.75L",
-            "wt": "56",
-            "odds": "25",
-            "winner": "STUD POKER"
           }
         ],
         "work": [
@@ -453,12 +518,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-HD",
         "rtg": "30 / 30",
-        "last5": "6-.",
+        "last5": "6-7-.",
         "tissue": "24/1",
-        "rank": 8,
-        "verdict": "Last: 27 Nov 26 BAN 1400M 6/8 beaten 15.5 at 20 off 30, 57kg. 21 days out. HCP -6. Latest work 15 Dec BAN: Knotty Tale (B Harish), Royal Vanguard (J H Arul), 1-13.5 600 In 42 Former Started 4 Lengths Behind And Finished Level.",
-        "similar": "Nearest trip: 27 Nov 26 BAN 1400M Maiden, 6/8 beaten 15.5 vs DARRINGER.",
+        "rank": 7,
+        "verdict": "Last: 18 Dec 26 BAN 1600M 7/8 beaten 10.25 at 12 off 30, 57kg. 0 days out. HCP 3. Latest work 15 Dec BAN: Knotty Tale (B Harish), Royal Vanguard (J H Arul), 1-13.5 600 In 42 Former Started 4 Lengths Behind And Finished Level.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1600M Maiden, 7/8 beaten 10.25 vs HABOOB.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1600m",
+            "cls": "Maiden",
+            "pos": "7",
+            "field": "8",
+            "beaten": "10.25L",
+            "wt": "57",
+            "odds": "12",
+            "winner": "HABOOB"
+          },
           {
             "date": "27 Nov 26",
             "venue": "BAN",
@@ -512,12 +589,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "30 / 32",
-        "last5": "4-4-5-2-.",
-        "tissue": "11/10",
-        "rank": 1,
-        "verdict": "Last: 28 Nov 26 BAN 1600M 2/8 beaten 2.5 at 10 off 30, 59kg. 20 days out. HCP 34. Latest work 12 Dec BAN: Shining Dawn (Dashrath Singh) 1-30 1000/1-15, 600/45 Freely",
-        "similar": "Nearest trip: 28 Nov 26 BAN 1600M Class 4, 2/8 beaten 2.5 vs WANGANUI.",
+        "last5": "4-4-5-2-4-.",
+        "tissue": "167/10",
+        "rank": 5,
+        "verdict": "Last: 18 Dec 26 BAN 1600M 4/8 beaten 8.25 at 4 off 32, 57kg. 0 days out. HCP 10. Latest work 12 Dec BAN: Shining Dawn (Dashrath Singh) 1-30 1000/1-15, 600/45 Freely",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1600M Maiden, 4/8 beaten 8.25 vs HABOOB.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1600m",
+            "cls": "Maiden",
+            "pos": "4",
+            "field": "8",
+            "beaten": "8.25L",
+            "wt": "57",
+            "odds": "4",
+            "winner": "HABOOB"
+          },
           {
             "date": "28 Nov 26",
             "venue": "BAN",
@@ -553,18 +642,6 @@ export const races: Race[] = [
             "wt": "56",
             "odds": "6",
             "winner": "ASTRID"
-          },
-          {
-            "date": "04 Jul 26",
-            "venue": "BAN",
-            "dist": "1400m",
-            "cls": "Maiden",
-            "pos": "4",
-            "field": "6",
-            "beaten": "5.5L",
-            "wt": "56",
-            "odds": "13/4",
-            "winner": "YARRA YARRA"
           }
         ],
         "work": [
@@ -607,12 +684,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "31 / 31",
-        "last5": "3-6-7-8-5-.",
-        "tissue": "24/1",
-        "rank": 7,
-        "verdict": "Last: 28 Nov 26 BAN 1600M 5/8 beaten 13.75 at 7 off 31, 59.5kg. 20 days out. HCP 6. Latest work 15 Dec BAN: The Archer (Saqlain S), Democrat (Trevor Patel), 1-11.5 600 In 43 They Moved Well.",
-        "similar": "Nearest trip: 28 Nov 26 BAN 1600M Class 4, 5/8 beaten 13.75 vs WANGANUI.",
+        "last5": "6-7-8-5-2-.",
+        "tissue": "27/8",
+        "rank": 2,
+        "verdict": "Last: 18 Dec 26 BAN 1600M 2/8 beaten 2.5 at 10 off 31, 57kg. 0 days out. HCP 24. Latest work 15 Dec BAN: The Archer (Saqlain S), Democrat (Trevor Patel), 1-11.5 600 In 43 They Moved Well.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1600M Maiden, 2/8 beaten 2.5 vs HABOOB.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1600m",
+            "cls": "Maiden",
+            "pos": "2",
+            "field": "8",
+            "beaten": "2.5L",
+            "wt": "57",
+            "odds": "10",
+            "winner": "HABOOB"
+          },
           {
             "date": "28 Nov 26",
             "venue": "BAN",
@@ -648,18 +737,6 @@ export const races: Race[] = [
             "wt": "56",
             "odds": "10",
             "winner": "MOON ORACLE"
-          },
-          {
-            "date": "31 Jul 26",
-            "venue": "BAN",
-            "dist": "1600m",
-            "cls": "Maiden",
-            "pos": "6",
-            "field": "7",
-            "beaten": "21L",
-            "wt": "56",
-            "odds": "8",
-            "winner": "ROYAL LEGACY"
           }
         ],
         "work": [
@@ -702,12 +779,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "HD",
         "rtg": "0 / 27",
-        "last5": "-",
-        "tissue": "16/5",
-        "rank": 2,
-        "verdict": "Last: 20 Nov 26 BAN 1300M 0/12 beaten 0 at ? off 27, 56kg. 28 days out. HCP 27. Latest work 12 Dec BAN: Kiss N Tell (Rozario), Victor Hugo (Arvind Kumar N), 1-37.5 1200/1-24, 1000/1-11, 600/44 They impressed",
-        "similar": "Nearest trip: 20 Nov 26 BAN 1300M Class 4, 0/12 beaten 0 vs ZOBEL.",
+        "last5": "8-.",
+        "tissue": "24/1",
+        "rank": 8,
+        "verdict": "Last: 18 Dec 26 BAN 1600M 8/8 beaten 13 at 8 off 27, 55.5kg. 0 days out. HCP -8. Latest work 12 Dec BAN: Kiss N Tell (Rozario), Victor Hugo (Arvind Kumar N), 1-37.5 1200/1-24, 1000/1-11, 600/44 They impressed",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1600M Maiden, 8/8 beaten 13 vs HABOOB.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1600m",
+            "cls": "Maiden",
+            "pos": "8",
+            "field": "8",
+            "beaten": "13L",
+            "wt": "55.5",
+            "odds": "8",
+            "winner": "HABOOB"
+          },
           {
             "date": "20 Nov 26",
             "venue": "BAN",
@@ -761,12 +850,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "27 / 27",
-        "last5": "8-6-.",
+        "last5": "8-6-6-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 28 Nov 26 BAN 1200M 6/10 beaten 10 at 25 off 27, 55.5kg. 20 days out. HCP 7. Latest work 15 Dec BAN: Haboob (Suraj Narredu), Qualify (Md Tahlib), 1-28.5 1000 In 1-13 600 In 43.5 Former Started 2 Lengths Behind And Finished Level.",
-        "similar": "Nearest trip: 28 Nov 26 BAN 1200M Maiden, 6/10 beaten 10 vs IRON FLAME.",
+        "verdict": "Last: 18 Dec 26 BAN 1600M 6/8 beaten 8.25 at 20 off 27, 55.5kg. 0 days out. HCP 5. Latest work 15 Dec BAN: Haboob (Suraj Narredu), Qualify (Md Tahlib), 1-28.5 1000 In 1-13 600 In 43.5 Former Started 2 Lengths Behind And Finished Level.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1600M Maiden, 6/8 beaten 8.25 vs HABOOB.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1600m",
+            "cls": "Maiden",
+            "pos": "6",
+            "field": "8",
+            "beaten": "8.25L",
+            "wt": "55.5",
+            "odds": "20",
+            "winner": "HABOOB"
+          },
           {
             "date": "28 Nov 26",
             "venue": "BAN",
@@ -832,12 +933,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "29 / 30",
-        "last5": "8-2-4-3-.",
-        "tissue": "37/8",
+        "last5": "8-2-4-3-3-.",
+        "tissue": "39/4",
         "rank": 3,
-        "verdict": "Last: 28 Nov 26 BAN 1600M 3/9 beaten 1.5 at 10 off 29, 54.5kg. 20 days out. HCP 24. Latest work 31 Oct BAN: Sigrid (Aleemuddin) 1-24.5 1000 In 1-10 600 In 42 Impressed.",
-        "similar": "Nearest trip: 28 Nov 26 BAN 1600M Class 4, 3/9 beaten 1.5 vs ROYAL VANGUARD.",
+        "verdict": "Last: 18 Dec 26 BAN 1600M 3/8 beaten 5.5 at 11/2 off 30, 55.5kg. 0 days out. HCP 15. Latest work 31 Oct BAN: Sigrid (Aleemuddin) 1-24.5 1000 In 1-10 600 In 42 Impressed.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1600M Maiden, 3/8 beaten 5.5 vs HABOOB.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1600m",
+            "cls": "Maiden",
+            "pos": "3",
+            "field": "8",
+            "beaten": "5.5L",
+            "wt": "55.5",
+            "odds": "11/2",
+            "winner": "HABOOB"
+          },
           {
             "date": "28 Nov 26",
             "venue": "BAN",
@@ -873,18 +986,6 @@ export const races: Race[] = [
             "wt": "54.5",
             "odds": "17/4",
             "winner": "YOUR SRI SHAKTHI"
-          },
-          {
-            "date": "05 Jul 26",
-            "venue": "BAN",
-            "dist": "1200m",
-            "cls": "Maiden",
-            "pos": "8",
-            "field": "8",
-            "beaten": "18.75L",
-            "wt": "54.5",
-            "odds": "6",
-            "winner": "AZAADI"
           }
         ],
         "work": [
@@ -927,9 +1028,9 @@ export const races: Race[] = [
     "record": "12 Jul 2026 MONEY BAGS 52 Kgs 1:22.36 Secs",
     "shape": "8-runner. Class 5 / Horses Rated 00 To 25",
     "similarRace": "IndiaRace: 1. VAFADAR (4) 2. ADELANTO (1) 3. HOLD YOUR BREATH (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
-    "tissueNote": "120% book from HCP ranks. Win HOLD YOUR BREATH (2).",
+    "tissueNote": "120% book from HCP ranks. Win TURKOMAN (5).",
     "irPick": "1. VAFADAR (4) 2. ADELANTO (1) 3. HOLD YOUR BREATH (2)",
-    "ourPick": "HOLD YOUR BREATH (2)",
+    "ourPick": "TURKOMAN (5)",
     "nap": false,
     "runners": [
       {
@@ -945,12 +1046,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BLK",
         "rtg": "29 / 25",
-        "last5": "9-9-11-7-10-.",
-        "tissue": "13/4",
-        "rank": 3,
-        "verdict": "Last: 11 Dec 26 BAN 1100M 10/10 beaten 34.25 at 40 off 29, 54.5kg. 7 days out. HCP 23. Latest work 03 May BAN: Promiseofthefuture (Pavan), Adelanto (Kiran Rai P), Eternal Glory (Darshan R N), 1-26.86 Won By:4 1/4 & 9 1/4 1st Named Impressed.",
-        "similar": "Nearest trip: 04 Jul 26 BAN 1200M Class 4, 11/12 beaten 14 vs VIBRANT QUEEN.",
+        "last5": "9-11-7-10-6-.",
+        "tissue": "119/10",
+        "rank": 5,
+        "verdict": "Last: 18 Dec 26 BAN 1400M 6/8 beaten 12.5 at 12 off 25, 62.5kg. 0 days out. HCP 18. Latest work 03 May BAN: Promiseofthefuture (Pavan), Adelanto (Kiran Rai P), Eternal Glory (Darshan R N), 1-26.86 Won By:4 1/4 & 9 1/4 1st Named Impressed.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1400M Class 5, 6/8 beaten 12.5 vs VAFADAR.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1400m",
+            "cls": "Class 5",
+            "pos": "6",
+            "field": "8",
+            "beaten": "12.5L",
+            "wt": "62.5",
+            "odds": "12",
+            "winner": "VAFADAR"
+          },
           {
             "date": "11 Dec 26",
             "venue": "BAN",
@@ -986,18 +1099,6 @@ export const races: Race[] = [
             "wt": "55.5",
             "odds": "20",
             "winner": "VIBRANT QUEEN"
-          },
-          {
-            "date": "21 Jun 26",
-            "venue": "BAN",
-            "dist": "1800m",
-            "cls": "Class 4",
-            "pos": "9",
-            "field": "9",
-            "beaten": "12.75L",
-            "wt": "56.5",
-            "odds": "20",
-            "winner": "DARDANUS"
           }
         ],
         "work": [
@@ -1022,12 +1123,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "22 / 23",
-        "last5": "7-4-2-3-3-.",
-        "tissue": "11/8",
-        "rank": 1,
-        "verdict": "Last: 08 Nov 26 BAN 1200M 3/8 beaten 4.75 at 2 off 22, 61kg. 40 days out. HCP 29. Latest work 03 Dec BAN: Hold Your Breath (M Naveen) 1-38 1400 To 600 In 55.5 Good Jump.",
-        "similar": "Nearest trip: 08 Nov 26 BAN 1200M Class 5, 3/8 beaten 4.75 vs ANZAC PARADE.",
+        "last5": "4-2-3-3-3-.",
+        "tissue": "29/10",
+        "rank": 2,
+        "verdict": "Last: 18 Dec 26 BAN 1400M 3/8 beaten 5.5 at 10 off 23, 61.5kg. 0 days out. HCP 30. Latest work 03 Dec BAN: Hold Your Breath (M Naveen) 1-38 1400 To 600 In 55.5 Good Jump.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1400M Class 5, 3/8 beaten 5.5 vs VAFADAR.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1400m",
+            "cls": "Class 5",
+            "pos": "3",
+            "field": "8",
+            "beaten": "5.5L",
+            "wt": "61.5",
+            "odds": "10",
+            "winner": "VAFADAR"
+          },
           {
             "date": "08 Nov 26",
             "venue": "BAN",
@@ -1063,18 +1176,6 @@ export const races: Race[] = [
             "wt": "59",
             "odds": "7/2",
             "winner": "MYSTICAL QUEEN"
-          },
-          {
-            "date": "13 Jun 26",
-            "venue": "BAN",
-            "dist": "1400m",
-            "cls": "Class 5",
-            "pos": "4",
-            "field": "8",
-            "beaten": "21.75L",
-            "wt": "59",
-            "odds": "15",
-            "winner": "COSMIC QUEEN"
           }
         ],
         "work": [
@@ -1117,12 +1218,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "25 / 23",
-        "last5": "6-5-9-9-6-.",
-        "tissue": "6/1",
+        "last5": "5-9-9-6-4-.",
+        "tissue": "61/8",
         "rank": 4,
-        "verdict": "Last: 14 Jun 26 BAN 1600M 6/10 beaten 12 at 8 off 25, 62.5kg. 187 days out. HCP 18. Latest work 07 Dec BAN: Santorius (D Patel) 43.5 Pushed.",
-        "similar": "Nearest trip: 14 Jun 26 BAN 1600M Class 5, 6/10 beaten 12 vs TYAARAA.",
+        "verdict": "Last: 18 Dec 26 BAN 1400M 4/8 beaten 8.75 at 12 off 23, 61.5kg. 0 days out. HCP 22. Latest work 07 Dec BAN: Santorius (D Patel) 43.5 Pushed.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1400M Class 5, 4/8 beaten 8.75 vs VAFADAR.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1400m",
+            "cls": "Class 5",
+            "pos": "4",
+            "field": "8",
+            "beaten": "8.75L",
+            "wt": "61.5",
+            "odds": "12",
+            "winner": "VAFADAR"
+          },
           {
             "date": "14 Jun 26",
             "venue": "BAN",
@@ -1158,18 +1271,6 @@ export const races: Race[] = [
             "wt": "55",
             "odds": "20",
             "winner": "ASHWA KALI BHANI"
-          },
-          {
-            "date": "09 Aug 24",
-            "venue": "BAN",
-            "dist": "1600m",
-            "cls": "Maiden",
-            "pos": "5",
-            "field": "8",
-            "beaten": "13.25L",
-            "wt": "56",
-            "odds": "",
-            "winner": "POSITANO"
           }
         ],
         "work": [
@@ -1212,12 +1313,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-VISOR",
         "rtg": "20 / 23",
-        "last5": "7-8-3-5-2-.",
-        "tissue": "8/5",
-        "rank": 2,
-        "verdict": "Last: 16 Oct 26 MYS 1400M 2/11 beaten 3.5 at 10 off 20, 60kg. 63 days out. HCP 28. Latest work 14 Dec BAN: Vafadar (Antony Raj) 1-11.5 600/43 Stretched",
-        "similar": "Nearest trip: 16 Oct 26 MYS 1400M Class 5, 2/11 beaten 3.5 vs LG'S STAR.",
+        "last5": "8-3-5-2-1-.",
+        "tissue": "34/5",
+        "rank": 3,
+        "verdict": "Last: 18 Dec 26 BAN 1400M 1/8 beaten won at 85/100 off 23, 61.5kg. 0 days out. HCP 23. Latest work 14 Dec BAN: Vafadar (Antony Raj) 1-11.5 600/43 Stretched",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1400M Class 5, 1/8 beaten 0 vs VAFADAR.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1400m",
+            "cls": "Class 5",
+            "pos": "1",
+            "field": "8",
+            "beaten": "won",
+            "wt": "61.5",
+            "odds": "85/100",
+            "winner": "VAFADAR"
+          },
           {
             "date": "16 Oct 26",
             "venue": "MYS",
@@ -1253,18 +1366,6 @@ export const races: Race[] = [
             "wt": "60.5",
             "odds": "7",
             "winner": "SUPREME SUCCESS"
-          },
-          {
-            "date": "22 Nov 25",
-            "venue": "BAN",
-            "dist": "1300m",
-            "cls": "Class 4",
-            "pos": "8",
-            "field": "10",
-            "beaten": "14.75L",
-            "wt": "54",
-            "odds": "20",
-            "winner": "SASSY SARAH"
           }
         ],
         "work": [
@@ -1307,12 +1408,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "22 / 22",
-        "last5": "3-7-5-2-7-.",
-        "tissue": "24/1",
-        "rank": 8,
-        "verdict": "Last: 16 Oct 26 MYS 1400M 7/11 beaten 26.75 at 7 off 22, 61kg. 63 days out. 3.5kg claim. Latest work 28 Nov BAN: Turkoman (Rb), Queen Maxima (B Nayak), 44.5 They Level.",
-        "similar": "Nearest trip: 16 Oct 26 MYS 1400M Class 5, 7/11 beaten 26.75 vs SHAMSHEER.",
+        "last5": "7-5-2-7-2-.",
+        "tissue": "3/4",
+        "rank": 1,
+        "verdict": "Last: 18 Dec 26 BAN 1400M 2/8 beaten 4.25 at 9 off 22, 61kg. 0 days out. 3.5kg claim. HCP 38. Latest work 28 Nov BAN: Turkoman (Rb), Queen Maxima (B Nayak), 44.5 They Level.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1400M Class 5, 2/8 beaten 4.25 vs VAFADAR.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1400m",
+            "cls": "Class 5",
+            "pos": "2",
+            "field": "8",
+            "beaten": "4.25L",
+            "wt": "61",
+            "odds": "9",
+            "winner": "VAFADAR"
+          },
           {
             "date": "16 Oct 26",
             "venue": "MYS",
@@ -1348,18 +1461,6 @@ export const races: Race[] = [
             "wt": "60",
             "odds": "10",
             "winner": "HANIEL"
-          },
-          {
-            "date": "31 Jul 26",
-            "venue": "BAN",
-            "dist": "1600m",
-            "cls": "Class 5",
-            "pos": "5",
-            "field": "8",
-            "beaten": "8.75L",
-            "wt": "61",
-            "odds": "15",
-            "winner": "FORCE OF NATURE"
           }
         ],
         "work": [
@@ -1402,12 +1503,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BB",
         "rtg": "23 / 21",
-        "last5": "12-6-3-8-7-.",
-        "tissue": "24/1",
-        "rank": 7,
-        "verdict": "Last: 28 Nov 26 BAN 1600M 7/8 beaten 17.5 at 20 off 23, 55.5kg. 20 days out. HCP -22. Latest work 24 Nov BAN: Blazing Fire (B L Paswan), Flamingo Dream (Vivek), 1-8 600/39 They moved well",
-        "similar": "Nearest trip: 28 Nov 26 BAN 1600M Class 4, 7/8 beaten 17.5 vs WANGANUI.",
+        "last5": "6-3-8-7-5-.",
+        "tissue": "45/2",
+        "rank": 6,
+        "verdict": "Last: 18 Dec 26 BAN 1400M 5/8 beaten 11.25 at 15 off 21, 60.5kg. 0 days out. HCP 12. Latest work 24 Nov BAN: Blazing Fire (B L Paswan), Flamingo Dream (Vivek), 1-8 600/39 They moved well",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1400M Class 5, 5/8 beaten 11.25 vs VAFADAR.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1400m",
+            "cls": "Class 5",
+            "pos": "5",
+            "field": "8",
+            "beaten": "11.25L",
+            "wt": "60.5",
+            "odds": "15",
+            "winner": "VAFADAR"
+          },
           {
             "date": "28 Nov 26",
             "venue": "BAN",
@@ -1443,18 +1556,6 @@ export const races: Race[] = [
             "wt": "61.5",
             "odds": "8",
             "winner": "ESTELLE"
-          },
-          {
-            "date": "20 Jun 26",
-            "venue": "BAN",
-            "dist": "1200m",
-            "cls": "Class 4",
-            "pos": "6",
-            "field": "12",
-            "beaten": "9.25L",
-            "wt": "52.5",
-            "odds": "20",
-            "winner": "BRIGHT THUNDER"
           }
         ],
         "work": [
@@ -1497,12 +1598,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "20 / 18",
-        "last5": "4-7-4-7-11-.",
+        "last5": "7-4-7-11-7-.",
         "tissue": "24/1",
-        "rank": 6,
-        "verdict": "Last: 20 Nov 26 BAN 1200M 11/11 beaten 15 at 20 off 20, 50kg. 28 days out. HCP -20. Latest work 16 Jun BAN: Art Of Romance (Kiran Rai P), Big B (M Rajesh Kumar), 1-12 600 In 43 Former 3 Lengths Ahead.",
-        "similar": "Nearest trip: 20 Nov 26 BAN 1200M Class 4, 11/11 beaten 15 vs EBOTSE.",
+        "rank": 7,
+        "verdict": "Last: 18 Dec 26 BAN 1400M 7/8 beaten 18.25 at 6 off 18, 59kg. 0 days out. HCP -11. Latest work 16 Jun BAN: Art Of Romance (Kiran Rai P), Big B (M Rajesh Kumar), 1-12 600 In 43 Former 3 Lengths Ahead.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1400M Class 5, 7/8 beaten 18.25 vs VAFADAR.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1400m",
+            "cls": "Class 5",
+            "pos": "7",
+            "field": "8",
+            "beaten": "18.25L",
+            "wt": "59",
+            "odds": "6",
+            "winner": "VAFADAR"
+          },
           {
             "date": "20 Nov 26",
             "venue": "BAN",
@@ -1538,18 +1651,6 @@ export const races: Race[] = [
             "wt": "61",
             "odds": "7/2",
             "winner": "STAR HONOUR"
-          },
-          {
-            "date": "31 Jul 26",
-            "venue": "BAN",
-            "dist": "1600m",
-            "cls": "Class 5",
-            "pos": "7",
-            "field": "8",
-            "beaten": "7.75L",
-            "wt": "62",
-            "odds": "10",
-            "winner": "ESTELLE"
           }
         ],
         "work": [
@@ -1592,12 +1693,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "",
         "rtg": "2 / 2",
-        "last5": "7-7-5-4-4-.",
+        "last5": "7-5-4-4-8-.",
         "tissue": "24/1",
-        "rank": 5,
-        "verdict": "Last: 12 Dec 26 BAN 1200M 4/9 beaten 7 at 5 off 2, 52kg. 6 days out. HCP -14. Latest work 10 Nov BAN: Lorven'S Glory (Tauseef Ahmed), Alpha Legend (Kiran Rai P), 1-28 1200 To 600 In 42.5 Level Jump And Former 4 Lengths Ahead.",
-        "similar": "Nearest trip: 12 Dec 26 BAN 1200M Class 5, 4/9 beaten 7 vs FLAMINGO DREAM.",
+        "rank": 8,
+        "verdict": "Last: 18 Dec 26 BAN 1400M 8/8 beaten 31.75 at 10 off 2, 51kg. 0 days out. HCP -14. Latest work 10 Nov BAN: Lorven'S Glory (Tauseef Ahmed), Alpha Legend (Kiran Rai P), 1-28 1200 To 600 In 42.5 Level Jump And Former 4 Lengths Ahead.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1400M Class 5, 8/8 beaten 31.75 vs VAFADAR.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1400m",
+            "cls": "Class 5",
+            "pos": "8",
+            "field": "8",
+            "beaten": "31.75L",
+            "wt": "51",
+            "odds": "10",
+            "winner": "VAFADAR"
+          },
           {
             "date": "12 Dec 26",
             "venue": "BAN",
@@ -1633,18 +1746,6 @@ export const races: Race[] = [
             "wt": "51.5",
             "odds": "10",
             "winner": "LEGENDARY IMPACT"
-          },
-          {
-            "date": "17 Sep 26",
-            "venue": "MYS",
-            "dist": "1200m",
-            "cls": "Class 5",
-            "pos": "7",
-            "field": "12",
-            "beaten": "7.75L",
-            "wt": "52.5",
-            "odds": "7",
-            "winner": "N R I JETPOWER"
           }
         ],
         "work": [
@@ -1705,12 +1806,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BLK",
         "rtg": "32 / 30",
-        "last5": "7-1-6-10-6-.",
-        "tissue": "73/8",
-        "rank": 4,
-        "verdict": "Last: 24 Sep 26 MYS 1600M 6/12 beaten 9.25 at ? off 32, 58.5kg. 85 days out. HCP 17. Latest work 01 Sep BAN: Michiko (Kiran Rai P) 1-24.5 1200 To 600 In 44 Good Jump.",
-        "similar": "Nearest trip: 11 Jul 26 BAN 1400M Class 4, 6/11 beaten 4.75 vs LOTS OF LUCK.",
+        "last5": "1-6-10-6-7-.",
+        "tissue": "21/1",
+        "rank": 7,
+        "verdict": "Last: 18 Dec 26 BAN 1200M 7/8 beaten 11 at 20 off 30, 60kg. 0 days out. HCP 18. Latest work 01 Sep BAN: Michiko (Kiran Rai P) 1-24.5 1200 To 600 In 44 Good Jump.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 4, 7/8 beaten 11 vs AUGUSTO.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 4",
+            "pos": "7",
+            "field": "8",
+            "beaten": "11L",
+            "wt": "60",
+            "odds": "20",
+            "winner": "AUGUSTO"
+          },
           {
             "date": "24 Sep 26",
             "venue": "MYS",
@@ -1746,18 +1859,6 @@ export const races: Race[] = [
             "wt": "56",
             "odds": "10",
             "winner": "LOTS OF LUCK"
-          },
-          {
-            "date": "28 Jun 26",
-            "venue": "BAN",
-            "dist": "1600m",
-            "cls": "Class 5",
-            "pos": "1",
-            "field": "9",
-            "beaten": "won",
-            "wt": "59.5",
-            "odds": "75/100",
-            "winner": "MICHIKO"
           }
         ],
         "work": [
@@ -1800,12 +1901,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "",
         "rtg": "27 / 29",
-        "last5": "6-10-6-1-2-.",
-        "tissue": "23/5",
-        "rank": 3,
-        "verdict": "Last: 20 Nov 26 BAN 1300M 2/12 beaten 3 at 7 off 27, 56kg. 28 days out. HCP 23. Latest work 10 Dec BAN: Forever Royal (M Rajesh Kumar), Tiger Bay (Kiran Rai P), 1-35 1400 To 600 In 53 Level Jump And Former 5 Lengths Ahead.",
-        "similar": "Nearest trip: 20 Nov 26 BAN 1300M Class 4, 2/12 beaten 3 vs ZOBEL.",
+        "last5": "10-6-1-2-3-.",
+        "tissue": "17/5",
+        "rank": 2,
+        "verdict": "Last: 18 Dec 26 BAN 1200M 3/8 beaten 2 at 90/100 off 29, 59.5kg. 0 days out. HCP 34. Latest work 10 Dec BAN: Forever Royal (M Rajesh Kumar), Tiger Bay (Kiran Rai P), 1-35 1400 To 600 In 53 Level Jump And Former 5 Lengths Ahead.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 4, 3/8 beaten 2 vs AUGUSTO.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 4",
+            "pos": "3",
+            "field": "8",
+            "beaten": "2L",
+            "wt": "59.5",
+            "odds": "90/100",
+            "winner": "AUGUSTO"
+          },
           {
             "date": "20 Nov 26",
             "venue": "BAN",
@@ -1841,18 +1954,6 @@ export const races: Race[] = [
             "wt": "58.5",
             "odds": "4",
             "winner": "COSMIC QUEEN"
-          },
-          {
-            "date": "29 Nov 25",
-            "venue": "BAN",
-            "dist": "1400m",
-            "cls": "Class 4",
-            "pos": "10",
-            "field": "10",
-            "beaten": "19L",
-            "wt": "53",
-            "odds": "40",
-            "winner": "DON DP"
           }
         ],
         "work": [
@@ -1895,12 +1996,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "27 / 28",
-        "last5": "8-11-7-2-4-.",
-        "tissue": "91/8",
-        "rank": 5,
-        "verdict": "Last: 13 Nov 26 BAN 1400M 4/10 beaten 3.75 at 10 off 27, 53.5kg. 35 days out. HCP 15. Latest work 27 Oct BAN: Augusto (A R Pradeep), Victoria Moon (Anish Anamo Hangal), 1-30 1200 to 600 in 47.5 Level jump and former 2 lengths ahead.",
-        "similar": "Nearest trip: 13 Nov 26 BAN 1400M Class 4, 4/10 beaten 3.75 vs SCARLETTE LADY.",
+        "last5": "11-7-2-4-1-.",
+        "tissue": "71/10",
+        "rank": 3,
+        "verdict": "Last: 18 Dec 26 BAN 1200M 1/8 beaten won at 9/4 off 28, 59kg. 0 days out. HCP 28. Latest work 27 Oct BAN: Augusto (A R Pradeep), Victoria Moon (Anish Anamo Hangal), 1-30 1200 to 600 in 47.5 Level jump and former 2 lengths ahead.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 4, 1/8 beaten 0 vs AUGUSTO.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 4",
+            "pos": "1",
+            "field": "8",
+            "beaten": "won",
+            "wt": "59",
+            "odds": "9/4",
+            "winner": "AUGUSTO"
+          },
           {
             "date": "13 Nov 26",
             "venue": "BAN",
@@ -1936,18 +2049,6 @@ export const races: Race[] = [
             "wt": "55",
             "odds": "",
             "winner": "TIPPED OFF"
-          },
-          {
-            "date": "10 Sep 26",
-            "venue": "MYS",
-            "dist": "1600m",
-            "cls": "Class 5",
-            "pos": "0",
-            "field": "11",
-            "beaten": "0L",
-            "wt": "62.5",
-            "odds": "",
-            "winner": "HANIEL"
           }
         ],
         "work": [
@@ -1990,12 +2091,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "28 / 28",
-        "last5": "2-2-4-1-6-.",
-        "tissue": "127/10",
-        "rank": 6,
-        "verdict": "Last: 27 Nov 26 BAN 1100M 6/8 beaten 6.75 at 12 off 28, 54kg. 21 days out. HCP 14. Latest work 08 Dec BAN: Breeze Bluster (Suhas.k), Legendary Impact (V R Jagadeesh), 1-12 800/42.5 Former pushed and finished 2 length ahead",
-        "similar": "Nearest trip: 27 Nov 26 BAN 1100M Class 4, 6/8 beaten 6.75 vs AGRADOR.",
+        "last5": "2-4-1-6-5-.",
+        "tissue": "71/10",
+        "rank": 4,
+        "verdict": "Last: 18 Dec 26 BAN 1200M 5/8 beaten 4 at 10 off 28, 59kg. 0 days out. HCP 28. Latest work 08 Dec BAN: Breeze Bluster (Suhas.k), Legendary Impact (V R Jagadeesh), 1-12 800/42.5 Former pushed and finished 2 length ahead",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 4, 5/8 beaten 4 vs AUGUSTO.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 4",
+            "pos": "5",
+            "field": "8",
+            "beaten": "4L",
+            "wt": "59",
+            "odds": "10",
+            "winner": "AUGUSTO"
+          },
           {
             "date": "27 Nov 26",
             "venue": "BAN",
@@ -2031,18 +2144,6 @@ export const races: Race[] = [
             "wt": "59.5",
             "odds": "6",
             "winner": "HONEYPOT"
-          },
-          {
-            "date": "21 Jun 26",
-            "venue": "BAN",
-            "dist": "1200m",
-            "cls": "Class 5",
-            "pos": "2",
-            "field": "11",
-            "beaten": "0.5L",
-            "wt": "58",
-            "odds": "9/2",
-            "winner": "MY SOLITAIRE"
           }
         ],
         "work": [
@@ -2085,12 +2186,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BLK",
         "rtg": "26 / 27",
-        "last5": "6-6-1-5-2-.",
-        "tissue": "5/4",
+        "last5": "6-1-5-2-2-.",
+        "tissue": "6/5",
         "rank": 1,
-        "verdict": "Last: 27 Nov 26 BAN 1100M 2/8 beaten 0 at 9 off 26, 54.5kg. 21 days out. 3.5kg claim. HCP 32. Latest work 31 Oct BAN: Anzac Parade (D Patel), Whitney (Tousif Khan), 40 They Level.",
-        "similar": "Nearest trip: 27 Nov 26 BAN 1100M Class 4, 2/8 beaten 0 vs ZAYANA.",
+        "verdict": "Last: 18 Dec 26 BAN 1200M 2/8 beaten 0 at 6 off 27, 58.5kg. 0 days out. 3.5kg claim. HCP 41. Latest work 31 Oct BAN: Anzac Parade (D Patel), Whitney (Tousif Khan), 40 They Level.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 4, 2/8 beaten 0 vs AUGUSTO.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 4",
+            "pos": "2",
+            "field": "8",
+            "beaten": "0L",
+            "wt": "58.5",
+            "odds": "6",
+            "winner": "AUGUSTO"
+          },
           {
             "date": "27 Nov 26",
             "venue": "BAN",
@@ -2126,18 +2239,6 @@ export const races: Race[] = [
             "wt": "58",
             "odds": "10",
             "winner": "ANZAC PARADE"
-          },
-          {
-            "date": "16 Oct 26",
-            "venue": "MYS",
-            "dist": "1200m",
-            "cls": "Class 5",
-            "pos": "6",
-            "field": "12",
-            "beaten": "7.75L",
-            "wt": "59",
-            "odds": "10",
-            "winner": "LEGENDARY IMPACT"
           }
         ],
         "work": [
@@ -2180,12 +2281,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS",
         "rtg": "25 / 25",
-        "last5": "5-8-5-7-5-.",
+        "last5": "8-5-7-5-6-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 11 Dec 26 BAN 1100M 5/9 beaten 14.75 at 15 off 25, 54kg. 7 days out. HCP -4. Latest work 01 Sep BAN: Dr Ash (M Naveen) 1-34 1200 To 600 In 47 Good Jump.",
-        "similar": "Nearest trip: 11 Dec 26 BAN 1100M Class 4, 5/9 beaten 14.75 vs ZAKHAROVA.",
+        "verdict": "Last: 18 Dec 26 BAN 1200M 6/8 beaten 8.25 at 10 off 25, 57.5kg. 0 days out. HCP 14. Latest work 01 Sep BAN: Dr Ash (M Naveen) 1-34 1200 To 600 In 47 Good Jump.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 4, 6/8 beaten 8.25 vs AUGUSTO.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 4",
+            "pos": "6",
+            "field": "8",
+            "beaten": "8.25L",
+            "wt": "57.5",
+            "odds": "10",
+            "winner": "AUGUSTO"
+          },
           {
             "date": "11 Dec 26",
             "venue": "BAN",
@@ -2221,18 +2334,6 @@ export const races: Race[] = [
             "wt": "58.5",
             "odds": "12",
             "winner": "FLAVIANUS"
-          },
-          {
-            "date": "19 Jul 26",
-            "venue": "BAN",
-            "dist": "1200m",
-            "cls": "Class 4",
-            "pos": "8",
-            "field": "9",
-            "beaten": "13.5L",
-            "wt": "53.5",
-            "odds": "30",
-            "winner": "VIBRANT QUEEN"
           }
         ],
         "work": [
@@ -2269,18 +2370,30 @@ export const races: Race[] = [
         "age": "5y b g",
         "pedigree": "Multitude - Usha",
         "trainer": "Md Sajid Qureshi",
-        "jockey": "Akshay Kumar",
+        "jockey": "Withdrawn",
         "wt": "57",
         "al": "",
         "shoes": "A",
         "eq": "TS-HD",
         "rtg": "24 / 24",
         "last5": "8-5-3-2-3-.",
-        "tissue": "19/8",
-        "rank": 2,
-        "verdict": "Last: 13 Nov 26 BAN 1400M 3/10 beaten 7.25 at 6 off 24, 62kg. 35 days out. HCP 28. Latest work 14 Dec BAN: Carter (Md Tahlib), N R I Supremepower (Sameer Qureshi), 1-12.5 600/44 They moved well",
-        "similar": "Nearest trip: 13 Nov 26 BAN 1400M Class 5, 3/10 beaten 7.25 vs THE GOLDEN DREAM.",
+        "tissue": "71/10",
+        "rank": 5,
+        "verdict": "Last: 18 Dec 26 BAN 1200M 0/8 beaten 0 at ? off 24, 57kg. 0 days out. HCP 28. Latest work 14 Dec BAN: Carter (Md Tahlib), N R I Supremepower (Sameer Qureshi), 1-12.5 600/44 They moved well",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 4, 0/8 beaten 0 vs AUGUSTO.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 4",
+            "pos": "0",
+            "field": "8",
+            "beaten": "0L",
+            "wt": "57",
+            "odds": "",
+            "winner": "AUGUSTO"
+          },
           {
             "date": "13 Nov 26",
             "venue": "BAN",
@@ -2316,18 +2429,6 @@ export const races: Race[] = [
             "wt": "60",
             "odds": "7/4",
             "winner": "DESERT SHIELD"
-          },
-          {
-            "date": "31 Jul 26",
-            "venue": "BAN",
-            "dist": "1600m",
-            "cls": "Class 5",
-            "pos": "5",
-            "field": "8",
-            "beaten": "6.25L",
-            "wt": "61",
-            "odds": "3",
-            "winner": "ESTELLE"
           }
         ],
         "work": [
@@ -2370,12 +2471,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-BB-HB",
         "rtg": "26 / 24",
-        "last5": "7-2-10-4-5-.",
-        "tissue": "24/1",
-        "rank": 7,
-        "verdict": "Last: 13 Nov 26 BAN 1200M 5/11 beaten 11.75 at 30 off 26, 53kg. 35 days out. HCP -1. Latest work 10 Dec BAN: Divo (Chethan Kalay) 1-43 1400 To 600 In 59 Jumped Out Well.",
-        "similar": "Nearest trip: 13 Nov 26 BAN 1200M Class 4, 5/11 beaten 11.75 vs BORN TO RISE.",
+        "last5": "2-10-4-5-4-.",
+        "tissue": "99/8",
+        "rank": 6,
+        "verdict": "Last: 18 Dec 26 BAN 1200M 4/8 beaten 2.75 at 5 off 24, 57kg. 0 days out. HCP 23. Latest work 10 Dec BAN: Divo (Chethan Kalay) 1-43 1400 To 600 In 59 Jumped Out Well.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 4, 4/8 beaten 2.75 vs AUGUSTO.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 4",
+            "pos": "4",
+            "field": "8",
+            "beaten": "2.75L",
+            "wt": "57",
+            "odds": "5",
+            "winner": "AUGUSTO"
+          },
           {
             "date": "13 Nov 26",
             "venue": "BAN",
@@ -2411,18 +2524,6 @@ export const races: Race[] = [
             "wt": "55.5",
             "odds": "10",
             "winner": "DONCASTER BELLE"
-          },
-          {
-            "date": "04 Jul 26",
-            "venue": "BAN",
-            "dist": "1400m",
-            "cls": "Class 5",
-            "pos": "2",
-            "field": "9",
-            "beaten": "3.25L",
-            "wt": "62",
-            "odds": "12",
-            "winner": "VORFREUDE"
           }
         ],
         "work": [
@@ -2483,12 +2584,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "103 / 103",
-        "last5": "3-8-2-4-3-.",
+        "last5": "8-2-4-3-2-.",
         "tissue": "1/4",
         "rank": 1,
-        "verdict": "Last: 20 Nov 26 BAN 1200M 3/8 beaten 2.75 at 20 off 103, 54kg. 28 days out. 1.5kg claim. HCP 99. Latest work 12 Dec BAN: Ricardo (Antony Raj) 1-28 1000/1-11.5, 600/42 Good",
-        "similar": "Nearest trip: 20 Nov 26 BAN 1200M For Horses, 3/8 beaten 2.75 vs MONEY BAGS.",
+        "verdict": "Last: 18 Dec 26 BAN 1200M 2/3 beaten 0.5 at 68/100 off 103, 61.5kg. 0 days out. 1.5kg claim. HCP 118. Latest work 12 Dec BAN: Ricardo (Antony Raj) 1-28 1000/1-11.5, 600/42 Good",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 1, 2/3 beaten 0.5 vs PROMISEOFTHEFUTURE.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 1",
+            "pos": "2",
+            "field": "3",
+            "beaten": "0.5L",
+            "wt": "61.5",
+            "odds": "68/100",
+            "winner": "PROMISEOFTHEFUTURE"
+          },
           {
             "date": "20 Nov 26",
             "venue": "BAN",
@@ -2524,18 +2637,6 @@ export const races: Race[] = [
             "wt": "61.5",
             "odds": "9",
             "winner": "REGAL REALITY"
-          },
-          {
-            "date": "12 Jul 26",
-            "venue": "BAN",
-            "dist": "1200m",
-            "cls": "Class 1",
-            "pos": "8",
-            "field": "12",
-            "beaten": "5.75L",
-            "wt": "62.5",
-            "odds": "8",
-            "winner": "MASATO"
           }
         ],
         "work": [
@@ -2578,12 +2679,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "0 / 92",
-        "last5": "4-3-2-1-5-.",
-        "tissue": "53/4",
-        "rank": 3,
-        "verdict": "Last: 25 Sep 26 MYS 1600M 0/9 beaten 0 at ? off 92, 54kg. 84 days out. HCP 72. Latest work 08 Dec BAN: Promiseofthefuture (Rozario) 1-25.5 600/44 Good jump",
-        "similar": "Nearest trip: 10 May 26 BAN 1300M Class 2, 3/7 beaten 5 vs EFFICACY.",
+        "last5": "3-2-1-5-1-.",
+        "tissue": "23/2",
+        "rank": 2,
+        "verdict": "Last: 18 Dec 26 BAN 1200M 1/3 beaten won at 12 off 92, 56kg. 0 days out. HCP 92. Latest work 08 Dec BAN: Promiseofthefuture (Rozario) 1-25.5 600/44 Good jump",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 1, 1/3 beaten 0 vs PROMISEOFTHEFUTURE.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 1",
+            "pos": "1",
+            "field": "3",
+            "beaten": "won",
+            "wt": "56",
+            "odds": "12",
+            "winner": "PROMISEOFTHEFUTURE"
+          },
           {
             "date": "25 Sep 26",
             "venue": "MYS",
@@ -2619,18 +2732,6 @@ export const races: Race[] = [
             "wt": "50",
             "odds": "11/10",
             "winner": "PROMISEOFTHEFUTURE"
-          },
-          {
-            "date": "30 May 26",
-            "venue": "BAN",
-            "dist": "1600m",
-            "cls": "Class 1",
-            "pos": "2",
-            "field": "5",
-            "beaten": "4L",
-            "wt": "50",
-            "odds": "6",
-            "winner": "MIRACLE STAR"
           }
         ],
         "work": [
@@ -2673,12 +2774,24 @@ export const races: Race[] = [
         "shoes": "A",
         "eq": "TS-CNB",
         "rtg": "97 / 92",
-        "last5": "3-1-5-1-6-.",
-        "tissue": "107/10",
-        "rank": 2,
-        "verdict": "Last: 30 Aug 26 HYD 1400M 6/9 beaten 4.75 at 20 off 97, 50kg. 110 days out. HCP 74. Latest work 06 Dec BAN: Regal Reality (Shreyas Singh) 1-43 1200 In 1-27 1000 In 1-12 600 In 43 Moved Well.",
-        "similar": "Nearest trip: 30 Aug 26 HYD 1400M Class 1, 6/9 beaten 4.75 vs ECHOES OF TIME.",
+        "last5": "1-5-1-6-3-.",
+        "tissue": "109/5",
+        "rank": 3,
+        "verdict": "Last: 18 Dec 26 BAN 1200M 3/3 beaten 4 at 5/2 off 92, 56kg. 0 days out. HCP 86. Latest work 06 Dec BAN: Regal Reality (Shreyas Singh) 1-43 1200 In 1-27 1000 In 1-12 600 In 43 Moved Well.",
+        "similar": "Nearest trip: 18 Dec 26 BAN 1200M Class 1, 3/3 beaten 4 vs PROMISEOFTHEFUTURE.",
         "form": [
+          {
+            "date": "18 Dec 26",
+            "venue": "BAN",
+            "dist": "1200m",
+            "cls": "Class 1",
+            "pos": "3",
+            "field": "3",
+            "beaten": "4L",
+            "wt": "56",
+            "odds": "5/2",
+            "winner": "PROMISEOFTHEFUTURE"
+          },
           {
             "date": "30 Aug 26",
             "venue": "HYD",
@@ -2714,18 +2827,6 @@ export const races: Race[] = [
             "wt": "50",
             "odds": "18/10",
             "winner": "MASATO"
-          },
-          {
-            "date": "17 May 26",
-            "venue": "BAN",
-            "dist": "1200m",
-            "cls": "Class 2",
-            "pos": "1",
-            "field": "6",
-            "beaten": "won",
-            "wt": "57.5",
-            "odds": "42/100",
-            "winner": "REGAL REALITY"
           }
         ],
         "work": [
@@ -5434,7 +5535,7 @@ export const SHEET: SheetMeeting = {
       "no": 1,
       "official": 64,
       "name": "The Seattle Slew Plate",
-      "class": "Maiden / Maiden Horses 2 Years Old Only",
+      "class": "Maiden / Maiden Horses 2 Years Old Only (No allowance can be claimed)",
       "dist": "1300m",
       "distM": 1300,
       "time": "01:30 PM",
@@ -5463,25 +5564,29 @@ export const SHEET: SheetMeeting = {
             "lto": "###"
           },
           "l1": {
-            "days": null,
-            "card": "",
-            "pos": "###",
-            "odds": null,
-            "btl": null,
-            "lto": "###"
+            "days": 0,
+            "card": "64",
+            "pos": 2,
+            "odds": "5/2",
+            "btl": 3.75,
+            "lto": 22,
+            "distM": 1300,
+            "rtg": null,
+            "cls": "Maiden",
+            "wt": 56
           },
           "nty": null,
-          "open": null,
-          "tissue": "16/5",
-          "rank": 1,
-          "speed": null,
-          "track": 40,
-          "distDelta": null,
-          "wtDelta": null,
+          "open": 2.5,
+          "tissue": "2/1",
+          "rank": 2,
+          "speed": 12.31,
+          "track": 85,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Maiden",
-          "hcp": 0,
-          "dp": null,
-          "days": null,
+          "hcp": 22,
+          "dp": 0,
+          "days": 0,
           "tone": "pick",
           "hcpKg": 0
         },
@@ -5506,26 +5611,30 @@ export const SHEET: SheetMeeting = {
             "lto": "###"
           },
           "l1": {
-            "days": null,
-            "card": "",
-            "pos": "###",
-            "odds": null,
-            "btl": null,
-            "lto": "###"
+            "days": 0,
+            "card": "64",
+            "pos": 4,
+            "odds": "20",
+            "btl": 17,
+            "lto": -7,
+            "distM": 1300,
+            "rtg": null,
+            "cls": "Maiden",
+            "wt": 56
           },
           "nty": null,
-          "open": null,
-          "tissue": "16/5",
-          "rank": 2,
-          "speed": null,
-          "track": 40,
-          "distDelta": null,
-          "wtDelta": null,
+          "open": 6,
+          "tissue": "24/1",
+          "rank": 5,
+          "speed": 12.99,
+          "track": 85,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Maiden",
-          "hcp": 0,
-          "dp": null,
-          "days": null,
-          "tone": "pick",
+          "hcp": -7,
+          "dp": 0,
+          "days": 0,
+          "tone": "plain",
           "hcpKg": 0
         },
         {
@@ -5549,26 +5658,30 @@ export const SHEET: SheetMeeting = {
             "lto": "###"
           },
           "l1": {
-            "days": null,
-            "card": "",
-            "pos": "###",
+            "days": 0,
+            "card": "64",
+            "pos": 0,
             "odds": null,
-            "btl": null,
-            "lto": "###"
+            "btl": 0,
+            "lto": "###",
+            "distM": 1300,
+            "rtg": null,
+            "cls": "Maiden",
+            "wt": 56
           },
           "nty": null,
           "open": null,
-          "tissue": "16/5",
-          "rank": 3,
+          "tissue": "24/1",
+          "rank": 4,
           "speed": null,
-          "track": 40,
-          "distDelta": null,
-          "wtDelta": null,
+          "track": 85,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Maiden",
           "hcp": 0,
-          "dp": null,
-          "days": null,
-          "tone": "pick",
+          "dp": 0,
+          "days": 0,
+          "tone": "plain",
           "hcpKg": 0
         },
         {
@@ -5592,26 +5705,30 @@ export const SHEET: SheetMeeting = {
             "lto": "###"
           },
           "l1": {
-            "days": null,
-            "card": "",
-            "pos": "###",
-            "odds": null,
-            "btl": null,
-            "lto": "###"
+            "days": 0,
+            "card": "64",
+            "pos": 3,
+            "odds": "20",
+            "btl": 11.25,
+            "lto": 6,
+            "distM": 1300,
+            "rtg": null,
+            "cls": "Maiden",
+            "wt": 56
           },
           "nty": null,
-          "open": null,
-          "tissue": "16/5",
-          "rank": 4,
-          "speed": null,
-          "track": 40,
-          "distDelta": null,
-          "wtDelta": null,
+          "open": 8,
+          "tissue": "69/5",
+          "rank": 3,
+          "speed": 12.7,
+          "track": 85,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Maiden",
-          "hcp": 0,
-          "dp": null,
-          "days": null,
-          "tone": "plain",
+          "hcp": 6,
+          "dp": 0,
+          "days": 0,
+          "tone": "pick",
           "hcpKg": 0
         },
         {
@@ -5635,41 +5752,55 @@ export const SHEET: SheetMeeting = {
             "lto": "###"
           },
           "l1": {
-            "days": null,
-            "card": "",
-            "pos": "###",
-            "odds": null,
-            "btl": null,
-            "lto": "###"
+            "days": 0,
+            "card": "64",
+            "pos": 1,
+            "odds": "70/100",
+            "btl": 0,
+            "lto": 30,
+            "distM": 1300,
+            "rtg": null,
+            "cls": "Maiden",
+            "wt": 54.5
           },
           "nty": null,
-          "open": null,
-          "tissue": "16/5",
-          "rank": 5,
-          "speed": null,
-          "track": 40,
-          "distDelta": null,
-          "wtDelta": null,
+          "open": 0.6,
+          "tissue": "3/8",
+          "rank": 1,
+          "speed": 12.12,
+          "track": 85,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Maiden",
-          "hcp": 0,
-          "dp": null,
-          "days": null,
-          "tone": "plain",
+          "hcp": 30,
+          "dp": 0,
+          "days": 0,
+          "tone": "pick",
           "hcpKg": 0
         }
       ],
       "picks": {
-        "win": 1,
-        "plc": 2,
-        "upset": 3,
-        "lto": [],
-        "hcpRtg": [
+        "win": 5,
+        "plc": 1,
+        "upset": 4,
+        "lto": [
+          5,
           1,
-          2,
-          3,
-          4
+          4,
+          2
         ],
-        "speed": []
+        "hcpRtg": [
+          5,
+          1,
+          4,
+          3
+        ],
+        "speed": [
+          5,
+          1,
+          4,
+          2
+        ]
       }
     },
     {
@@ -5697,18 +5828,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 35,
           "rtgCh": 5,
           "l2": {
-            "days": 55,
-            "card": "100",
-            "pos": 8,
-            "odds": "20",
-            "btl": 8.25,
-            "lto": 14,
-            "distM": 1200,
-            "rtg": 30,
-            "cls": "Maiden",
-            "wt": 56
-          },
-          "l1": {
             "days": 20,
             "card": "35",
             "pos": 2,
@@ -5720,19 +5839,31 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 57
           },
+          "l1": {
+            "days": 0,
+            "card": "65",
+            "pos": 1,
+            "odds": "5/2",
+            "btl": 0,
+            "lto": 35,
+            "distM": 1600,
+            "rtg": 35,
+            "cls": "Maiden",
+            "wt": 57
+          },
           "nty": null,
-          "open": null,
-          "tissue": "33/5",
-          "rank": 4,
-          "speed": 12.33,
+          "open": 3.5,
+          "tissue": "1/2",
+          "rank": 1,
+          "speed": 12.03,
           "track": 85,
-          "distDelta": -400,
+          "distDelta": 0,
           "wtDelta": 0,
           "cls": "Maiden",
-          "hcp": 21,
-          "dp": 3,
-          "days": 20,
-          "tone": "plain",
+          "hcp": 35,
+          "dp": 0,
+          "days": 0,
+          "tone": "pick",
           "hcpKg": 0
         },
         {
@@ -5748,18 +5879,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 33,
           "rtgCh": 0,
           "l2": {
-            "days": 91,
-            "card": "41",
-            "pos": 2,
-            "odds": "10",
-            "btl": 2,
-            "lto": 25,
-            "distM": 1400,
-            "rtg": 30,
-            "cls": "Class 4",
-            "wt": 55
-          },
-          "l1": {
             "days": 35,
             "card": "12",
             "pos": 2,
@@ -5771,18 +5890,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 57
           },
+          "l1": {
+            "days": 0,
+            "card": "65",
+            "pos": 5,
+            "odds": "6",
+            "btl": 8.25,
+            "lto": 11,
+            "distM": 1600,
+            "rtg": 33,
+            "cls": "Maiden",
+            "wt": 57
+          },
           "nty": null,
-          "open": null,
-          "tissue": "37/4",
-          "rank": 5,
-          "speed": 12.47,
+          "open": 5,
+          "tissue": "15/1",
+          "rank": 4,
+          "speed": 12.38,
           "track": 85,
           "distDelta": 0,
           "wtDelta": 0,
           "cls": "Maiden",
-          "hcp": 18,
-          "dp": 5,
-          "days": 35,
+          "hcp": 11,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         },
@@ -5799,14 +5930,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 30,
           "rtgCh": 0,
           "l2": {
-            "days": null,
-            "card": "",
-            "pos": "###",
-            "odds": null,
-            "btl": null,
-            "lto": "###"
-          },
-          "l1": {
             "days": 21,
             "card": "25",
             "pos": 6,
@@ -5818,18 +5941,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 57
           },
+          "l1": {
+            "days": 0,
+            "card": "65",
+            "pos": 7,
+            "odds": "12",
+            "btl": 10.25,
+            "lto": 3,
+            "distM": 1600,
+            "rtg": 30,
+            "cls": "Maiden",
+            "wt": 57
+          },
           "nty": null,
-          "open": null,
+          "open": 8,
           "tissue": "24/1",
-          "rank": 8,
-          "speed": 13,
+          "rank": 7,
+          "speed": 12.47,
           "track": 85,
-          "distDelta": -200,
+          "distDelta": 0,
           "wtDelta": 0,
           "cls": "Maiden",
-          "hcp": -6,
-          "dp": 3,
-          "days": 21,
+          "hcp": 3,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         },
@@ -5846,18 +5981,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 32,
           "rtgCh": 2,
           "l2": {
-            "days": 85,
-            "card": "48",
-            "pos": 5,
-            "odds": null,
-            "btl": 8.5,
-            "lto": 14,
-            "distM": 1600,
-            "rtg": 30,
-            "cls": "Class 4",
-            "wt": 57.5
-          },
-          "l1": {
             "days": 20,
             "card": "34",
             "pos": 2,
@@ -5869,19 +5992,31 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 59
           },
+          "l1": {
+            "days": 0,
+            "card": "65",
+            "pos": 4,
+            "odds": "4",
+            "btl": 8.25,
+            "lto": 10,
+            "distM": 1600,
+            "rtg": 32,
+            "cls": "Maiden",
+            "wt": 57
+          },
           "nty": null,
-          "open": null,
-          "tissue": "11/10",
-          "rank": 1,
-          "speed": 12.3,
+          "open": 2.75,
+          "tissue": "167/10",
+          "rank": 5,
+          "speed": 12.38,
           "track": 85,
           "distDelta": 0,
-          "wtDelta": -2,
-          "cls": "Class 4",
-          "hcp": 34,
-          "dp": 3,
-          "days": 20,
-          "tone": "pick",
+          "wtDelta": 0,
+          "cls": "Maiden",
+          "hcp": 10,
+          "dp": 0,
+          "days": 0,
+          "tone": "plain",
           "hcpKg": 0
         },
         {
@@ -5897,18 +6032,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 31,
           "rtgCh": 0,
           "l2": {
-            "days": 55,
-            "card": "104",
-            "pos": 8,
-            "odds": "50",
-            "btl": 16.25,
-            "lto": -20,
-            "distM": 2000,
-            "rtg": 31,
-            "cls": "Term Race",
-            "wt": 56
-          },
-          "l1": {
             "days": 20,
             "card": "34",
             "pos": 5,
@@ -5920,19 +6043,31 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 59.5
           },
+          "l1": {
+            "days": 0,
+            "card": "65",
+            "pos": 2,
+            "odds": "10",
+            "btl": 2.5,
+            "lto": 24,
+            "distM": 1600,
+            "rtg": 31,
+            "cls": "Maiden",
+            "wt": 57
+          },
           "nty": null,
           "open": null,
-          "tissue": "24/1",
-          "rank": 7,
-          "speed": 12.77,
+          "tissue": "27/8",
+          "rank": 2,
+          "speed": 12.14,
           "track": 85,
           "distDelta": 0,
-          "wtDelta": -2.5,
-          "cls": "Class 4",
-          "hcp": 6,
-          "dp": 3,
-          "days": 20,
-          "tone": "plain",
+          "wtDelta": 0,
+          "cls": "Maiden",
+          "hcp": 24,
+          "dp": 0,
+          "days": 0,
+          "tone": "pick",
           "hcpKg": 0
         },
         {
@@ -5948,14 +6083,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 27,
           "rtgCh": null,
           "l2": {
-            "days": null,
-            "card": "",
-            "pos": "###",
-            "odds": null,
-            "btl": null,
-            "lto": "###"
-          },
-          "l1": {
             "days": 28,
             "card": "19",
             "pos": 0,
@@ -5967,19 +6094,31 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 56
           },
+          "l1": {
+            "days": 0,
+            "card": "65",
+            "pos": 8,
+            "odds": "8",
+            "btl": 13,
+            "lto": -8,
+            "distM": 1600,
+            "rtg": 27,
+            "cls": "Maiden",
+            "wt": 55.5
+          },
           "nty": null,
-          "open": null,
-          "tissue": "16/5",
-          "rank": 2,
-          "speed": null,
+          "open": 7,
+          "tissue": "24/1",
+          "rank": 8,
+          "speed": 12.59,
           "track": 85,
-          "distDelta": -300,
-          "wtDelta": -0.5,
-          "cls": "Class 4",
-          "hcp": 27,
-          "dp": 4,
-          "days": 28,
-          "tone": "pick",
+          "distDelta": 0,
+          "wtDelta": 0,
+          "cls": "Maiden",
+          "hcp": -8,
+          "dp": 0,
+          "days": 0,
+          "tone": "plain",
           "hcpKg": 0
         },
         {
@@ -5995,18 +6134,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 27,
           "rtgCh": 0,
           "l2": {
-            "days": 145,
-            "card": "173",
-            "pos": 8,
-            "odds": "20",
-            "btl": 39.75,
-            "lto": "###",
-            "distM": 1200,
-            "rtg": null,
-            "cls": "Maiden",
-            "wt": 54.5
-          },
-          "l1": {
             "days": 20,
             "card": "35",
             "pos": 6,
@@ -6018,18 +6145,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 55.5
           },
+          "l1": {
+            "days": 0,
+            "card": "65",
+            "pos": 6,
+            "odds": "20",
+            "btl": 8.25,
+            "lto": 5,
+            "distM": 1600,
+            "rtg": 27,
+            "cls": "Maiden",
+            "wt": 55.5
+          },
           "nty": null,
           "open": null,
           "tissue": "24/1",
           "rank": 6,
-          "speed": 12.65,
+          "speed": 12.39,
           "track": 85,
-          "distDelta": -400,
+          "distDelta": 0,
           "wtDelta": 0,
           "cls": "Maiden",
-          "hcp": 7,
-          "dp": 3,
-          "days": 20,
+          "hcp": 5,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         },
@@ -6046,18 +6185,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 30,
           "rtgCh": 1,
           "l2": {
-            "days": 40,
-            "card": "6",
-            "pos": 4,
-            "odds": "12",
-            "btl": 13.5,
-            "lto": -3,
-            "distM": 1400,
-            "rtg": 29,
-            "cls": "Maiden",
-            "wt": 55.5
-          },
-          "l1": {
             "days": 20,
             "card": "37",
             "pos": 3,
@@ -6069,41 +6196,53 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 54.5
           },
+          "l1": {
+            "days": 0,
+            "card": "65",
+            "pos": 3,
+            "odds": "11/2",
+            "btl": 5.5,
+            "lto": 15,
+            "distM": 1600,
+            "rtg": 30,
+            "cls": "Maiden",
+            "wt": 55.5
+          },
           "nty": null,
-          "open": null,
-          "tissue": "37/8",
+          "open": 5,
+          "tissue": "39/4",
           "rank": 3,
-          "speed": 12.43,
+          "speed": 12.26,
           "track": 85,
           "distDelta": 0,
-          "wtDelta": 1,
-          "cls": "Class 4",
-          "hcp": 24,
-          "dp": 3,
-          "days": 20,
+          "wtDelta": 0,
+          "cls": "Maiden",
+          "hcp": 15,
+          "dp": 0,
+          "days": 0,
           "tone": "pick",
           "hcpKg": 0
         }
       ],
       "picks": {
-        "win": 4,
-        "plc": 6,
+        "win": 1,
+        "plc": 5,
         "upset": 8,
         "lto": [
-          4,
-          8,
           1,
+          5,
+          8,
           2
         ],
         "hcpRtg": [
-          4,
-          6,
+          1,
+          5,
           8,
-          1
+          2
         ],
         "speed": [
-          4,
           1,
+          5,
           8,
           2
         ]
@@ -6134,18 +6273,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 25,
           "rtgCh": -4,
           "l2": {
-            "days": 21,
-            "card": "24",
-            "pos": 7,
-            "odds": "15",
-            "btl": 4.25,
-            "lto": 23,
-            "distM": 1100,
-            "rtg": 29,
-            "cls": "Class 4",
-            "wt": 56
-          },
-          "l1": {
             "days": 7,
             "card": "53",
             "pos": 10,
@@ -6157,19 +6284,31 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 54.5
           },
+          "l1": {
+            "days": 0,
+            "card": "66",
+            "pos": 6,
+            "odds": "12",
+            "btl": 12.5,
+            "lto": 18,
+            "distM": 1400,
+            "rtg": 25,
+            "cls": "Class 5",
+            "wt": 62.5
+          },
           "nty": null,
           "open": null,
-          "tissue": "13/4",
-          "rank": 3,
-          "speed": 14.19,
+          "tissue": "119/10",
+          "rank": 5,
+          "speed": 12.81,
           "track": 85,
-          "distDelta": -300,
-          "wtDelta": 8,
-          "cls": "Class 4",
-          "hcp": 23,
-          "dp": 1,
-          "days": 7,
-          "tone": "pick",
+          "distDelta": 0,
+          "wtDelta": 0,
+          "cls": "Class 5",
+          "hcp": 18,
+          "dp": 0,
+          "days": 0,
+          "tone": "plain",
           "hcpKg": 0.5
         },
         {
@@ -6185,18 +6324,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 23,
           "rtgCh": 1,
           "l2": {
-            "days": 141,
-            "card": "183",
-            "pos": 3,
-            "odds": "70/100",
-            "btl": 0.75,
-            "lto": 35,
-            "distM": 1200,
-            "rtg": 21,
-            "cls": "Class 5",
-            "wt": 60.5
-          },
-          "l1": {
             "days": 40,
             "card": "1",
             "pos": 3,
@@ -6208,18 +6335,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 61
           },
+          "l1": {
+            "days": 0,
+            "card": "66",
+            "pos": 3,
+            "odds": "10",
+            "btl": 5.5,
+            "lto": 30,
+            "distM": 1400,
+            "rtg": 23,
+            "cls": "Class 5",
+            "wt": 61.5
+          },
           "nty": null,
-          "open": null,
-          "tissue": "11/8",
-          "rank": 1,
-          "speed": 13.01,
+          "open": 4,
+          "tissue": "29/10",
+          "rank": 2,
+          "speed": 12.48,
           "track": 85,
-          "distDelta": -200,
-          "wtDelta": 0.5,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 5",
-          "hcp": 29,
-          "dp": 6,
-          "days": 40,
+          "hcp": 30,
+          "dp": 0,
+          "days": 0,
           "tone": "pick",
           "hcpKg": 0
         },
@@ -6236,18 +6375,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 23,
           "rtgCh": -2,
           "l2": {
-            "days": 208,
-            "card": "49",
-            "pos": 9,
-            "odds": "20",
-            "btl": 26.75,
-            "lto": "###",
-            "distM": 1600,
-            "rtg": 25,
-            "cls": "Class 4",
-            "wt": 52.5
-          },
-          "l1": {
             "days": 187,
             "card": "88",
             "pos": 6,
@@ -6259,19 +6386,31 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 62.5
           },
+          "l1": {
+            "days": 0,
+            "card": "66",
+            "pos": 4,
+            "odds": "12",
+            "btl": 8.75,
+            "lto": 22,
+            "distM": 1400,
+            "rtg": 23,
+            "cls": "Class 5",
+            "wt": 61.5
+          },
           "nty": null,
           "open": null,
-          "tissue": "6/1",
+          "tissue": "61/8",
           "rank": 4,
-          "speed": 13.49,
+          "speed": 12.63,
           "track": 85,
-          "distDelta": 200,
-          "wtDelta": -1,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 5",
-          "hcp": 18,
-          "dp": 27,
-          "days": 187,
-          "tone": "risk",
+          "hcp": 22,
+          "dp": 0,
+          "days": 0,
+          "tone": "plain",
           "hcpKg": 0
         },
         {
@@ -6287,18 +6426,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 23,
           "rtgCh": 3,
           "l2": {
-            "days": 195,
-            "card": "70",
-            "pos": 5,
-            "odds": "7/2",
-            "btl": 8.25,
-            "lto": 21,
-            "distM": 1400,
-            "rtg": 22,
-            "cls": "Class 5",
-            "wt": 61
-          },
-          "l1": {
             "days": 63,
             "card": "97",
             "pos": 2,
@@ -6310,18 +6437,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 60
           },
+          "l1": {
+            "days": 0,
+            "card": "66",
+            "pos": 1,
+            "odds": "85/100",
+            "btl": 0,
+            "lto": 23,
+            "distM": 1400,
+            "rtg": 23,
+            "cls": "Class 5",
+            "wt": 61.5
+          },
           "nty": null,
-          "open": null,
-          "tissue": "8/5",
-          "rank": 2,
-          "speed": 12.7,
-          "track": 70,
+          "open": 1.2,
+          "tissue": "34/5",
+          "rank": 3,
+          "speed": 12.21,
+          "track": 85,
           "distDelta": 0,
-          "wtDelta": 1.5,
+          "wtDelta": 0,
           "cls": "Class 5",
-          "hcp": 28,
-          "dp": 9,
-          "days": 63,
+          "hcp": 23,
+          "dp": 0,
+          "days": 0,
           "tone": "pick",
           "hcpKg": 0
         },
@@ -6338,18 +6477,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 22,
           "rtgCh": 0,
           "l2": {
-            "days": 71,
-            "card": "72",
-            "pos": 0,
-            "odds": null,
-            "btl": 0,
-            "lto": "###",
-            "distM": 1600,
-            "rtg": 22,
-            "cls": "Class 5",
-            "wt": 61
-          },
-          "l1": {
             "days": 63,
             "card": "94",
             "pos": 7,
@@ -6361,20 +6488,32 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 61
           },
+          "l1": {
+            "days": 0,
+            "card": "66",
+            "pos": 2,
+            "odds": "9",
+            "btl": 4.25,
+            "lto": 31,
+            "distM": 1400,
+            "rtg": 22,
+            "cls": "Class 5",
+            "wt": 61
+          },
           "nty": null,
-          "open": null,
-          "tissue": "24/1",
-          "rank": 8,
-          "speed": 13.63,
-          "track": 70,
+          "open": 5,
+          "tissue": "3/4",
+          "rank": 1,
+          "speed": 12.41,
+          "track": 85,
           "distDelta": 0,
           "wtDelta": 0,
           "cls": "Class 5",
-          "hcp": null,
-          "dp": 9,
-          "days": 63,
-          "tone": "plain",
-          "hcpKg": null
+          "hcp": 38,
+          "dp": 0,
+          "days": 0,
+          "tone": "pick",
+          "hcpKg": -3.5
         },
         {
           "cloth": 6,
@@ -6389,18 +6528,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 21,
           "rtgCh": -2,
           "l2": {
-            "days": 35,
-            "card": "11",
-            "pos": 8,
-            "odds": "30",
-            "btl": 14.5,
-            "lto": -13,
-            "distM": 1200,
-            "rtg": 23,
-            "cls": "Class 4",
-            "wt": 51.5
-          },
-          "l1": {
             "days": 20,
             "card": "34",
             "pos": 7,
@@ -6412,18 +6539,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 55.5
           },
+          "l1": {
+            "days": 0,
+            "card": "66",
+            "pos": 5,
+            "odds": "15",
+            "btl": 11.25,
+            "lto": 12,
+            "distM": 1400,
+            "rtg": 21,
+            "cls": "Class 5",
+            "wt": 60.5
+          },
           "nty": null,
           "open": null,
-          "tissue": "24/1",
-          "rank": 7,
-          "speed": 12.93,
+          "tissue": "45/2",
+          "rank": 6,
+          "speed": 12.75,
           "track": 85,
-          "distDelta": 200,
-          "wtDelta": 5,
-          "cls": "Class 4",
-          "hcp": -22,
-          "dp": 3,
-          "days": 20,
+          "distDelta": 0,
+          "wtDelta": 0,
+          "cls": "Class 5",
+          "hcp": 12,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         },
@@ -6440,18 +6579,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 18,
           "rtgCh": -2,
           "l2": {
-            "days": 35,
-            "card": "11",
-            "pos": 7,
-            "odds": "60",
-            "btl": 13.5,
-            "lto": -13,
-            "distM": 1200,
-            "rtg": 22,
-            "cls": "Class 4",
-            "wt": 51
-          },
-          "l1": {
             "days": 28,
             "card": "17",
             "pos": 11,
@@ -6463,18 +6590,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 50
           },
+          "l1": {
+            "days": 0,
+            "card": "66",
+            "pos": 7,
+            "odds": "6",
+            "btl": 18.25,
+            "lto": -11,
+            "distM": 1400,
+            "rtg": 18,
+            "cls": "Class 5",
+            "wt": 59
+          },
           "nty": null,
-          "open": null,
+          "open": 7,
           "tissue": "24/1",
-          "rank": 6,
-          "speed": 13.12,
+          "rank": 7,
+          "speed": 13.08,
           "track": 85,
-          "distDelta": -200,
-          "wtDelta": 9,
-          "cls": "Class 4",
-          "hcp": -20,
-          "dp": 4,
-          "days": 28,
+          "distDelta": 0,
+          "wtDelta": 0,
+          "cls": "Class 5",
+          "hcp": -11,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         },
@@ -6491,18 +6630,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 2,
           "rtgCh": 0,
           "l2": {
-            "days": 20,
-            "card": "32",
-            "pos": 4,
-            "odds": "8",
-            "btl": 3.25,
-            "lto": -8,
-            "distM": 1200,
-            "rtg": 2,
-            "cls": "Class 5",
-            "wt": 51
-          },
-          "l1": {
             "days": 6,
             "card": "55",
             "pos": 4,
@@ -6514,43 +6641,55 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 52
           },
+          "l1": {
+            "days": 0,
+            "card": "66",
+            "pos": 8,
+            "odds": "10",
+            "btl": 31.75,
+            "lto": "###",
+            "distM": 1400,
+            "rtg": 2,
+            "cls": "Class 5",
+            "wt": 51
+          },
           "nty": null,
-          "open": null,
+          "open": 7,
           "tissue": "24/1",
-          "rank": 5,
-          "speed": 12.91,
+          "rank": 8,
+          "speed": 13.72,
           "track": 85,
-          "distDelta": -200,
-          "wtDelta": -1,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 5",
           "hcp": -14,
-          "dp": 1,
-          "days": 6,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         }
       ],
       "picks": {
-        "win": 2,
-        "plc": 4,
-        "upset": 1,
+        "win": 5,
+        "plc": 2,
+        "upset": 4,
         "lto": [
+          5,
           2,
           4,
-          3,
-          8
+          3
         ],
         "hcpRtg": [
+          5,
           2,
           4,
-          1,
           3
         ],
         "speed": [
           4,
-          8,
-          6,
-          2
+          5,
+          2,
+          3
         ]
       }
     },
@@ -6579,18 +6718,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 30,
           "rtgCh": -2,
           "l2": {
-            "days": 146,
-            "card": "172",
-            "pos": 10,
-            "odds": "20",
-            "btl": 22.5,
-            "lto": "###",
-            "distM": 1500,
-            "rtg": 32,
-            "cls": "Class 4",
-            "wt": 56
-          },
-          "l1": {
             "days": 85,
             "card": "48",
             "pos": 6,
@@ -6602,18 +6729,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 58.5
           },
+          "l1": {
+            "days": 0,
+            "card": "67",
+            "pos": 7,
+            "odds": "20",
+            "btl": 11,
+            "lto": 18,
+            "distM": 1200,
+            "rtg": 30,
+            "cls": "Class 4",
+            "wt": 60
+          },
           "nty": null,
           "open": null,
-          "tissue": "73/8",
-          "rank": 4,
-          "speed": 12.67,
-          "track": 70,
-          "distDelta": 400,
-          "wtDelta": 1.5,
+          "tissue": "21/1",
+          "rank": 7,
+          "speed": 12.83,
+          "track": 85,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 4",
-          "hcp": 17,
-          "dp": 12,
-          "days": 85,
+          "hcp": 18,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         },
@@ -6630,18 +6769,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 29,
           "rtgCh": 2,
           "l2": {
-            "days": 141,
-            "card": "181",
-            "pos": 1,
-            "odds": "90/100",
-            "btl": 0,
-            "lto": 17,
-            "distM": 1200,
-            "rtg": 17,
-            "cls": "Class 5",
-            "wt": 58.5
-          },
-          "l1": {
             "days": 28,
             "card": "19",
             "pos": 2,
@@ -6653,18 +6780,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 56
           },
+          "l1": {
+            "days": 0,
+            "card": "67",
+            "pos": 3,
+            "odds": "90/100",
+            "btl": 2,
+            "lto": 34,
+            "distM": 1200,
+            "rtg": 29,
+            "cls": "Class 4",
+            "wt": 59.5
+          },
           "nty": null,
-          "open": null,
-          "tissue": "23/5",
-          "rank": 3,
-          "speed": 12.5,
+          "open": 1.1,
+          "tissue": "17/5",
+          "rank": 2,
+          "speed": 12.33,
           "track": 85,
-          "distDelta": 100,
-          "wtDelta": 3.5,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 4",
-          "hcp": 23,
-          "dp": 4,
-          "days": 28,
+          "hcp": 34,
+          "dp": 0,
+          "days": 0,
           "tone": "pick",
           "hcpKg": 0
         },
@@ -6681,18 +6820,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 28,
           "rtgCh": 1,
           "l2": {
-            "days": 71,
-            "card": "72",
-            "pos": 2,
-            "odds": "9/2",
-            "btl": 0.5,
-            "lto": 44,
-            "distM": 1600,
-            "rtg": 23,
-            "cls": "Class 5",
-            "wt": 61.5
-          },
-          "l1": {
             "days": 35,
             "card": "14",
             "pos": 4,
@@ -6704,19 +6831,31 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 53.5
           },
+          "l1": {
+            "days": 0,
+            "card": "67",
+            "pos": 1,
+            "odds": "9/4",
+            "btl": 0,
+            "lto": 28,
+            "distM": 1200,
+            "rtg": 28,
+            "cls": "Class 4",
+            "wt": 59
+          },
           "nty": null,
-          "open": null,
-          "tissue": "91/8",
-          "rank": 5,
-          "speed": 12.49,
+          "open": 4.5,
+          "tissue": "71/10",
+          "rank": 3,
+          "speed": 12.21,
           "track": 85,
-          "distDelta": 200,
-          "wtDelta": 5.5,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 4",
-          "hcp": 15,
-          "dp": 5,
-          "days": 35,
-          "tone": "plain",
+          "hcp": 28,
+          "dp": 0,
+          "days": 0,
+          "tone": "pick",
           "hcpKg": 0
         },
         {
@@ -6732,18 +6871,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 28,
           "rtgCh": 0,
           "l2": {
-            "days": 63,
-            "card": "92",
-            "pos": 1,
-            "odds": "16/10",
-            "btl": 0,
-            "lto": 19,
-            "distM": 1200,
-            "rtg": 19,
-            "cls": "Class 5",
-            "wt": 59.5
-          },
-          "l1": {
             "days": 21,
             "card": "29",
             "pos": 6,
@@ -6755,18 +6882,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 54
           },
+          "l1": {
+            "days": 0,
+            "card": "67",
+            "pos": 5,
+            "odds": "10",
+            "btl": 4,
+            "lto": 28,
+            "distM": 1200,
+            "rtg": 28,
+            "cls": "Class 4",
+            "wt": 59
+          },
           "nty": null,
           "open": null,
-          "tissue": "127/10",
-          "rank": 6,
-          "speed": 12.55,
+          "tissue": "71/10",
+          "rank": 4,
+          "speed": 12.44,
           "track": 85,
-          "distDelta": -100,
-          "wtDelta": 5,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 4",
-          "hcp": 14,
-          "dp": 3,
-          "days": 21,
+          "hcp": 28,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         },
@@ -6783,18 +6922,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 27,
           "rtgCh": 1,
           "l2": {
-            "days": 28,
-            "card": "17",
-            "pos": 5,
-            "odds": "12",
-            "btl": 4.5,
-            "lto": 13,
-            "distM": 1200,
-            "rtg": 26,
-            "cls": "Class 4",
-            "wt": 53
-          },
-          "l1": {
             "days": 21,
             "card": "24",
             "pos": 2,
@@ -6806,18 +6933,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 54.5
           },
+          "l1": {
+            "days": 0,
+            "card": "67",
+            "pos": 2,
+            "odds": "6",
+            "btl": 0,
+            "lto": 34,
+            "distM": 1200,
+            "rtg": 27,
+            "cls": "Class 4",
+            "wt": 58.5
+          },
           "nty": null,
-          "open": null,
-          "tissue": "5/4",
+          "open": 6,
+          "tissue": "6/5",
           "rank": 1,
-          "speed": 12.28,
+          "speed": 12.22,
           "track": 85,
-          "distDelta": -100,
-          "wtDelta": 4,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 4",
-          "hcp": 32,
-          "dp": 3,
-          "days": 21,
+          "hcp": 41,
+          "dp": 0,
+          "days": 0,
           "tone": "pick",
           "hcpKg": -3.5
         },
@@ -6834,18 +6973,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 25,
           "rtgCh": 0,
           "l2": {
-            "days": 20,
-            "card": "32",
-            "pos": 7,
-            "odds": "6",
-            "btl": 5,
-            "lto": 34,
-            "distM": 1200,
-            "rtg": 25,
-            "cls": "Class 5",
-            "wt": 62.5
-          },
-          "l1": {
             "days": 7,
             "card": "49",
             "pos": 5,
@@ -6857,18 +6984,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 54
           },
+          "l1": {
+            "days": 0,
+            "card": "67",
+            "pos": 6,
+            "odds": "10",
+            "btl": 8.25,
+            "lto": 14,
+            "distM": 1200,
+            "rtg": 25,
+            "cls": "Class 4",
+            "wt": 57.5
+          },
           "nty": null,
           "open": null,
           "tissue": "24/1",
           "rank": 8,
-          "speed": 12.83,
+          "speed": 12.67,
           "track": 85,
-          "distDelta": -100,
-          "wtDelta": 3.5,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 4",
-          "hcp": -4,
-          "dp": 1,
-          "days": 7,
+          "hcp": 14,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         },
@@ -6878,25 +7017,13 @@ export const SHEET: SheetMeeting = {
           "name": "CARTER",
           "filly": false,
           "trainer": "Md Sajid Qureshi",
-          "jockey": "Akshay Kumar",
+          "jockey": "Withdrawn",
           "age": "5y b g",
           "wt": 57,
           "al": "",
           "bnc": 24,
           "rtgCh": 0,
           "l2": {
-            "days": 63,
-            "card": "94",
-            "pos": 2,
-            "odds": "13/4",
-            "btl": 7.25,
-            "lto": 24,
-            "distM": 1400,
-            "rtg": 22,
-            "cls": "Class 5",
-            "wt": 61
-          },
-          "l1": {
             "days": 35,
             "card": "9",
             "pos": 3,
@@ -6908,19 +7035,31 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 62
           },
+          "l1": {
+            "days": 0,
+            "card": "67",
+            "pos": 0,
+            "odds": null,
+            "btl": 0,
+            "lto": "###",
+            "distM": 1200,
+            "rtg": 24,
+            "cls": "Class 4",
+            "wt": 57
+          },
           "nty": null,
-          "open": null,
-          "tissue": "19/8",
-          "rank": 2,
-          "speed": 13.02,
+          "open": 6,
+          "tissue": "71/10",
+          "rank": 5,
+          "speed": null,
           "track": 85,
-          "distDelta": 200,
-          "wtDelta": -5,
-          "cls": "Class 5",
+          "distDelta": 0,
+          "wtDelta": 0,
+          "cls": "Class 4",
           "hcp": 28,
-          "dp": 5,
-          "days": 35,
-          "tone": "pick",
+          "dp": 0,
+          "days": 0,
+          "tone": "plain",
           "hcpKg": 0
         },
         {
@@ -6936,18 +7075,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 24,
           "rtgCh": -2,
           "l2": {
-            "days": 140,
-            "card": "197",
-            "pos": 4,
-            "odds": "15",
-            "btl": 2.75,
-            "lto": 22,
-            "distM": 1200,
-            "rtg": 28,
-            "cls": "Class 4",
-            "wt": 54.5
-          },
-          "l1": {
             "days": 35,
             "card": "11",
             "pos": 5,
@@ -6959,43 +7086,55 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 53
           },
+          "l1": {
+            "days": 0,
+            "card": "67",
+            "pos": 4,
+            "odds": "5",
+            "btl": 2.75,
+            "lto": 23,
+            "distM": 1200,
+            "rtg": 24,
+            "cls": "Class 4",
+            "wt": 57
+          },
           "nty": null,
           "open": null,
-          "tissue": "24/1",
-          "rank": 7,
-          "speed": 12.69,
+          "tissue": "99/8",
+          "rank": 6,
+          "speed": 12.37,
           "track": 85,
           "distDelta": 0,
-          "wtDelta": 4,
+          "wtDelta": 0,
           "cls": "Class 4",
-          "hcp": -1,
-          "dp": 5,
-          "days": 35,
+          "hcp": 23,
+          "dp": 0,
+          "days": 0,
           "tone": "plain",
           "hcpKg": 0
         }
       ],
       "picks": {
         "win": 5,
-        "plc": 7,
-        "upset": 2,
+        "plc": 2,
+        "upset": 3,
         "lto": [
-          7,
-          5,
           2,
-          1
+          5,
+          3,
+          4
         ],
         "hcpRtg": [
           5,
-          7,
           2,
-          1
+          3,
+          4
         ],
         "speed": [
-          5,
           3,
+          5,
           2,
-          4
+          8
         ]
       }
     },
@@ -7024,18 +7163,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 103,
           "rtgCh": 0,
           "l2": {
-            "days": 40,
-            "card": "5",
-            "pos": 4,
-            "odds": "12",
-            "btl": 2.75,
-            "lto": 107,
-            "distM": 1400,
-            "rtg": 105,
-            "cls": "For Horses",
-            "wt": 58.5
-          },
-          "l1": {
             "days": 28,
             "card": "21",
             "pos": 3,
@@ -7047,18 +7174,30 @@ export const SHEET: SheetMeeting = {
             "cls": "For Horses",
             "wt": 54
           },
+          "l1": {
+            "days": 0,
+            "card": "68",
+            "pos": 2,
+            "odds": "68/100",
+            "btl": 0.5,
+            "lto": 115,
+            "distM": 1200,
+            "rtg": 103,
+            "cls": "Class 1",
+            "wt": 61.5
+          },
           "nty": null,
-          "open": null,
+          "open": 0.7,
           "tissue": "1/4",
           "rank": 1,
-          "speed": 11.86,
+          "speed": 12.01,
           "track": 85,
           "distDelta": 0,
-          "wtDelta": 7.5,
-          "cls": "For Horses",
-          "hcp": 99,
-          "dp": 4,
-          "days": 28,
+          "wtDelta": 0,
+          "cls": "Class 1",
+          "hcp": 118,
+          "dp": 0,
+          "days": 0,
           "tone": "pick",
           "hcpKg": -1.5
         },
@@ -7075,18 +7214,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 92,
           "rtgCh": null,
           "l2": {
-            "days": 145,
-            "card": "177",
-            "pos": 5,
-            "odds": "15",
-            "btl": 6.5,
-            "lto": 72,
-            "distM": 1600,
-            "rtg": 92,
-            "cls": "For Horses",
-            "wt": 54
-          },
-          "l1": {
             "days": 84,
             "card": "54",
             "pos": 0,
@@ -7098,18 +7225,30 @@ export const SHEET: SheetMeeting = {
             "cls": "Term Race",
             "wt": 54
           },
+          "l1": {
+            "days": 0,
+            "card": "68",
+            "pos": 1,
+            "odds": "12",
+            "btl": 0,
+            "lto": 92,
+            "distM": 1200,
+            "rtg": 92,
+            "cls": "Class 1",
+            "wt": 56
+          },
           "nty": null,
-          "open": null,
-          "tissue": "53/4",
-          "rank": 3,
-          "speed": null,
-          "track": 70,
-          "distDelta": 400,
-          "wtDelta": 2,
-          "cls": "Term Race",
-          "hcp": 72,
-          "dp": 12,
-          "days": 84,
+          "open": 8,
+          "tissue": "23/2",
+          "rank": 2,
+          "speed": 11.98,
+          "track": 85,
+          "distDelta": 0,
+          "wtDelta": 0,
+          "cls": "Class 1",
+          "hcp": 92,
+          "dp": 0,
+          "days": 0,
           "tone": "pick",
           "hcpKg": 0
         },
@@ -7126,18 +7265,6 @@ export const SHEET: SheetMeeting = {
           "bnc": 92,
           "rtgCh": -5,
           "l2": {
-            "days": 140,
-            "card": "193",
-            "pos": 1,
-            "odds": "13/10",
-            "btl": 0,
-            "lto": 80,
-            "distM": 1400,
-            "rtg": 80,
-            "cls": "Class 1",
-            "wt": 50
-          },
-          "l1": {
             "days": 110,
             "card": "62",
             "pos": 6,
@@ -7149,36 +7276,50 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 1",
             "wt": 50
           },
+          "l1": {
+            "days": 0,
+            "card": "68",
+            "pos": 3,
+            "odds": "5/2",
+            "btl": 4,
+            "lto": 86,
+            "distM": 1200,
+            "rtg": 92,
+            "cls": "Class 1",
+            "wt": 56
+          },
           "nty": null,
-          "open": null,
-          "tissue": "107/10",
-          "rank": 2,
-          "speed": 12.34,
-          "track": 70,
-          "distDelta": 200,
-          "wtDelta": 6,
+          "open": 2,
+          "tissue": "109/5",
+          "rank": 3,
+          "speed": 12.21,
+          "track": 85,
+          "distDelta": 0,
+          "wtDelta": 0,
           "cls": "Class 1",
-          "hcp": 74,
-          "dp": 16,
-          "days": 110,
+          "hcp": 86,
+          "dp": 0,
+          "days": 0,
           "tone": "pick",
           "hcpKg": 0
         }
       ],
       "picks": {
         "win": 1,
-        "plc": 3,
-        "upset": 2,
+        "plc": 2,
+        "upset": 3,
         "lto": [
           1,
+          2,
           3
         ],
         "hcpRtg": [
           1,
-          3,
-          2
+          2,
+          3
         ],
         "speed": [
+          2,
           1,
           3
         ]
@@ -7233,7 +7374,7 @@ export const SHEET: SheetMeeting = {
             "wt": 59.5
           },
           "nty": null,
-          "open": null,
+          "open": 0.9,
           "tissue": "5/2",
           "rank": 1,
           "speed": 12.55,
@@ -7488,7 +7629,7 @@ export const SHEET: SheetMeeting = {
             "wt": 61.5
           },
           "nty": null,
-          "open": null,
+          "open": 2.5,
           "tissue": "24/5",
           "rank": 3,
           "speed": 12.36,
@@ -7794,7 +7935,7 @@ export const SHEET: SheetMeeting = {
             "wt": 54.5
           },
           "nty": null,
-          "open": null,
+          "open": 7,
           "tissue": "81/4",
           "rank": 9,
           "speed": 12.35,
@@ -7882,7 +8023,7 @@ export const SHEET: SheetMeeting = {
             "wt": 62.5
           },
           "nty": null,
-          "open": null,
+          "open": 5,
           "tissue": "1/2",
           "rank": 1,
           "speed": 12.64,
@@ -7933,7 +8074,7 @@ export const SHEET: SheetMeeting = {
             "wt": 60
           },
           "nty": null,
-          "open": null,
+          "open": 6,
           "tissue": "63/8",
           "rank": 3,
           "speed": 12.64,
@@ -7984,7 +8125,7 @@ export const SHEET: SheetMeeting = {
             "wt": 54.5
           },
           "nty": null,
-          "open": null,
+          "open": 7,
           "tissue": "44/5",
           "rank": 4,
           "speed": 12.21,
@@ -8035,7 +8176,7 @@ export const SHEET: SheetMeeting = {
             "wt": 58.5
           },
           "nty": null,
-          "open": null,
+          "open": 1.8,
           "tissue": "22/5",
           "rank": 2,
           "speed": 12.41,
@@ -8086,7 +8227,7 @@ export const SHEET: SheetMeeting = {
             "wt": 59.5
           },
           "nty": null,
-          "open": null,
+          "open": 6,
           "tissue": "185/8",
           "rank": 6,
           "speed": 12.53,
@@ -8137,7 +8278,7 @@ export const SHEET: SheetMeeting = {
             "wt": 56.5
           },
           "nty": null,
-          "open": null,
+          "open": 2.5,
           "tissue": "167/8",
           "rank": 5,
           "speed": 12.51,
@@ -8378,7 +8519,7 @@ export const SHEET: SheetMeeting = {
             "wt": 62.5
           },
           "nty": null,
-          "open": null,
+          "open": 5,
           "tissue": "5/2",
           "rank": 2,
           "speed": 12.7,
@@ -8429,7 +8570,7 @@ export const SHEET: SheetMeeting = {
             "wt": 55
           },
           "nty": null,
-          "open": null,
+          "open": 5,
           "tissue": "29/10",
           "rank": 3,
           "speed": 12.41,
@@ -8480,7 +8621,7 @@ export const SHEET: SheetMeeting = {
             "wt": 60.5
           },
           "nty": null,
-          "open": null,
+          "open": 6,
           "tissue": "24/1",
           "rank": 5,
           "speed": 12.85,
@@ -8582,7 +8723,7 @@ export const SHEET: SheetMeeting = {
             "wt": 62.5
           },
           "nty": null,
-          "open": null,
+          "open": 1.2,
           "tissue": "13/8",
           "rank": 1,
           "speed": 12.06,
@@ -8633,7 +8774,7 @@ export const SHEET: SheetMeeting = {
             "wt": 58.5
           },
           "nty": null,
-          "open": null,
+          "open": 7,
           "tissue": "24/1",
           "rank": 8,
           "speed": 12.98,
@@ -8684,7 +8825,7 @@ export const SHEET: SheetMeeting = {
             "wt": 57
           },
           "nty": null,
-          "open": null,
+          "open": 3,
           "tissue": "24/1",
           "rank": 6,
           "speed": 12.5,
@@ -8790,21 +8931,28 @@ export const NIGHT = {
         "cloth": 1,
         "night": null,
         "morning": 1.8,
-        "opening": null,
+        "opening": 2.5,
         "call": "pos"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": null,
+        "opening": 6,
+        "call": "neg"
       },
       {
         "cloth": 4,
         "night": null,
         "morning": 7,
-        "opening": null,
+        "opening": 8,
         "call": "neg"
       },
       {
         "cloth": 5,
         "night": null,
         "morning": 0.65,
-        "opening": null,
+        "opening": 0.6,
         "call": "pos"
       }
     ],
@@ -8813,36 +8961,43 @@ export const NIGHT = {
         "cloth": 1,
         "night": null,
         "morning": 2.5,
-        "opening": null,
+        "opening": 3.5,
         "call": "pos"
       },
       {
         "cloth": 2,
         "night": null,
         "morning": 4,
-        "opening": null,
+        "opening": 5,
         "call": "watch"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": null,
+        "opening": 8,
+        "call": "neg"
       },
       {
         "cloth": 4,
         "night": null,
         "morning": 2,
-        "opening": null,
+        "opening": 2.75,
         "call": "pos"
       },
       {
         "cloth": 6,
         "night": null,
         "morning": 6,
-        "opening": null,
+        "opening": 7,
         "call": "neg"
       },
       {
         "cloth": 8,
         "night": null,
         "morning": 4.5,
-        "opening": null,
-        "call": "neg"
+        "opening": 5,
+        "call": "watch"
       }
     ],
     "3": [
@@ -8850,7 +9005,7 @@ export const NIGHT = {
         "cloth": 2,
         "night": null,
         "morning": 5,
-        "opening": null,
+        "opening": 4,
         "call": "watch"
       },
       {
@@ -8864,28 +9019,28 @@ export const NIGHT = {
         "cloth": 4,
         "night": null,
         "morning": 1.1,
-        "opening": null,
+        "opening": 1.2,
         "call": "pos"
       },
       {
         "cloth": 5,
         "night": null,
         "morning": 4,
-        "opening": null,
+        "opening": 5,
         "call": "pos"
       },
       {
         "cloth": 7,
         "night": null,
         "morning": 6,
-        "opening": null,
+        "opening": 7,
         "call": "neg"
       },
       {
         "cloth": 8,
         "night": null,
         "morning": 6,
-        "opening": null,
+        "opening": 7,
         "call": "neg"
       }
     ],
@@ -8894,28 +9049,28 @@ export const NIGHT = {
         "cloth": 2,
         "night": null,
         "morning": 0.9,
-        "opening": null,
+        "opening": 1.1,
         "call": "pos"
       },
       {
         "cloth": 3,
         "night": null,
         "morning": 5,
-        "opening": null,
+        "opening": 4.5,
         "call": "pos"
       },
       {
         "cloth": 5,
         "night": null,
         "morning": 5,
-        "opening": null,
+        "opening": 6,
         "call": "neg"
       },
       {
         "cloth": 7,
         "night": null,
         "morning": 5,
-        "opening": null,
+        "opening": 6,
         "call": "neg"
       }
     ],
@@ -8924,21 +9079,21 @@ export const NIGHT = {
         "cloth": 1,
         "night": null,
         "morning": 0.65,
-        "opening": null,
+        "opening": 0.7,
         "call": "pos"
       },
       {
         "cloth": 2,
         "night": null,
         "morning": 6,
-        "opening": null,
+        "opening": 8,
         "call": "neg"
       },
       {
         "cloth": 3,
         "night": null,
         "morning": 1.8,
-        "opening": null,
+        "opening": 2,
         "call": "pos"
       }
     ],
@@ -8947,21 +9102,21 @@ export const NIGHT = {
         "cloth": 1,
         "night": null,
         "morning": 0.8,
-        "opening": null,
+        "opening": 0.9,
         "call": "pos"
       },
       {
         "cloth": 6,
         "night": null,
         "morning": 2.75,
-        "opening": null,
+        "opening": 2.5,
         "call": "pos"
       },
       {
         "cloth": 12,
         "night": null,
         "morning": 6,
-        "opening": null,
+        "opening": 7,
         "call": "neg"
       }
     ],
@@ -8970,42 +9125,42 @@ export const NIGHT = {
         "cloth": 1,
         "night": null,
         "morning": 5,
-        "opening": null,
+        "opening": 5,
         "call": "watch"
       },
       {
         "cloth": 2,
         "night": null,
         "morning": 5,
-        "opening": null,
+        "opening": 6,
         "call": "watch"
       },
       {
         "cloth": 3,
         "night": null,
         "morning": 6,
-        "opening": null,
+        "opening": 7,
         "call": "neg"
       },
       {
         "cloth": 4,
         "night": null,
         "morning": 1.6,
-        "opening": null,
+        "opening": 1.8,
         "call": "pos"
       },
       {
         "cloth": 5,
         "night": null,
         "morning": 6,
-        "opening": null,
+        "opening": 6,
         "call": "neg"
       },
       {
         "cloth": 6,
         "night": null,
         "morning": 2.5,
-        "opening": null,
+        "opening": 2.5,
         "call": "pos"
       }
     ],
@@ -9014,42 +9169,42 @@ export const NIGHT = {
         "cloth": 1,
         "night": null,
         "morning": 6,
-        "opening": null,
+        "opening": 5,
         "call": "neg"
       },
       {
         "cloth": 2,
         "night": null,
         "morning": 4,
-        "opening": null,
+        "opening": 5,
         "call": "watch"
       },
       {
         "cloth": 3,
         "night": null,
         "morning": 4,
-        "opening": null,
+        "opening": 6,
         "call": "watch"
       },
       {
         "cloth": 5,
         "night": null,
         "morning": 1.1,
-        "opening": null,
+        "opening": 1.2,
         "call": "pos"
       },
       {
         "cloth": 6,
         "night": null,
         "morning": 6,
-        "opening": null,
+        "opening": 7,
         "call": "neg"
       },
       {
         "cloth": 7,
         "night": null,
         "morning": 3.5,
-        "opening": null,
+        "opening": 3,
         "call": "pos"
       }
     ]
