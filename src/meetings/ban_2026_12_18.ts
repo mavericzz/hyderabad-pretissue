@@ -5,7 +5,7 @@ export const MEETING = {
   "venue": "BANGALORE (BAN)",
   "date": "Friday 18 December 2026",
   "first": "01:30 PM",
-  "source": "IndiaRace racecard, previous runs with track, and published trackwork as of 17 Dec 26.",
+  "source": "IndiaRace racecard, previous runs with track, and published trackwork as of 18 Dec 26.",
   "going": "Bangalore turf. Auto-built from the IndiaRace card; going is not independently verified.",
   "dayBest": "RICARDO",
   "dayBestRace": 5,
@@ -5427,7 +5427,7 @@ export const SHEET: SheetMeeting = {
   "banner": "BTC BANGALORE",
   "title": "HANDICAP ANALYSIS & FORM RATING (LTO)",
   "when": "18-12-2026 - BAN - FRIDAY - 8 CARD",
-  "source": "IndiaRace racecard, previous runs with track, and published trackwork as of 17 Dec 26.",
+  "source": "IndiaRace racecard, previous runs with track, and published trackwork as of 18 Dec 26.",
   "note": "BNC RTG is the last published official mark. LTO and HCP use the Indian kg scale: 2 rating points = 1 kg, 1 length ≈ 0.17s, and 1 length = 1 kg at 1200m (scale factor = dist/1200). A beaten horse is mark-ran-off minus that kg-behind times 2. Last-run kg vs the class average (55 kg, or 53 kg in Class 5) is also scaled by dist/1200; maidens skip that so 56 vs 54.5 set-weights are not mixed in. HCP is that last-start figure plus 2 points per kg apprentice claim. Official allotted kg is Base + (Rating − topweight Rating)/2, capped 47–62 kg. Green HCP is well-in versus that allotted weight, red is well-out. First starters and runs beaten 20L+ show ###. Speed RTG is last winning time plus beaten lengths, per 200m (lower is faster). Tissue is a 120% book, not official odds.",
   "races": [
     {
@@ -8777,4 +8777,292 @@ export const SHEET: SheetMeeting = {
   ]
 };
 
-export const NIGHT = null;
+export const NIGHT = {
+  "banner": "BTC BANGALORE",
+  "title": "NIGHT / MORNING / OPENING ODDS",
+  "version": "AUTO",
+  "when": "18-12-2026 - BAN - FRIDAY - 8 CARD",
+  "source": "IndiaRace odds page: Night Odds, Morning Odds and Opening Odds, converted to the same to-1 scale.",
+  "note": "Green is a positive night call (two shortest), red is a fade (two longest), yellow is a watch. Morning and opening fill when IndiaRace posts them. After the race, Morning falls back to official SP.",
+  "odds": {
+    "1": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 1.8,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 4,
+        "night": null,
+        "morning": 7,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 5,
+        "night": null,
+        "morning": 0.65,
+        "opening": null,
+        "call": "pos"
+      }
+    ],
+    "2": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 2.5,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 4,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 4,
+        "night": null,
+        "morning": 2,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 6,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 8,
+        "night": null,
+        "morning": 4.5,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "3": [
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 5,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 4,
+        "night": null,
+        "morning": 1.1,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 5,
+        "night": null,
+        "morning": 4,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 7,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 8,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "4": [
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 0.9,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 5,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 5,
+        "night": null,
+        "morning": 5,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 7,
+        "night": null,
+        "morning": 5,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "5": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 0.65,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 1.8,
+        "opening": null,
+        "call": "pos"
+      }
+    ],
+    "6": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 0.8,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 6,
+        "night": null,
+        "morning": 2.75,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 12,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "7": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 5,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 5,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 4,
+        "night": null,
+        "morning": 1.6,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 5,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 6,
+        "night": null,
+        "morning": 2.5,
+        "opening": null,
+        "call": "pos"
+      }
+    ],
+    "8": [
+      {
+        "cloth": 1,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 2,
+        "night": null,
+        "morning": 4,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 3,
+        "night": null,
+        "morning": 4,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 5,
+        "night": null,
+        "morning": 1.1,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 6,
+        "night": null,
+        "morning": 6,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 7,
+        "night": null,
+        "morning": 3.5,
+        "opening": null,
+        "call": "pos"
+      }
+    ]
+  },
+  "gridCloths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    12
+  ]
+};
