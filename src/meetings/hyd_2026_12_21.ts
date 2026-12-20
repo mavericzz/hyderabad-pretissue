@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 6,
   "nextBest": "GOLD TOUCH",
   "longshot": "SUPER SPLASH",
-  "irDayBest": "unpublished",
+  "irDayBest": "CHAMPION REEF 5 (3)",
   "feature": "The Golconda 2000 Guineas (Gr.2)"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹1225000",
     "record": "09 Aug 2026 N R I CRYPTO POWER 54.5 Kgs 1:05.26 Secs",
     "shape": "7-runner. Maiden / For Maiden Horses 2 year olds only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SAHARINA (7) 2. ALL NIGHTER (1) 3. LA DIVINE (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win LA DIVINE (5).",
-    "irPick": "unpublished",
+    "irPick": "1. SAHARINA (7) 2. ALL NIGHTER (1) 3. LA DIVINE (5)",
     "ourPick": "LA DIVINE (5)",
     "nap": false,
     "runners": [
@@ -319,9 +319,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "9-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. TOSHIRO (4) 2. THE LAST AVTAR (2) 3. GOLD TOUCH (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win GOLD TOUCH (1).",
-    "irPick": "unpublished",
+    "irPick": "1. TOSHIRO (4) 2. THE LAST AVTAR (2) 3. GOLD TOUCH (1)",
     "ourPick": "GOLD TOUCH (1)",
     "nap": false,
     "runners": [
@@ -1059,9 +1059,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "8-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. RAJENDRA (2) 2. SPEEDY QUEEN (4) 3. AGASTHYESHWARA (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win VARADA (1).",
-    "irPick": "unpublished",
+    "irPick": "1. RAJENDRA (2) 2. SPEEDY QUEEN (4) 3. AGASTHYESHWARA (3)",
     "ourPick": "VARADA (1)",
     "nap": false,
     "runners": [
@@ -1806,9 +1806,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Sep 2014 MACHIAVELLIANISM 62 Kgs 1:37.43 Secs",
     "shape": "8-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 5 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. ALCAHOL FREE (3) 2. RANI RUCKUS (2) 3. ASHWA DENALI (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win FEDERER (1).",
-    "irPick": "unpublished",
+    "irPick": "1. ALCAHOL FREE (3) 2. RANI RUCKUS (2) 3. ASHWA DENALI (4)",
     "ourPick": "FEDERER (1)",
     "nap": false,
     "runners": [
@@ -2498,9 +2498,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "8-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. CHAMPION REEF (3) 2. EVANSVILLE (2) 3. ZARDOZI (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win EVANSVILLE (2).",
-    "irPick": "unpublished",
+    "irPick": "1. CHAMPION REEF (3) 2. EVANSVILLE (2) 3. ZARDOZI (5)",
     "ourPick": "EVANSVILLE (2)",
     "nap": false,
     "runners": [
@@ -3129,9 +3129,9 @@ export const races: Race[] = [
     "purse": "₹5533110",
     "record": "21 Sep 2014 MACHIAVELLIANISM 62 Kgs 1:37.43 Secs",
     "shape": "8-runner. Term Race / For Horses 3 Year Olds Only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. KNOTTY EMPEROR (5) 2. ZAYYAN (8) 3. BUDDY (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win INVINCIBLE FORCE (4).",
-    "irPick": "unpublished",
+    "irPick": "1. KNOTTY EMPEROR (5) 2. ZAYYAN (8) 3. BUDDY (1)",
     "ourPick": "INVINCIBLE FORCE (4)",
     "nap": true,
     "runners": [
@@ -3907,9 +3907,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "9-runner. Class 5 / A Handicap For Horses Rated Up To 25, 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. ALOY (4) 2. BEECH WOOD (1) 3. DECCAN RANGER (7). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ALOY (4).",
-    "irPick": "unpublished",
+    "irPick": "1. ALOY (4) 2. BEECH WOOD (1) 3. DECCAN RANGER (7)",
     "ourPick": "ALOY (4)",
     "nap": false,
     "runners": [
