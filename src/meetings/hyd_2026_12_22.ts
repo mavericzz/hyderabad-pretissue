@@ -11,14 +11,14 @@ export const MEETING = {
   "dayBestRace": 6,
   "nextBest": "SUGAR",
   "longshot": "DIVINE TIGER",
-  "irDayBest": "unpublished",
+  "irDayBest": "TERM DEPOSIT 4 (6)",
   "feature": "The Basha Plate"
 };
 
 export const races: Race[] = [
   {
     "no": 1,
-    "official": 87,
+    "official": 80,
     "name": "The Gift Of Grace Plate Div-2",
     "class": "Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
     "dist": "1200m",
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "9-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. ADALYNN (5) 2. AQUATONE (2) 3. ADITYA (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win AQUATONE (2).",
-    "irPick": "unpublished",
+    "irPick": "1. ADALYNN (5) 2. AQUATONE (2) 3. ADITYA (1)",
     "ourPick": "AQUATONE (2)",
     "nap": false,
     "runners": [
@@ -455,7 +455,7 @@ export const races: Race[] = [
         "wt": "53.5",
         "al": "",
         "shoes": "A",
-        "eq": "",
+        "eq": "TS-XNB",
         "rtg": "27 / 27",
         "last5": "10-.",
         "tissue": "24/1",
@@ -679,7 +679,7 @@ export const races: Race[] = [
   },
   {
     "no": 2,
-    "official": 88,
+    "official": 81,
     "name": "The Alaindair Plate Div-1",
     "class": "Class 2 / A Handicap For Horses Rated 60 to 85, 3 Year Olds And Upward",
     "dist": "1400m",
@@ -687,9 +687,9 @@ export const races: Race[] = [
     "purse": "₹840000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "9-runner. Class 2 / A Handicap For Horses Rated 60 to 85, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. HANUMANMAHABALA (2) 2. NOBLE HEART (8) 3. CORTE MADERA (7). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SUGAR (3).",
-    "irPick": "unpublished",
+    "irPick": "1. HANUMANMAHABALA (2) 2. NOBLE HEART (8) 3. CORTE MADERA (7)",
     "ourPick": "SUGAR (3)",
     "nap": false,
     "runners": [
@@ -1374,7 +1374,7 @@ export const races: Race[] = [
         "last5": "5-3-5-3-6-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 15 Nov 26 HYD 1400M 6/9 beaten 4.25 at 1 1/4 off 67, 53.5kg. 37 days out. HCP 54. Latest work 19 Dec HYD: My Touch (K Mukesh), Magical Touch (App), Noble Heart (Afroz Khan), 58 600/44, A Fit Trio.",
+        "verdict": "Last: 15 Nov 26 HYD 1400M 6/9 beaten 4.25 at 1 1/4 off 67, 53.5kg. 37 days out. HCP 54. Latest work 20 Dec HYD: Noble Heart (K Mukesh) 1-0 600/45, handy.",
         "similar": "Nearest trip: 15 Nov 26 HYD 1400M Class 2, 6/9 beaten 4.25 vs BASHIR.",
         "form": [
           {
@@ -1428,6 +1428,12 @@ export const races: Race[] = [
         ],
         "work": [
           {
+            "date": "20 Dec",
+            "venue": "HYD",
+            "clock": "800m sand (Even)",
+            "note": "Noble Heart (K Mukesh) 1-0 600/45, handy."
+          },
+          {
             "date": "19 Dec",
             "venue": "HYD",
             "clock": "800m sand (-2)",
@@ -1444,12 +1450,6 @@ export const races: Race[] = [
             "venue": "HYD",
             "clock": "800m sand (+3)",
             "note": "Noble Heart (App) 1-3 600/46, moved moved easy."
-          },
-          {
-            "date": "09 Oct",
-            "venue": "HYD",
-            "clock": "800m sand (Even)",
-            "note": "Nonpariel (Afroz Khan), Noble Heart (App), 1-0 600/44, Former Started 3l Behind And Finished Level."
           }
         ]
       },
@@ -1552,7 +1552,7 @@ export const races: Race[] = [
   },
   {
     "no": 3,
-    "official": 89,
+    "official": 82,
     "name": "The Basha Plate",
     "class": "Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
     "dist": "1600m",
@@ -1560,9 +1560,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Sep 2014 MACHIAVELLIANISM 62 Kgs 1:37.43 Secs",
     "shape": "7-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. STRONGHOLD (2) 2. TWILIGHT KING (4) 3. PHOEBUS (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win STRONGHOLD (2).",
-    "irPick": "unpublished",
+    "irPick": "1. STRONGHOLD (2) 2. TWILIGHT KING (4) 3. PHOEBUS (3)",
     "ourPick": "STRONGHOLD (2)",
     "nap": false,
     "runners": [
@@ -2211,7 +2211,7 @@ export const races: Race[] = [
   },
   {
     "no": 4,
-    "official": 90,
+    "official": 83,
     "name": "The Black Jack Plate",
     "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
     "dist": "1600m",
@@ -2219,9 +2219,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Sep 2014 MACHIAVELLIANISM 62 Kgs 1:37.43 Secs",
     "shape": "6-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. TERM DEPOSIT (6) 2. PRISTINE GLORY (3) 3. SAPPORO (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SPECIAL STAR (2).",
-    "irPick": "unpublished",
+    "irPick": "1. TERM DEPOSIT (6) 2. PRISTINE GLORY (3) 3. SAPPORO (5)",
     "ourPick": "SPECIAL STAR (2)",
     "nap": false,
     "runners": [
@@ -2799,7 +2799,7 @@ export const races: Race[] = [
   },
   {
     "no": 5,
-    "official": 91,
+    "official": 84,
     "name": "The Alaindair Plate Div-2",
     "class": "Class 2 / A Handicap For Horses Rated 60 to 85, 3 Year Olds And Upward",
     "dist": "1400m",
@@ -2807,9 +2807,9 @@ export const races: Race[] = [
     "purse": "₹840000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "8-runner. Class 2 / A Handicap For Horses Rated 60 to 85, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. AYUSHMAN (1) 2. LUX AETERNA (3) 3. BRILLIANT LAD (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win AYUSHMAN (1).",
-    "irPick": "unpublished",
+    "irPick": "1. AYUSHMAN (1) 2. LUX AETERNA (3) 3. BRILLIANT LAD (4)",
     "ourPick": "AYUSHMAN (1)",
     "nap": false,
     "runners": [
@@ -3009,7 +3009,7 @@ export const races: Race[] = [
         "name": "LUX AETERNA",
         "age": "5y b m",
         "pedigree": "Dreamfield(GB) - Punjabi Girl",
-        "trainer": "S S Attaollahi",
+        "trainer": "Bharath Singh",
         "jockey": "P Trevor",
         "wt": "57",
         "al": "",
@@ -3565,7 +3565,7 @@ export const races: Race[] = [
   },
   {
     "no": 6,
-    "official": 92,
+    "official": 85,
     "name": "The Alaindair Plate Div-3",
     "class": "Class 2 / A Handicap For Horses Rated 60 to 85, 3 Year Olds And Upward",
     "dist": "1400m",
@@ -3573,9 +3573,9 @@ export const races: Race[] = [
     "purse": "₹840000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "8-runner. Class 2 / A Handicap For Horses Rated 60 to 85, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. PRINCE OF WALES (2) 2. OPUS DEI (5) 3. RACING RULER (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win EMERALD TOUCH (1).",
-    "irPick": "unpublished",
+    "irPick": "1. PRINCE OF WALES (2) 2. OPUS DEI (5) 3. RACING RULER (3)",
     "ourPick": "EMERALD TOUCH (1)",
     "nap": true,
     "runners": [
@@ -4307,7 +4307,7 @@ export const races: Race[] = [
   },
   {
     "no": 7,
-    "official": 93,
+    "official": 86,
     "name": "The Winter Star Plate",
     "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 5 Year Olds And Upward",
     "dist": "1400m",
@@ -4315,9 +4315,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "10-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 5 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. N R I RANGE (9) 2. GOLDEN GAZELLE (6) 3. DALI'S DESTINY (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win DETECTIVE (3).",
-    "irPick": "unpublished",
+    "irPick": "1. N R I RANGE (9) 2. GOLDEN GAZELLE (6) 3. DALI'S DESTINY (2)",
     "ourPick": "DETECTIVE (3)",
     "nap": false,
     "runners": [
@@ -5139,7 +5139,7 @@ export const races: Race[] = [
         "name": "DESERT CLASSIC",
         "age": "5y b g",
         "pedigree": "Phoenix Tower(USA) - Evelyn's Dancer(USA)",
-        "trainer": "P S Chouhan",
+        "trainer": "Magan Singh",
         "jockey": "D S Deora",
         "wt": "50",
         "al": "",
@@ -5241,7 +5241,7 @@ export const SHEET: SheetMeeting = {
   "races": [
     {
       "no": 1,
-      "official": 87,
+      "official": 80,
       "name": "The Gift Of Grace Plate Div-2",
       "class": "Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
       "dist": "1200m",
@@ -5729,7 +5729,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 2,
-      "official": 88,
+      "official": 81,
       "name": "The Alaindair Plate Div-1",
       "class": "Class 2 / A Handicap For Horses Rated 60 to 85, 3 Year Olds And Upward",
       "dist": "1400m",
@@ -6225,7 +6225,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 3,
-      "official": 89,
+      "official": 82,
       "name": "The Basha Plate",
       "class": "Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
       "dist": "1600m",
@@ -6619,7 +6619,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 4,
-      "official": 90,
+      "official": 83,
       "name": "The Black Jack Plate",
       "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
       "dist": "1600m",
@@ -6962,7 +6962,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 5,
-      "official": 91,
+      "official": 84,
       "name": "The Alaindair Plate Div-2",
       "class": "Class 2 / A Handicap For Horses Rated 60 to 85, 3 Year Olds And Upward",
       "dist": "1400m",
@@ -7079,7 +7079,7 @@ export const SHEET: SheetMeeting = {
           "draw": 5,
           "name": "LUX AETERNA",
           "filly": true,
-          "trainer": "S S Attaollahi",
+          "trainer": "Bharath Singh",
           "jockey": "P Trevor",
           "age": "5y b m",
           "wt": 57,
@@ -7407,7 +7407,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 6,
-      "official": 92,
+      "official": 85,
       "name": "The Alaindair Plate Div-3",
       "class": "Class 2 / A Handicap For Horses Rated 60 to 85, 3 Year Olds And Upward",
       "dist": "1400m",
@@ -7852,7 +7852,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 7,
-      "official": 93,
+      "official": 86,
       "name": "The Winter Star Plate",
       "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 5 Year Olds And Upward",
       "dist": "1400m",
@@ -8326,7 +8326,7 @@ export const SHEET: SheetMeeting = {
           "draw": 6,
           "name": "DESERT CLASSIC",
           "filly": false,
-          "trainer": "P S Chouhan",
+          "trainer": "Magan Singh",
           "jockey": "D S Deora",
           "age": "5y b g",
           "wt": 50,
