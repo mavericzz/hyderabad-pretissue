@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 5,
   "nextBest": "STARIA",
   "longshot": "THUNDERING PHOENIX",
-  "irDayBest": "unpublished",
+  "irDayBest": "STORM MAJESTY 4 (1)",
   "feature": "The Fedora Plate"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "14 Mar 2021 MIRACLE 54.5 Kgs 1:23.15 Secs",
     "shape": "8-runner. Class 5 / Horses Rated 1 to 26, For Horses 4 years old and over",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. TROPICAL PARADISE (1) 2. PRECIOSO (3) 3. EXHALT (7). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win PHANTASMIQUE (2).",
-    "irPick": "unpublished",
+    "irPick": "1. TROPICAL PARADISE (1) 2. PRECIOSO (3) 3. EXHALT (7)",
     "ourPick": "PHANTASMIQUE (2)",
     "nap": false,
     "runners": [
@@ -798,9 +798,9 @@ export const races: Race[] = [
     "purse": "₹550000",
     "record": "16 Feb 2025 ESPERANZA 59 Kgs 0:56.51 Secs",
     "shape": "8-runner. Class 4 / Horses Rated 20 to 46 (0 to 19 eligible), For Horses 5 years old and over",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MOONLIGHT KISS (2) 2. ELOQUENT (5) 3. FLASHMAN (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ELOQUENT (5).",
-    "irPick": "unpublished",
+    "irPick": "1. MOONLIGHT KISS (2) 2. ELOQUENT (5) 3. FLASHMAN (1)",
     "ourPick": "ELOQUENT (5)",
     "nap": false,
     "runners": [
@@ -1508,9 +1508,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "29 Dec 2005 PETRONELLA 53.5 Kgs 1:05.23 Secs",
     "shape": "9-runner. Class 5 / Horses Rated 1 to 26, For Horses 4 years old and over",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SKY FULL OF STARS (6) 2. MAJESTIC WARRIOR (3) 3. COMMANCHERO (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SKY FULL OF STARS (6).",
-    "irPick": "unpublished",
+    "irPick": "1. SKY FULL OF STARS (6) 2. MAJESTIC WARRIOR (3) 3. COMMANCHERO (5)",
     "ourPick": "SKY FULL OF STARS (6)",
     "nap": false,
     "runners": [
@@ -2363,9 +2363,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "17 Dec 2023 MARKET KING 58.5 Kgs 1:08.65 Secs",
     "shape": "10-runner. Class 3 / Horses Rated 40 to 66 (20 to 39 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. STORM MAJESTY (1) 2. ORGANISED CHAOS (5) 3. STARIA (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win STARIA (3).",
-    "irPick": "unpublished",
+    "irPick": "1. STORM MAJESTY (1) 2. ORGANISED CHAOS (5) 3. STARIA (3)",
     "ourPick": "STARIA (3)",
     "nap": false,
     "runners": [
@@ -3331,9 +3331,9 @@ export const races: Race[] = [
     "purse": "₹750000",
     "record": "14 Mar 2021 MIRACLE 54.5 Kgs 1:23.15 Secs",
     "shape": "10-runner. Class 2 / Horses Rated 60 to 86 (40 to 59 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. YOUR UNFORGETTABLE (1) 2. NEUTRALIST (3) 3. BISHOP (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win YOUR UNFORGETTABLE (1).",
-    "irPick": "unpublished",
+    "irPick": "1. YOUR UNFORGETTABLE (1) 2. NEUTRALIST (3) 3. BISHOP (4)",
     "ourPick": "YOUR UNFORGETTABLE (1)",
     "nap": true,
     "runners": [
@@ -4281,9 +4281,9 @@ export const races: Race[] = [
     "purse": "₹550000",
     "record": "17 Dec 2023 MARKET KING 58.5 Kgs 1:08.65 Secs",
     "shape": "11-runner. Class 4 / Horses Rated 20 to 46), For Maiden 3 years old only, (0 to 19 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. GOLDEN HUES (3) 2. IRONHEART (4) 3. FAMILY MAN (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win BAYRIDGE (1).",
-    "irPick": "unpublished",
+    "irPick": "1. GOLDEN HUES (3) 2. IRONHEART (4) 3. FAMILY MAN (2)",
     "ourPick": "BAYRIDGE (1)",
     "nap": false,
     "runners": [
