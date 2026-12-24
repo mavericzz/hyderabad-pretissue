@@ -75,6 +75,7 @@ import { MEETING as kol20261222Meta, races as kol20261222Races, SHEET as kol2026
 import { MEETING as mys20261223Meta, races as mys20261223Races, SHEET as mys20261223Sheet, NIGHT as mys20261223Night } from "./mys_2026_12_23.ts";
 import { MEETING as mum20261224Meta, races as mum20261224Races, SHEET as mum20261224Sheet, NIGHT as mum20261224Night } from "./mum_2026_12_24.ts";
 import { MEETING as ban20261225Meta, races as ban20261225Races, SHEET as ban20261225Sheet, NIGHT as ban20261225Night } from "./ban_2026_12_25.ts";
+import { MEETING as kol20261226Meta, races as kol20261226Races, SHEET as kol20261226Sheet, NIGHT as kol20261226Night } from "./kol_2026_12_26.ts";
 
 export const GENERATED_MEETINGS = [
   {
@@ -1300,5 +1301,22 @@ export const GENERATED_MEETINGS = [
     resultSource: "",
     swim: [] as SwimEntry[],
     night: ban20261225Night ?? undefined,
+  },
+  {
+    id: "kol-2026-12-26",
+    date: "2026-12-26",
+    dateTab: dateTab("2026-12-26"),
+    center: "kol",
+    centerLabel: labelForCenter("kol"),
+    short: "KOL",
+    hasNight: Boolean(kol20261226Night),
+    extraCopy: false,
+    meta: kol20261226Meta,
+    races: kol20261226Races as unknown as Race[],
+    sheet: kol20261226Sheet as unknown as SheetMeeting,
+    results: [] as RaceResult[],
+    resultSource: "",
+    swim: [] as SwimEntry[],
+    night: kol20261226Night ?? undefined,
   }
 ];
