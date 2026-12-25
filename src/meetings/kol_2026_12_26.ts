@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 5,
   "nextBest": "SANTANA ROW",
   "longshot": "RED BISHOP",
-  "irDayBest": "unpublished",
+  "irDayBest": "GOLDEN GLORY 6 (7)",
   "feature": "The Noble View Handicap"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹300000",
     "record": "23 Jan 2017 COLOMBIANA 57 Kgs 2:02.07 Secs",
     "shape": "5-runner. Class 5 / For Horses Rated 1-26",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. GLOBAL FASHION (1) 2. THE PRESENCE (4) 3. TOTALLY EPIC (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win GLOBAL FASHION (1).",
-    "irPick": "unpublished",
+    "irPick": "1. GLOBAL FASHION (1) 2. THE PRESENCE (4) 3. TOTALLY EPIC (5)",
     "ourPick": "GLOBAL FASHION (1)",
     "nap": false,
     "runners": [
@@ -519,9 +519,9 @@ export const races: Race[] = [
     "purse": "₹1100000",
     "record": "02 Apr 2024 LA DOMINATE 50.5 Kgs 1:04.01 Secs",
     "shape": "5-runner. Maiden / For Horses 2 years old only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. FLY LIKE AN EAGLE (5) 2. ROSCOE (2) 3. EXUBERANT (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win AMALFI SPIDER (1).",
-    "irPick": "unpublished",
+    "irPick": "1. FLY LIKE AN EAGLE (5) 2. ROSCOE (2) 3. EXUBERANT (4)",
     "ourPick": "AMALFI SPIDER (1)",
     "nap": false,
     "runners": [
@@ -774,9 +774,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "04 Mar 2018 WHOMAKESTHERULES 59 Kgs 1:34.80 Secs",
     "shape": "10-runner. Class 3 / For Horses Rated 41-66,Rated 21-46,. Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. ROYAL MEMBER (6) 2. DARDANUS (3) 3. VIVALDI (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win VIVALDI (4).",
-    "irPick": "unpublished",
+    "irPick": "1. ROYAL MEMBER (6) 2. DARDANUS (3) 3. VIVALDI (4)",
     "ourPick": "VIVALDI (4)",
     "nap": false,
     "runners": [
@@ -1742,9 +1742,9 @@ export const races: Race[] = [
     "purse": "₹550000",
     "record": "02 Apr 2024 LA DOMINATE 50.5 Kgs 1:04.01 Secs",
     "shape": "7-runner. Class 2 / For Horses Rated 61-86,Rated 41-66 Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SANTANA ROW (6) 2. KNOTTY BLUSH (2) 3. POLKA DOT (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SANTANA ROW (6).",
-    "irPick": "unpublished",
+    "irPick": "1. SANTANA ROW (6) 2. KNOTTY BLUSH (2) 3. POLKA DOT (3)",
     "ourPick": "SANTANA ROW (6)",
     "nap": false,
     "runners": [
@@ -2425,9 +2425,9 @@ export const races: Race[] = [
     "purse": "₹1596000",
     "record": "03 Mar 2024 SIEGE COURAGEOUS 56.5 Kgs 1:22.52 Secs",
     "shape": "10-runner. For Horses / 4 Years Old & Over (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. DUKE OF TUSCANY (1) 2. SHAMROCK (3) 3. HEART (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win BLACK EAGLE (4).",
-    "irPick": "unpublished",
+    "irPick": "1. DUKE OF TUSCANY (1) 2. SHAMROCK (3) 3. HEART (5)",
     "ourPick": "BLACK EAGLE (4)",
     "nap": true,
     "runners": [
@@ -3393,9 +3393,9 @@ export const races: Race[] = [
     "purse": "₹400000",
     "record": "02 Apr 2024 LA DOMINATE 50.5 Kgs 1:04.01 Secs",
     "shape": "9-runner. Class 4 / For Horses Rated 21-46, 5 years old and over, Rated 1-26, Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. GOLDEN GLORY (7) 2. SABAR (4) 3. INTO THE STORM (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win INTO THE STORM (2).",
-    "irPick": "unpublished",
+    "irPick": "1. GOLDEN GLORY (7) 2. SABAR (4) 3. INTO THE STORM (2)",
     "ourPick": "INTO THE STORM (2)",
     "nap": false,
     "runners": [
@@ -4254,9 +4254,9 @@ export const races: Race[] = [
     "purse": "₹400000",
     "record": "02 Apr 2024 LA DOMINATE 50.5 Kgs 1:04.01 Secs",
     "shape": "8-runner. Class 4 / For Horses Rated 21-46, 5 years old and over, Rated 1-26, Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. LAVISH GIRL (5) 2. GOLDEN HAMMER (4) 3. MIGHTY ZO (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win GOLDEN HAMMER (4).",
-    "irPick": "unpublished",
+    "irPick": "1. LAVISH GIRL (5) 2. GOLDEN HAMMER (4) 3. MIGHTY ZO (1)",
     "ourPick": "GOLDEN HAMMER (4)",
     "nap": false,
     "runners": [
