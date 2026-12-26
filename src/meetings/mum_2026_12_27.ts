@@ -5558,7 +5558,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 50
           },
-          "nty": null,
+          "nty": 1.1,
           "open": null,
           "tissue": "24/1",
           "rank": 7,
@@ -5762,7 +5762,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 54.5
           },
-          "nty": null,
+          "nty": 3,
           "open": null,
           "tissue": "99/5",
           "rank": 5,
@@ -5813,7 +5813,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 5",
             "wt": 57.5
           },
-          "nty": null,
+          "nty": 3.5,
           "open": null,
           "tissue": "16/5",
           "rank": 2,
@@ -6054,7 +6054,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Term Race",
             "wt": 56
           },
-          "nty": null,
+          "nty": 3,
           "open": null,
           "tissue": "13/2",
           "rank": 4,
@@ -6105,7 +6105,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 3",
             "wt": 52
           },
-          "nty": null,
+          "nty": 3,
           "open": null,
           "tissue": "7/4",
           "rank": 1,
@@ -6156,7 +6156,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 60
           },
-          "nty": null,
+          "nty": 1.8,
           "open": null,
           "tissue": "7/4",
           "rank": 2,
@@ -6207,7 +6207,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 3",
             "wt": 50.5
           },
-          "nty": null,
+          "nty": 5,
           "open": null,
           "tissue": "24/1",
           "rank": 6,
@@ -6309,7 +6309,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 60.5
           },
-          "nty": null,
+          "nty": 2.75,
           "open": null,
           "tissue": "19/8",
           "rank": 3,
@@ -6550,7 +6550,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 3",
             "wt": 58.5
           },
-          "nty": null,
+          "nty": 1.1,
           "open": null,
           "tissue": "35/8",
           "rank": 2,
@@ -6652,7 +6652,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 2",
             "wt": 51.5
           },
-          "nty": null,
+          "nty": 2.75,
           "open": null,
           "tissue": "15/1",
           "rank": 5,
@@ -6818,7 +6818,7 @@ export const SHEET: SheetMeeting = {
             "btl": null,
             "lto": "###"
           },
-          "nty": null,
+          "nty": 1.6,
           "open": null,
           "tissue": "59/5",
           "rank": 4,
@@ -6990,7 +6990,7 @@ export const SHEET: SheetMeeting = {
             "btl": null,
             "lto": "###"
           },
-          "nty": null,
+          "nty": 1.2,
           "open": null,
           "tissue": "59/5",
           "rank": 8,
@@ -7264,7 +7264,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 3",
             "wt": 54.5
           },
-          "nty": null,
+          "nty": 6,
           "open": null,
           "tissue": "92/5",
           "rank": 4,
@@ -7315,7 +7315,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 2",
             "wt": 53.5
           },
-          "nty": null,
+          "nty": 5,
           "open": null,
           "tissue": "39/8",
           "rank": 2,
@@ -7366,7 +7366,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 1",
             "wt": 50
           },
-          "nty": null,
+          "nty": 2.75,
           "open": null,
           "tissue": "69/10",
           "rank": 3,
@@ -7417,7 +7417,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 2",
             "wt": 60.5
           },
-          "nty": null,
+          "nty": 1.3,
           "open": null,
           "tissue": "3/10",
           "rank": 1,
@@ -7654,7 +7654,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Maiden",
             "wt": 58.5
           },
-          "nty": null,
+          "nty": 2.5,
           "open": null,
           "tissue": "24/1",
           "rank": 7,
@@ -7807,7 +7807,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 54
           },
-          "nty": null,
+          "nty": 1.8,
           "open": null,
           "tissue": "24/1",
           "rank": 6,
@@ -8293,7 +8293,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 56.5
           },
-          "nty": null,
+          "nty": 2.5,
           "open": null,
           "tissue": "24/1",
           "rank": 8,
@@ -8483,7 +8483,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 50
           },
-          "nty": null,
+          "nty": 4,
           "open": null,
           "tissue": "11/4",
           "rank": 1,
@@ -8738,7 +8738,7 @@ export const SHEET: SheetMeeting = {
             "cls": "Class 4",
             "wt": 57
           },
-          "nty": null,
+          "nty": 0.65,
           "open": null,
           "tissue": "103/10",
           "rank": 6,
@@ -9036,4 +9036,185 @@ export const SHEET: SheetMeeting = {
   ]
 };
 
-export const NIGHT = null;
+export const NIGHT = {
+  "banner": "RWITC MUMBAI",
+  "title": "NIGHT / MORNING / OPENING ODDS",
+  "version": "AUTO",
+  "when": "27-12-2026 - MUM - SUNDAY - 7 CARD",
+  "source": "IndiaRace odds page: Night Odds, Morning Odds and Opening Odds, converted to the same to-1 scale.",
+  "note": "Green is a positive night call (two shortest), red is a fade (two longest), yellow is a watch. Morning and opening fill when IndiaRace posts them. After the race, Morning falls back to official SP.",
+  "odds": {
+    "1": [
+      {
+        "cloth": 1,
+        "night": 1.1,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 5,
+        "night": 3,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 6,
+        "night": 3.5,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "2": [
+      {
+        "cloth": 1,
+        "night": 3,
+        "morning": null,
+        "opening": null,
+        "call": "watch"
+      },
+      {
+        "cloth": 2,
+        "night": 3,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 3,
+        "night": 1.8,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 4,
+        "night": 5,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 6,
+        "night": 2.75,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      }
+    ],
+    "3": [
+      {
+        "cloth": 4,
+        "night": 1.1,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 6,
+        "night": 2.75,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      }
+    ],
+    "4": [
+      {
+        "cloth": 3,
+        "night": 1.6,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 7,
+        "night": 1.2,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      }
+    ],
+    "5": [
+      {
+        "cloth": 3,
+        "night": 6,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 4,
+        "night": 5,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      },
+      {
+        "cloth": 5,
+        "night": 2.75,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 6,
+        "night": 1.3,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      }
+    ],
+    "6": [
+      {
+        "cloth": 1,
+        "night": 2.5,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 4,
+        "night": 1.8,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 14,
+        "night": 2.5,
+        "morning": null,
+        "opening": null,
+        "call": "neg"
+      }
+    ],
+    "7": [
+      {
+        "cloth": 3,
+        "night": 4,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      },
+      {
+        "cloth": 8,
+        "night": 0.65,
+        "morning": null,
+        "opening": null,
+        "call": "pos"
+      }
+    ]
+  },
+  "gridCloths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    14
+  ]
+};
