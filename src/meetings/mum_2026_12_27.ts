@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 5,
   "nextBest": "FOXY",
   "longshot": "DARCY",
-  "irDayBest": "unpublished",
+  "irDayBest": "GUNFIRE 3 (6)",
   "feature": "The Indian 2000 Guineas (Gr.1)"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "17 Dec 2023 MARKET KING 58.5 Kgs 1:08.65 Secs",
     "shape": "9-runner. Class 5 / Horses Rated 1 to 26",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. POWEROFATTITUDE (1) 2. BAILLEE (5) 3. SATYAVAN (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win LUCKY DIAMOND (3).",
-    "irPick": "unpublished",
+    "irPick": "1. POWEROFATTITUDE (1) 2. BAILLEE (5) 3. SATYAVAN (2)",
     "ourPick": "LUCKY DIAMOND (3)",
     "nap": false,
     "runners": [
@@ -887,9 +887,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "10 Jan 2026 BAYCHIMO 57 Kgs 1:59.25 Secs",
     "shape": "6-runner. Class 3 / Horses Rated 40 to 66, (20 to 39 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. AGE OF REASON (2) 2. ENRICH (3) 3. SHAANDAAR (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win AGE OF REASON (2).",
-    "irPick": "unpublished",
+    "irPick": "1. AGE OF REASON (2) 2. ENRICH (3) 3. SHAANDAAR (4)",
     "ourPick": "AGE OF REASON (2)",
     "nap": false,
     "runners": [
@@ -1475,9 +1475,9 @@ export const races: Race[] = [
     "purse": "₹750000",
     "record": "16 Feb 2025 ESPERANZA 59 Kgs 0:56.51 Secs",
     "shape": "6-runner. Class 2 / Horses Rated 60 to 86, (40 to 59 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. GUNFIRE (6) 2. DARCY (2) 3. AZURE (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win FOXY (1).",
-    "irPick": "unpublished",
+    "irPick": "1. GUNFIRE (6) 2. DARCY (2) 3. AZURE (5)",
     "ourPick": "FOXY (1)",
     "nap": false,
     "runners": [
@@ -2057,9 +2057,9 @@ export const races: Race[] = [
     "purse": "₹1200000",
     "record": "17 Dec 2023 MARKET KING 58.5 Kgs 1:08.65 Secs",
     "shape": "9-runner. Maiden / For Horses 2 years old only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MACH ONE (3) 2. GOLDEN SERENADE (7) 3. SUNSNOW (9). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SUNSNOW (9).",
-    "irPick": "unpublished",
+    "irPick": "1. MACH ONE (3) 2. GOLDEN SERENADE (7) 3. SUNSNOW (9)",
     "ourPick": "SUNSNOW (9)",
     "nap": false,
     "runners": [
@@ -2454,9 +2454,9 @@ export const races: Race[] = [
     "purse": "₹7500000",
     "record": "15 Mar 2026 ZUCCARO 53.5 Kgs 1:33.96 Secs",
     "shape": "9-runner. Term Race / For Horses 3 years old only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. JAANDAAR (6) 2. D'ARTAGNAN (5) 3. BUCKINGHAM (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win JAANDAAR (6).",
-    "irPick": "unpublished",
+    "irPick": "1. JAANDAAR (6) 2. D'ARTAGNAN (5) 3. BUCKINGHAM (3)",
     "ourPick": "JAANDAAR (6)",
     "nap": true,
     "runners": [
@@ -3303,9 +3303,9 @@ export const races: Race[] = [
     "purse": "₹550000",
     "record": "14 Mar 2021 MIRACLE 54.5 Kgs 1:23.15 Secs",
     "shape": "14-runner. Class 4 / Horses Rated 20 to 46, Maiden 3 years old only, (0 to 19 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. CASTLE PRINCESS (9) 2. CASHEL KING (1) 3. CORNUCOPIA (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win RADIANT REIGN (2).",
-    "irPick": "unpublished",
+    "irPick": "1. CASTLE PRINCESS (9) 2. CASHEL KING (1) 3. CORNUCOPIA (4)",
     "ourPick": "RADIANT REIGN (2)",
     "nap": false,
     "runners": [
@@ -4349,9 +4349,9 @@ export const races: Race[] = [
     "purse": "₹550000",
     "record": "15 Mar 2026 ZUCCARO 53.5 Kgs 1:33.96 Secs",
     "shape": "13-runner. Class 4 / Horses Rated 20 to 46, (0 to 19 eligible)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. ZANELE (8) 2. LION HEART (11) 3. RAINBOW CONNECTION (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win RAINBOW CONNECTION (3).",
-    "irPick": "unpublished",
+    "irPick": "1. ZANELE (8) 2. LION HEART (11) 3. RAINBOW CONNECTION (3)",
     "ourPick": "RAINBOW CONNECTION (3)",
     "nap": false,
     "runners": [
