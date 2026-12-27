@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 5,
   "nextBest": "YALI",
   "longshot": "CHALLENGE ACCEPTED",
-  "irDayBest": "unpublished",
+  "irDayBest": "MAGICAL TOUCH 3 (2)",
   "feature": "The Gangotri Plate"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "8-runner. Class 5 / A Handicap For Horses Rated Up To 25, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MAZAGRAN (1) 2. SEE MY ATTITUDE (4) 3. QUALITY WARRIOR (6). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win MAZAGRAN (1).",
-    "irPick": "unpublished",
+    "irPick": "1. MAZAGRAN (1) 2. SEE MY ATTITUDE (4) 3. QUALITY WARRIOR (6)",
     "ourPick": "MAZAGRAN (1)",
     "nap": false,
     "runners": [
@@ -762,9 +762,9 @@ export const races: Race[] = [
     "purse": "₹1225000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "7-runner. Maiden / For Maiden horses, 2 year olds only",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. BIG BERTHA (2) 2. LA DIVINE (4) 3. MOONFALL (6). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win LA DIVINE (4).",
-    "irPick": "unpublished",
+    "irPick": "1. BIG BERTHA (2) 2. LA DIVINE (4) 3. MOONFALL (6)",
     "ourPick": "LA DIVINE (4)",
     "nap": false,
     "runners": [
@@ -1041,9 +1041,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "9-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward (Whips Not Permitted)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MAGICAL TOUCH (2) 2. GACCHANMANASVIN (3) 3. AMERICAN AFFAIR (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win MAGICAL TOUCH (2).",
-    "irPick": "unpublished",
+    "irPick": "1. MAGICAL TOUCH (2) 2. GACCHANMANASVIN (3) 3. AMERICAN AFFAIR (1)",
     "ourPick": "MAGICAL TOUCH (2)",
     "nap": false,
     "runners": [
@@ -1847,9 +1847,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "09 Aug 2026 N R I CRYPTO POWER 54.5 Kgs 1:05.26 Secs",
     "shape": "9-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MY TOUCH (6) 2. YALI (2) 3. MY WAY MY RULES (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win YALI (2).",
-    "irPick": "unpublished",
+    "irPick": "1. MY TOUCH (6) 2. YALI (2) 3. MY WAY MY RULES (3)",
     "ourPick": "YALI (2)",
     "nap": false,
     "runners": [
@@ -2671,9 +2671,9 @@ export const races: Race[] = [
     "purse": "₹1225000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "8-runner. Class 1 / A Handicap For Horses Rated 80 and above, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. ESPIONAGE (1) 2. CHALLENGE ACCEPTED (4) 3. ONE N ONLY (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ESPIONAGE (1).",
-    "irPick": "unpublished",
+    "irPick": "1. ESPIONAGE (1) 2. CHALLENGE ACCEPTED (4) 3. ONE N ONLY (2)",
     "ourPick": "ESPIONAGE (1)",
     "nap": true,
     "runners": [
@@ -3437,9 +3437,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "9-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward (Whips Not Permitted)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. SPORTING TOUCH (2) 2. CHERISH THE LADY (8) 3. BEVERLEY (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win SPORTING TOUCH (2).",
-    "irPick": "unpublished",
+    "irPick": "1. SPORTING TOUCH (2) 2. CHERISH THE LADY (8) 3. BEVERLEY (4)",
     "ourPick": "SPORTING TOUCH (2)",
     "nap": false,
     "runners": [
