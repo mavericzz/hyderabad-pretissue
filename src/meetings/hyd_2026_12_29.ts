@@ -11,14 +11,14 @@ export const MEETING = {
   "dayBestRace": 5,
   "nextBest": "ARTHISHA",
   "longshot": "CORINTHIAN",
-  "irDayBest": "unpublished",
+  "irDayBest": "MIX THE MAGIC 6 (3)",
   "feature": "The Sutlej Plate"
 };
 
 export const races: Race[] = [
   {
     "no": 1,
-    "official": 1,
+    "official": 93,
     "name": "The Triveni Sangam Plate",
     "class": "Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds Only",
     "dist": "1200m",
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "9-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds Only",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. CHANCED ONE (5) 2. N R I ROYAL POWER (3) 3. COSTA MESA (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win AAKARSHAKA (2).",
-    "irPick": "unpublished",
+    "irPick": "1. CHANCED ONE (5) 2. N R I ROYAL POWER (3) 3. COSTA MESA (4)",
     "ourPick": "AAKARSHAKA (2)",
     "nap": false,
     "runners": [
@@ -824,7 +824,7 @@ export const races: Race[] = [
   },
   {
     "no": 2,
-    "official": 2,
+    "official": 94,
     "name": "The Tungabhadra Plate",
     "class": "Class 4 / A Handicap For Maiden Horses Rated 20 to 45, 4 Year Olds And Upward",
     "dist": "1400m",
@@ -832,9 +832,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "8-runner. Class 4 / A Handicap For Maiden Horses Rated 20 to 45, 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. STARLIGHT DANCER (1) 2. ZINDABAD (3) 3. ANALYSIS (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win BEECH WOOD (5).",
-    "irPick": "unpublished",
+    "irPick": "1. STARLIGHT DANCER (1) 2. ZINDABAD (3) 3. ANALYSIS (2)",
     "ourPick": "BEECH WOOD (5)",
     "nap": false,
     "runners": [
@@ -1560,7 +1560,7 @@ export const races: Race[] = [
   },
   {
     "no": 3,
-    "official": 3,
+    "official": 95,
     "name": "The Sutlej Plate",
     "class": "Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
     "dist": "1600m",
@@ -1568,9 +1568,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Sep 2014 MACHIAVELLIANISM 62 Kgs 1:37.43 Secs",
     "shape": "7-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. BELGIUM WAFFLE (1) 2. PHOEBUS (2) 3. MANTLE PLUME (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win BELGIUM WAFFLE (1).",
-    "irPick": "unpublished",
+    "irPick": "1. BELGIUM WAFFLE (1) 2. PHOEBUS (2) 3. MANTLE PLUME (3)",
     "ourPick": "BELGIUM WAFFLE (1)",
     "nap": false,
     "runners": [
@@ -2026,7 +2026,7 @@ export const races: Race[] = [
         "pedigree": "Ampere(FR) - Gavotte(GB)",
         "trainer": "Jasbir Singh",
         "jockey": "Withdrawn",
-        "wt": "54.0",
+        "wt": "54",
         "al": "",
         "shoes": "A",
         "eq": "BLK-BB",
@@ -2212,7 +2212,7 @@ export const races: Race[] = [
   },
   {
     "no": 4,
-    "official": 4,
+    "official": 96,
     "name": "The Pulwama Plate",
     "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
     "dist": "1400m",
@@ -2220,9 +2220,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "14 Oct 2019 ISABELLA 50.5 Kgs 1:23.84 Secs",
     "shape": "8-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. POWER OF THE SEA (1) 2. HOME RUN (3) 3. SURREALIST (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win POWER OF THE SEA (1).",
-    "irPick": "unpublished",
+    "irPick": "1. POWER OF THE SEA (1) 2. HOME RUN (3) 3. SURREALIST (5)",
     "ourPick": "POWER OF THE SEA (1)",
     "nap": false,
     "runners": [
@@ -2917,7 +2917,7 @@ export const races: Race[] = [
   },
   {
     "no": 5,
-    "official": 5,
+    "official": 97,
     "name": "The Prayagraj Plate Div-2",
     "class": "Class 1 / A Handicap For Horses Rated 80 and above, 3 Year Olds And Upward",
     "dist": "1200m",
@@ -2925,9 +2925,9 @@ export const races: Race[] = [
     "purse": "₹1225000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "8-runner. Class 1 / A Handicap For Horses Rated 80 and above, 3 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. GACHCHHATU (5) 2. CORINTHIAN (4) 3. ASHOKA (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ASHOKA (1).",
-    "irPick": "unpublished",
+    "irPick": "1. GACHCHHATU (5) 2. CORINTHIAN (4) 3. ASHOKA (1)",
     "ourPick": "ASHOKA (1)",
     "nap": true,
     "runners": [
@@ -3664,7 +3664,7 @@ export const races: Race[] = [
   },
   {
     "no": 6,
-    "official": 6,
+    "official": 98,
     "name": "The Narmada Plate",
     "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 5 Year Olds And Upward",
     "dist": "1200m",
@@ -3672,9 +3672,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "11-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 5 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MIX THE MAGIC (3) 2. ARTHISHA (1) 3. DALI'S DESTINY (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ARTHISHA (1).",
-    "irPick": "unpublished",
+    "irPick": "1. MIX THE MAGIC (3) 2. ARTHISHA (1) 3. DALI'S DESTINY (2)",
     "ourPick": "ARTHISHA (1)",
     "nap": false,
     "runners": [
@@ -4706,7 +4706,7 @@ export const SHEET: SheetMeeting = {
   "races": [
     {
       "no": 1,
-      "official": 1,
+      "official": 93,
       "name": "The Triveni Sangam Plate",
       "class": "Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds Only",
       "dist": "1200m",
@@ -5202,7 +5202,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 2,
-      "official": 2,
+      "official": 94,
       "name": "The Tungabhadra Plate",
       "class": "Class 4 / A Handicap For Maiden Horses Rated 20 to 45, 4 Year Olds And Upward",
       "dist": "1400m",
@@ -5647,7 +5647,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 3,
-      "official": 3,
+      "official": 95,
       "name": "The Sutlej Plate",
       "class": "Class 4 / A Handicap For Horses Rated 20 to 45, 3 Year Olds And Upward",
       "dist": "1600m",
@@ -6041,7 +6041,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 4,
-      "official": 4,
+      "official": 96,
       "name": "The Pulwama Plate",
       "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
       "dist": "1400m",
@@ -6486,7 +6486,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 5,
-      "official": 5,
+      "official": 97,
       "name": "The Prayagraj Plate Div-2",
       "class": "Class 1 / A Handicap For Horses Rated 80 and above, 3 Year Olds And Upward",
       "dist": "1200m",
@@ -6931,7 +6931,7 @@ export const SHEET: SheetMeeting = {
     },
     {
       "no": 6,
-      "official": 6,
+      "official": 98,
       "name": "The Narmada Plate",
       "class": "Class 3 / A Handicap For Horses Rated 40 to 65, 5 Year Olds And Upward",
       "dist": "1200m",
