@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 4,
   "nextBest": "STELLANTIS",
   "longshot": "ROCK BANK",
-  "irDayBest": "unpublished",
+  "irDayBest": "VINFAST 5 (8)",
   "feature": "The Zara Shah Handicap"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹300000",
     "record": "01 Jan 2006 ROMANTIC FIRE 57 Kgs 1:09.65 Secs",
     "shape": "14-runner. Class 5 / For Horses Rated 1-26",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MIDNIGHT BLUE (8) 2. D HAPPY MORNING (1) 3. BLACK FLORAL (14). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win REAL HAPPINESS (4).",
-    "irPick": "unpublished",
+    "irPick": "1. MIDNIGHT BLUE (8) 2. D HAPPY MORNING (1) 3. BLACK FLORAL (14)",
     "ourPick": "REAL HAPPINESS (4)",
     "nap": false,
     "runners": [
@@ -118,7 +118,7 @@ export const races: Race[] = [
         "last5": "5-5-8-10-8-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 22 Dec 26 KOL 1100M 8/9 beaten 17.75 at 15 off 26, 60kg. 10 days out. HCP 6. Latest work 22 Sep HYD: Divine Faith (BR Kumar ) 1-0 600/45, handy.",
+        "verdict": "Last: 22 Dec 26 KOL 1100M 8/9 beaten 17.75 at 15 off 26, 60kg. 10 days out. HCP 6. Latest work 22 Sep HYD: Divine Faith (BR Kumar) 1-0 600/45, handy.",
         "similar": "Nearest trip: 22 Dec 26 KOL 1100M Class 5, 8/9 beaten 17.75 vs DIAMOND GOLD.",
         "form": [
           {
@@ -175,25 +175,25 @@ export const races: Race[] = [
             "date": "22 Sep",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Divine Faith (BR Kumar ) 1-0 600/45, handy."
+            "note": "Divine Faith (BR Kumar) 1-0 600/45, handy."
           },
           {
             "date": "09 Sep",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Divine Faith (Apprentice ) 1-0 600/45, Unextended."
+            "note": "Divine Faith (Apprentice) 1-0 600/45, Unextended."
           },
           {
             "date": "27 Jul",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Divine Faith (Rb ) 1-1 600/47, Handy."
+            "note": "Divine Faith (Rb) 1-1 600/47, Handy."
           },
           {
             "date": "26 Jul",
             "venue": "HYD",
             "clock": "800m sand (+1)",
-            "note": "Divine Faith (Rb ) 1-1 600/47, Handy."
+            "note": "Divine Faith (Rb) 1-1 600/47, Handy."
           }
         ]
       },
@@ -213,7 +213,7 @@ export const races: Race[] = [
         "last5": "8-10-6-13-10-.",
         "tissue": "24/1",
         "rank": 13,
-        "verdict": "Last: 21 Jan 26 MUM 1400M 10/10 beaten 28.75 at 20 off 20, 57.5kg. 345 days out. HCP -18. Latest work 29 Dec KOL: Lucky Diana (I Chisty), Gild Script (Suraj Pal ), 1-2 Both Jumped Out Together 2nd Named Eased Up From 1400m.",
+        "verdict": "Last: 21 Jan 26 MUM 1400M 10/10 beaten 28.75 at 20 off 20, 57.5kg. 345 days out. HCP -18. Latest work 29 Dec KOL: Lucky Diana (I Chisty), Gild Script (Suraj Pal), 1-2 Both Jumped Out Together 2nd Named Eased Up From 1400m.",
         "similar": "Nearest trip: 21 Jan 26 MUM 1400M Class 5, 10/10 beaten 28.75 vs LORD MURPHY.",
         "form": [
           {
@@ -270,25 +270,25 @@ export const races: Race[] = [
             "date": "29 Dec",
             "venue": "KOL",
             "clock": "800m gate practices (+2)",
-            "note": "Lucky Diana (I Chisty), Gild Script (Suraj Pal ), 1-2 Both Jumped Out Together 2nd Named Eased Up From 1400m."
+            "note": "Lucky Diana (I Chisty), Gild Script (Suraj Pal), 1-2 Both Jumped Out Together 2nd Named Eased Up From 1400m."
           },
           {
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (-1)",
-            "note": "Lucky Diana (Suraj Pal ) 29 Moved Freely."
+            "note": "Lucky Diana (Suraj Pal) 29 Moved Freely."
           },
           {
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "600m gate practices on course proper (-6)",
-            "note": "Lucky Diana (Suraj Pal), Magenta (I Chisty ), 38.5 Both Jumped Out Together."
+            "note": "Lucky Diana (Suraj Pal), Magenta (I Chisty), 38.5 Both Jumped Out Together."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Lucky Diana (Jitendra S ) 1-5 600/48.2, 400/32 Moved Easy."
+            "note": "Lucky Diana (Jitendra S) 1-5 600/48.2, 400/32 Moved Easy."
           }
         ]
       },
@@ -308,7 +308,7 @@ export const races: Race[] = [
         "last5": "5-2-4-8-4-.",
         "tissue": "13/5",
         "rank": 1,
-        "verdict": "Last: 03 Oct 26 KOL 1600M 4/8 beaten 8.75 at 12 off 25, 62kg. 90 days out. HCP 26. Latest work 26 Dec KOL: Real Happiness (Azharuddin), Regal Galleria (RB), star Pride (Arman Khan ), 45.5 400/28 Trio moved up close to finish levelled",
+        "verdict": "Last: 03 Oct 26 KOL 1600M 4/8 beaten 8.75 at 12 off 25, 62kg. 90 days out. HCP 26. Latest work 26 Dec KOL: Real Happiness (Azharuddin), Regal Galleria (RB), star Pride (Arman Khan), 45.5 400/28 Trio moved up close to finish levelled",
         "similar": "Nearest trip: 09 Sep 26 KOL 1200M Class 4, 8/9 beaten 11 vs SPORTING TRAINER.",
         "form": [
           {
@@ -365,25 +365,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+0)",
-            "note": "Real Happiness (Azharuddin), Regal Galleria (RB), star Pride (Arman Khan ), 45.5 400/28 Trio moved up close to finish levelled"
+            "note": "Real Happiness (Azharuddin), Regal Galleria (RB), star Pride (Arman Khan), 45.5 400/28 Trio moved up close to finish levelled"
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "800m outersand (+5)",
-            "note": "Real Happiness (Arman Khan ) 1-5.8 600/50.8, 400/32.8 Moved freely"
+            "note": "Real Happiness (Arman Khan) 1-5.8 600/50.8, 400/32.8 Moved freely"
           },
           {
             "date": "01 Oct",
             "venue": "KOL",
             "clock": "800m outer sand (-2)",
-            "note": "Real Happiness (Arman Khan), Golden Warrior (Azharuddin ), 58 600/44, 400/28 former was trounced by latter"
+            "note": "Real Happiness (Arman Khan), Golden Warrior (Azharuddin), 58 600/44, 400/28 former was trounced by latter"
           },
           {
             "date": "28 Sep",
             "venue": "KOL",
             "clock": "1200m outer sand (+4)",
-            "note": "Real Happiness (Azharuddin), Star Pride (Arman Khan ), 1-34.5 1000/1m 18, 800/57.8, 600/42.6, 400/27.8 Latter started six lengths behind finished levelled."
+            "note": "Real Happiness (Azharuddin), Star Pride (Arman Khan), 1-34.5 1000/1m 18, 800/57.8, 600/42.6, 400/27.8 Latter started six lengths behind finished levelled."
           }
         ]
       },
@@ -403,7 +403,7 @@ export const races: Race[] = [
         "last5": "3-4-3-2-4-.",
         "tissue": "24/1",
         "rank": 10,
-        "verdict": "Last: 26 Dec 26 KOL 1100M 4/8 beaten 9.5 at 10 off 25, 52kg. 6 days out. HCP 2. Latest work 04 Nov KOL: Wonderful (R Vaibhav ) 45.5 400/31 Moved Easy.",
+        "verdict": "Last: 26 Dec 26 KOL 1100M 4/8 beaten 9.5 at 10 off 25, 52kg. 6 days out. HCP 2. Latest work 04 Nov KOL: Wonderful (R Vaibhav) 45.5 400/31 Moved Easy.",
         "similar": "Nearest trip: 26 Dec 26 KOL 1100M Class 4, 4/8 beaten 9.5 vs GOLDEN HAMMER.",
         "form": [
           {
@@ -460,25 +460,25 @@ export const races: Race[] = [
             "date": "04 Nov",
             "venue": "KOL",
             "clock": "600m monsoon (+0)",
-            "note": "Wonderful (R Vaibhav ) 45.5 400/31 Moved Easy."
+            "note": "Wonderful (R Vaibhav) 45.5 400/31 Moved Easy."
           },
           {
             "date": "21 Sep",
             "venue": "KOL",
             "clock": "400m outer sand (+6)",
-            "note": "Wonderful (Jitrendra Singh ) 36 moved easy."
+            "note": "Wonderful (Jitrendra Singh) 36 moved easy."
           },
           {
             "date": "19 Sep",
             "venue": "KOL",
             "clock": "800m monsoon track (-5)",
-            "note": "Wonderful (Jitendra ) 55 600/41.2, 400/28 tightened towards end."
+            "note": "Wonderful (Jitendra) 55 600/41.2, 400/28 tightened towards end."
           },
           {
             "date": "16 Sep",
             "venue": "KOL",
             "clock": "800m outer sand (-2)",
-            "note": "Wonderful (Jitendra Aprrentice ) 57.2 600/43, 400/27 Spurted Well."
+            "note": "Wonderful (Jitendra Aprrentice) 57.2 600/43, 400/27 Spurted Well."
           }
         ]
       },
@@ -498,7 +498,7 @@ export const races: Race[] = [
         "last5": "9-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 12 Dec 26 KOL 1400M 9/14 beaten 13.75 at 9/2 off 23, 59kg. 20 days out. HCP 5. Latest work 23 Dec KOL: Aruba (Chetan Gowda ) 30 Moved Easy.",
+        "verdict": "Last: 12 Dec 26 KOL 1400M 9/14 beaten 13.75 at 9/2 off 23, 59kg. 20 days out. HCP 5. Latest work 23 Dec KOL: Aruba (Chetan Gowda) 30 Moved Easy.",
         "similar": "Nearest trip: 12 Dec 26 KOL 1400M Class 5, 9/14 beaten 13.75 vs INDIAN JACK.",
         "form": [
           {
@@ -519,25 +519,25 @@ export const races: Race[] = [
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (Even)",
-            "note": "Aruba (Chetan Gowda ) 30 Moved Easy."
+            "note": "Aruba (Chetan Gowda) 30 Moved Easy."
           },
           {
             "date": "09 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+2)",
-            "note": "Aruba (Vishal bunde ) 47.5 400/28.8 Moved smoothly"
+            "note": "Aruba (Vishal bunde) 47.5 400/28.8 Moved smoothly"
           },
           {
             "date": "26 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+1)",
-            "note": "Aruba (Jayden Alaford), Punch (RB), Under Wraps (Vishal Bunde), Roscoe (Jitu Singh ), 31 All four finished in order 1/2, 1/2, and 3 lengths"
+            "note": "Aruba (Jayden Alaford), Punch (RB), Under Wraps (Vishal Bunde), Roscoe (Jitu Singh), 31 All four finished in order 1/2, 1/2, and 3 lengths"
           },
           {
             "date": "13 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Aruba (Apprentice), My Gun Loaded (R Manish ), 33 Finished close together."
+            "note": "Aruba (Apprentice), My Gun Loaded (R Manish), 33 Finished close together."
           }
         ]
       },
@@ -557,7 +557,7 @@ export const races: Race[] = [
         "last5": "5-8-3-3-1-.",
         "tissue": "19/5",
         "rank": 3,
-        "verdict": "Last: 22 Dec 26 KOL 1100M 1/9 beaten won at 7 off 17, 55.5kg. 10 days out. HCP 23. Latest work 16 Dec KOL: Diamond Gold (Apprentice), Windy Creek (V Jaiswal), Roman Spirit (S A Amit ), 50 3rd Named Was Slowed Off.",
+        "verdict": "Last: 22 Dec 26 KOL 1100M 1/9 beaten won at 7 off 17, 55.5kg. 10 days out. HCP 23. Latest work 16 Dec KOL: Diamond Gold (Apprentice), Windy Creek (V Jaiswal), Roman Spirit (S A Amit), 50 3rd Named Was Slowed Off.",
         "similar": "Nearest trip: 22 Dec 26 KOL 1100M Class 5, 1/9 beaten 0 vs DIAMOND GOLD.",
         "form": [
           {
@@ -614,25 +614,25 @@ export const races: Race[] = [
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "600m gate practices on course proper (+5)",
-            "note": "Diamond Gold (Apprentice), Windy Creek (V Jaiswal), Roman Spirit (S A Amit ), 50 3rd Named Was Slowed Off."
+            "note": "Diamond Gold (Apprentice), Windy Creek (V Jaiswal), Roman Spirit (S A Amit), 50 3rd Named Was Slowed Off."
           },
           {
             "date": "11 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+6)",
-            "note": "Diamond Gold (Shezad Khan ) 51 400 In 32.2 Moved easy."
+            "note": "Diamond Gold (Shezad Khan) 51 400 In 32.2 Moved easy."
           },
           {
             "date": "10 Nov",
             "venue": "KOL",
             "clock": "1000m gate practice (-7)",
-            "note": "Diamond Gold (Shezad Khan ) 1-8 Jumped out well and moved up nicely."
+            "note": "Diamond Gold (Shezad Khan) 1-8 Jumped out well and moved up nicely."
           },
           {
             "date": "03 Aug",
             "venue": "KOL",
             "clock": "1000m gate practice (-13)",
-            "note": "Diamond Gold (Md Sameer), Blackstone (Sk. Israil ), 1-01.5 both jumped together while first named finished distances ahead Second named eased up from 1600m"
+            "note": "Diamond Gold (Md Sameer), Blackstone (Sk. Israil), 1-01.5 both jumped together while first named finished distances ahead Second named eased up from 1600m"
           }
         ]
       },
@@ -652,7 +652,7 @@ export const races: Race[] = [
         "last5": "4-4-10-3-5-.",
         "tissue": "41/2",
         "rank": 6,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 5/14 beaten 4.75 at 15 off 25, 51kg. 13 days out. HCP 8. Latest work 15 Dec KOL: Midnight Blue (Rb ) 34 Moved Easy.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 5/14 beaten 4.75 at 15 off 25, 51kg. 13 days out. HCP 8. Latest work 15 Dec KOL: Midnight Blue (Rb) 34 Moved Easy.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 5/14 beaten 4.75 vs CIELO.",
         "form": [
           {
@@ -709,25 +709,25 @@ export const races: Race[] = [
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Midnight Blue (Rb ) 34 Moved Easy."
+            "note": "Midnight Blue (Rb) 34 Moved Easy."
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "600m outersand (+3)",
-            "note": "Midnight Blue (I Chisty ) 48 400/30 Moved freely"
+            "note": "Midnight Blue (I Chisty) 48 400/30 Moved freely"
           },
           {
             "date": "27 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+9)",
-            "note": "Midnight Blue (I. Chisty ) 54 400/ 34.8 unextended"
+            "note": "Midnight Blue (I. Chisty) 54 400/ 34.8 unextended"
           },
           {
             "date": "26 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+0)",
-            "note": "Midnight Blue (Aryan Japtap ) 45.5 400/28 Moved nicely"
+            "note": "Midnight Blue (Aryan Japtap) 45.5 400/28 Moved nicely"
           }
         ]
       },
@@ -747,7 +747,7 @@ export const races: Race[] = [
         "last5": "7-7-2-3-12-.",
         "tissue": "29/10",
         "rank": 2,
-        "verdict": "Last: 21 Nov 26 KOL 1100M 12/14 beaten 32.5 at 5 off 23, 59kg. 41 days out. 5kg claim. HCP 25. Latest work 30 Aug PUN: Trail Blazer (N.Bhosale ) 52 600 39, Moved nicely.",
+        "verdict": "Last: 21 Nov 26 KOL 1100M 12/14 beaten 32.5 at 5 off 23, 59kg. 41 days out. 5kg claim. HCP 25. Latest work 30 Aug PUN: Trail Blazer (N.Bhosale) 52 600 39, Moved nicely.",
         "similar": "Nearest trip: 21 Nov 26 KOL 1100M Class 5, 12/14 beaten 32.5 vs STAR PRIDE.",
         "form": [
           {
@@ -804,25 +804,25 @@ export const races: Race[] = [
             "date": "30 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-8)",
-            "note": "Trail Blazer (N.Bhosale ) 52 600 39, Moved nicely."
+            "note": "Trail Blazer (N.Bhosale) 52 600 39, Moved nicely."
           },
           {
             "date": "09 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-11)",
-            "note": "Trail Blazer (Gore ) 49 600 37, Shaped well."
+            "note": "Trail Blazer (Gore) 49 600 37, Shaped well."
           },
           {
             "date": "11 Jul",
             "venue": "PUN",
             "clock": "1200m inner sand (-6)",
-            "note": "Trail Blazer (N.Bhosale), Lion Heart (J.Chinoy ), 1-24 1000 1-09, 800 55, 600 42, Former finished dist ahead."
+            "note": "Trail Blazer (N.Bhosale), Lion Heart (J.Chinoy), 1-24 1000 1-09, 800 55, 600 42, Former finished dist ahead."
           },
           {
             "date": "01 Jul",
             "venue": "PUN",
             "clock": "800m inner sand (-6)",
-            "note": "Caradoc (Gore), Trail Blazer (N.Bhosale ), 54 600 40, Latter finished 2Ls ahead."
+            "note": "Caradoc (Gore), Trail Blazer (N.Bhosale), 54 600 40, Latter finished 2Ls ahead."
           }
         ]
       },
@@ -842,7 +842,7 @@ export const races: Race[] = [
         "last5": "1-5-6-10-7-.",
         "tissue": "24/1",
         "rank": 12,
-        "verdict": "Last: 22 Dec 26 KOL 1100M 7/8 beaten 18.75 at 10 off 21, 58kg. 10 days out. HCP -4. Latest work 28 Dec KOL: Fulcrum (Rb ) 1-5 600/49.8, 400/33.2 Moved Easy.",
+        "verdict": "Last: 22 Dec 26 KOL 1100M 7/8 beaten 18.75 at 10 off 21, 58kg. 10 days out. HCP -4. Latest work 28 Dec KOL: Fulcrum (Rb) 1-5 600/49.8, 400/33.2 Moved Easy.",
         "similar": "Nearest trip: 22 Dec 26 KOL 1100M Class 5, 7/8 beaten 18.75 vs GOLD SCRIPT.",
         "form": [
           {
@@ -899,25 +899,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Fulcrum (Rb ) 1-5 600/49.8, 400/33.2 Moved Easy."
+            "note": "Fulcrum (Rb) 1-5 600/49.8, 400/33.2 Moved Easy."
           },
           {
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (Even)",
-            "note": "Fulcrum (Rb ) 30 Moved Easy."
+            "note": "Fulcrum (Rb) 30 Moved Easy."
           },
           {
             "date": "18 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Fulcrum (RB ) 32.5 Moved easy"
+            "note": "Fulcrum (RB) 32.5 Moved easy"
           },
           {
             "date": "11 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Fulcrum (Apprentice ) 35 Unextended."
+            "note": "Fulcrum (Apprentice) 35 Unextended."
           }
         ]
       },
@@ -937,7 +937,7 @@ export const races: Race[] = [
         "last5": "7-7-2-7-9-.",
         "tissue": "24/1",
         "rank": 14,
-        "verdict": "Last: 19 Dec 26 KOL 1600M 9/9 beaten 47.5 at 15 off 21, 59kg. 13 days out. Latest work 03 Aug KOL: A Wink Annda Smile (Prem), Godsend Divine (Shezad Khan ), 31 both jumped out together and started to moved easy.",
+        "verdict": "Last: 19 Dec 26 KOL 1600M 9/9 beaten 47.5 at 15 off 21, 59kg. 13 days out. Latest work 03 Aug KOL: A Wink Annda Smile (Prem), Godsend Divine (Shezad Khan), 31 both jumped out together and started to moved easy.",
         "similar": "Nearest trip: 21 Nov 26 KOL 1100M Class 5, 0/14 beaten 0 vs STAR PRIDE.",
         "form": [
           {
@@ -994,13 +994,13 @@ export const races: Race[] = [
             "date": "03 Aug",
             "venue": "KOL",
             "clock": "400m gate practice (+1)",
-            "note": "A Wink Annda Smile (Prem), Godsend Divine (Shezad Khan ), 31 both jumped out together and started to moved easy."
+            "note": "A Wink Annda Smile (Prem), Godsend Divine (Shezad Khan), 31 both jumped out together and started to moved easy."
           },
           {
             "date": "01 Aug",
             "venue": "KOL",
             "clock": "600m gate practice (+1)",
-            "note": "Hermes (S Amit), Godsend Divine (Shezad Khan ), 46 both jumped out together latter eased up and finished distance behind."
+            "note": "Hermes (S Amit), Godsend Divine (Shezad Khan), 46 both jumped out together latter eased up and finished distance behind."
           }
         ]
       },
@@ -1020,7 +1020,7 @@ export const races: Race[] = [
         "last5": "8-9-5-4-5-.",
         "tissue": "69/10",
         "rank": 4,
-        "verdict": "Last: 12 Dec 26 KOL 1400M 5/14 beaten 6.5 at 8 off 21, 58kg. 20 days out. HCP 18. Latest work 28 Nov KOL: Kadhal (Rb), Bullets And Roses (Rb ), 1-5.5 600/47.6, 400/32 Former Finished 6 Lengths Ahead.",
+        "verdict": "Last: 12 Dec 26 KOL 1400M 5/14 beaten 6.5 at 8 off 21, 58kg. 20 days out. HCP 18. Latest work 28 Nov KOL: Kadhal (Rb), Bullets And Roses (Rb), 1-5.5 600/47.6, 400/32 Former Finished 6 Lengths Ahead.",
         "similar": "Nearest trip: 12 Dec 26 KOL 1400M Class 5, 5/14 beaten 6.5 vs INDIAN JACK.",
         "form": [
           {
@@ -1077,25 +1077,25 @@ export const races: Race[] = [
             "date": "28 Nov",
             "venue": "KOL",
             "clock": "800m inner sand (+5)",
-            "note": "Kadhal (Rb), Bullets And Roses (Rb ), 1-5.5 600/47.6, 400/32 Former Finished 6 Lengths Ahead."
+            "note": "Kadhal (Rb), Bullets And Roses (Rb), 1-5.5 600/47.6, 400/32 Former Finished 6 Lengths Ahead."
           },
           {
             "date": "18 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Kadhal (Md Sameer ) 33.5 Moved easy"
+            "note": "Kadhal (Md Sameer) 33.5 Moved easy"
           },
           {
             "date": "17 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+7)",
-            "note": "Bullets And Roses (Rb), Kadhal (Rb ), 52 400/33.2 Former Finished 4 Lengths Ahead."
+            "note": "Bullets And Roses (Rb), Kadhal (Rb), 52 400/33.2 Former Finished 4 Lengths Ahead."
           },
           {
             "date": "16 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (-1)",
-            "note": "Bullets and Roses (Apprentice), Kadhal (RB ), 28.5 Former extended"
+            "note": "Bullets and Roses (Apprentice), Kadhal (RB), 28.5 Former extended"
           }
         ]
       },
@@ -1115,7 +1115,7 @@ export const races: Race[] = [
         "last5": "3-2-6-4-8-.",
         "tissue": "24/1",
         "rank": 11,
-        "verdict": "Last: 26 Dec 26 KOL 1100M 8/9 beaten 5.75 at 10 off 22, 50kg. 6 days out. HCP 2. Latest work 15 Dec KOL: Marcolini (Jitendra Singh Apprentice), Nizbati Malang (Md Sameer ), 1-2.5 600/46, 400/29 Finished Together.",
+        "verdict": "Last: 26 Dec 26 KOL 1100M 8/9 beaten 5.75 at 10 off 22, 50kg. 6 days out. HCP 2. Latest work 15 Dec KOL: Marcolini (Jitendra Singh Apprentice), Nizbati Malang (Md Sameer), 1-2.5 600/46, 400/29 Finished Together.",
         "similar": "Nearest trip: 26 Dec 26 KOL 1100M Class 4, 8/9 beaten 5.75 vs SABAR.",
         "form": [
           {
@@ -1172,25 +1172,25 @@ export const races: Race[] = [
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Marcolini (Jitendra Singh Apprentice), Nizbati Malang (Md Sameer ), 1-2.5 600/46, 400/29 Finished Together."
+            "note": "Marcolini (Jitendra Singh Apprentice), Nizbati Malang (Md Sameer), 1-2.5 600/46, 400/29 Finished Together."
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "400m outersand (-1)",
-            "note": "Nizbati Malang (Abdul Fazal), Rumour (Md Sameer ), 29 Finished together"
+            "note": "Nizbati Malang (Abdul Fazal), Rumour (Md Sameer), 29 Finished together"
           },
           {
             "date": "01 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Rumour (Jitendra Singh), Nizbati Malang (RB ), 49 400/30.8 Both moved easy"
+            "note": "Rumour (Jitendra Singh), Nizbati Malang (RB), 49 400/30.8 Both moved easy"
           },
           {
             "date": "30 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+1)",
-            "note": "Nizbati Malang (Jayden Alford), Rumour (Md Sameer ), 31.5 Finished Together."
+            "note": "Nizbati Malang (Jayden Alford), Rumour (Md Sameer), 31.5 Finished Together."
           }
         ]
       },
@@ -1210,7 +1210,7 @@ export const races: Race[] = [
         "last5": "6-7-6-9-4-.",
         "tissue": "31/4",
         "rank": 5,
-        "verdict": "Last: 22 Dec 26 KOL 1100M 4/9 beaten 3.75 at 5/2 off 18, 56kg. 10 days out. HCP 17. Latest work 19 Dec KOL: Black Floral (Varun ) 58.5 600/43.8, 400/27.6 Moved Nicely.",
+        "verdict": "Last: 22 Dec 26 KOL 1100M 4/9 beaten 3.75 at 5/2 off 18, 56kg. 10 days out. HCP 17. Latest work 19 Dec KOL: Black Floral (Varun) 58.5 600/43.8, 400/27.6 Moved Nicely.",
         "similar": "Nearest trip: 22 Dec 26 KOL 1100M Class 5, 4/9 beaten 3.75 vs DIAMOND GOLD.",
         "form": [
           {
@@ -1267,25 +1267,25 @@ export const races: Race[] = [
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Black Floral (Varun ) 58.5 600/43.8, 400/27.6 Moved Nicely."
+            "note": "Black Floral (Varun) 58.5 600/43.8, 400/27.6 Moved Nicely."
           },
           {
             "date": "24 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Black Floral (RB ) 34 Moved easy"
+            "note": "Black Floral (RB) 34 Moved easy"
           },
           {
             "date": "03 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+5)",
-            "note": "Black Floral (Varun ) 50 400/31.4 Moved Easy."
+            "note": "Black Floral (Varun) 50 400/31.4 Moved Easy."
           },
           {
             "date": "26 Aug",
             "venue": "KOL",
             "clock": "800m outer sand (+4)",
-            "note": "Black Floral (rb ) 1-4.4 600/49, 400/33 moved easy."
+            "note": "Black Floral (rb) 1-4.4 600/49, 400/33 moved easy."
           }
         ]
       }
@@ -1301,9 +1301,9 @@ export const races: Race[] = [
     "purse": "₹400000",
     "record": "03 Mar 2024 JULIETTE 57.5 Kgs 2:26.78 Secs",
     "shape": "8-runner. Class 4 / For Horses Rated 21-46,Rated 1-26,. Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. BORN TO SHINE (3) 2. VIKING (1) 3. SOUL AQUARIAN (8). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win VIKING (1).",
-    "irPick": "unpublished",
+    "irPick": "1. BORN TO SHINE (3) 2. VIKING (1) 3. SOUL AQUARIAN (8)",
     "ourPick": "VIKING (1)",
     "nap": false,
     "runners": [
@@ -1323,7 +1323,7 @@ export const races: Race[] = [
         "last5": "2-7-6-2-1-.",
         "tissue": "7/8",
         "rank": 1,
-        "verdict": "Last: 12 Dec 26 KOL 2000M 1/9 beaten won at 5 off 36, 58kg. 20 days out. HCP 46. Latest work 27 Dec MYS: Selma (Rb), Striking Viking (Rb ), 1-10 800/54, 600/39, Former Moved Well & Finished 2 Lengths Ahead.",
+        "verdict": "Last: 12 Dec 26 KOL 2000M 1/9 beaten won at 5 off 36, 58kg. 20 days out. HCP 46. Latest work 21 Dec KOL: Duesenberg (Rb), Viking (Rb), 52 400/34 Both Unextended.",
         "similar": "Nearest trip: 31 Jan 26 MUM 2400M Class 4, 8/9 beaten 8 vs DIEGO GARCIA.",
         "form": [
           {
@@ -1377,28 +1377,28 @@ export const races: Race[] = [
         ],
         "work": [
           {
-            "date": "27 Dec",
-            "venue": "MYS",
-            "clock": "1000m outer sand (-5)",
-            "note": "Selma (Rb), Striking Viking (Rb ), 1-10 800/54, 600/39, Former Moved Well & Finished 2 Lengths Ahead."
-          },
-          {
             "date": "21 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+7)",
-            "note": "Duesenberg (Rb), Viking (Rb ), 52 400/34 Both Unextended."
-          },
-          {
-            "date": "20 Dec",
-            "venue": "MYS",
-            "clock": "600m outer sand (-6)",
-            "note": "Striking Viking (RB ) 39 Moved well"
+            "note": "Duesenberg (Rb), Viking (Rb), 52 400/34 Both Unextended."
           },
           {
             "date": "08 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Viking (M S Deora ) 32 Moved easy"
+            "note": "Viking (M S Deora) 32 Moved easy"
+          },
+          {
+            "date": "01 Dec",
+            "venue": "KOL",
+            "clock": "400m outer sand (-1)",
+            "note": "Viking (M S Deora) 28.5 Extended"
+          },
+          {
+            "date": "24 Nov",
+            "venue": "KOL",
+            "clock": "800m outer sand (-1)",
+            "note": "Angelisa (R Vaibhav), Viking (M S Deora), 58.5 600/43.8, 400/27.6 Former finished distance ahead"
           }
         ]
       },
@@ -1418,7 +1418,7 @@ export const races: Race[] = [
         "last5": "10-6-1-8-.",
         "tissue": "65/8",
         "rank": 3,
-        "verdict": "Last: 12 Dec 26 KOL 2000M 8/9 beaten 22.5 at 5/4 off 40, 60kg. 20 days out. HCP 30. Latest work 29 Dec KOL: Concordia (Hindu Singh), Divine Gift (A S Peter ), 27 Former Finished 3 Lengths Ahead.",
+        "verdict": "Last: 12 Dec 26 KOL 2000M 8/9 beaten 22.5 at 5/4 off 40, 60kg. 20 days out. HCP 30. Latest work 29 Dec KOL: Concordia (Hindu Singh), Divine Gift (A S Peter), 27 Former Finished 3 Lengths Ahead.",
         "similar": "Nearest trip: 12 Dec 26 KOL 2000M Class 4, 8/9 beaten 22.5 vs VIKING.",
         "form": [
           {
@@ -1475,25 +1475,25 @@ export const races: Race[] = [
             "date": "29 Dec",
             "venue": "KOL",
             "clock": "400m outersand (-3)",
-            "note": "Concordia (Hindu Singh), Divine Gift (A S Peter ), 27 Former Finished 3 Lengths Ahead."
+            "note": "Concordia (Hindu Singh), Divine Gift (A S Peter), 27 Former Finished 3 Lengths Ahead."
           },
           {
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Satisfaction (RB), Born To Shine (M Bhaskar), Divine Gift (A S Peter), Concordia (Hindu Singh ), 1-2 600/47, 400/30 Pair finished together"
+            "note": "Satisfaction (RB), Born To Shine (M Bhaskar), Divine Gift (A S Peter), Concordia (Hindu Singh), 1-2 600/47, 400/30 Pair finished together"
           },
           {
             "date": "09 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Divine Gift (A S Peter), Concordia (Hindu Singh ), 59 600/43, 400/28 Pair finished close together"
+            "note": "Divine Gift (A S Peter), Concordia (Hindu Singh), 59 600/43, 400/28 Pair finished close together"
           },
           {
             "date": "03 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (Even)",
-            "note": "Divine Gift (Parveen Apprentice), Concordia (Hindu Singh ), 30 Finished Together."
+            "note": "Divine Gift (Parveen Apprentice), Concordia (Hindu Singh), 30 Finished Together."
           }
         ]
       },
@@ -1513,7 +1513,7 @@ export const races: Race[] = [
         "last5": "1-.",
         "tissue": "27/10",
         "rank": 2,
-        "verdict": "Last: 19 Dec 26 KOL 1600M 1/9 beaten won at 6/10 off 23, 60kg. 13 days out. HCP 39. Latest work 26 Dec KOL: Satisfaction (RB), Born To Shine (M Bhaskar), Divine Gift (A S Peter), Concordia (Hindu Singh ), 1-2 600/47, 400/30 Pair finished together",
+        "verdict": "Last: 19 Dec 26 KOL 1600M 1/9 beaten won at 6/10 off 23, 60kg. 13 days out. HCP 39. Latest work 26 Dec KOL: Satisfaction (RB), Born To Shine (M Bhaskar), Divine Gift (A S Peter), Concordia (Hindu Singh), 1-2 600/47, 400/30 Pair finished together",
         "similar": "Nearest trip: 19 Dec 26 KOL 1600M Class 5, 1/9 beaten 0 vs BORN TO SHINE.",
         "form": [
           {
@@ -1534,25 +1534,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Satisfaction (RB), Born To Shine (M Bhaskar), Divine Gift (A S Peter), Concordia (Hindu Singh ), 1-2 600/47, 400/30 Pair finished together"
+            "note": "Satisfaction (RB), Born To Shine (M Bhaskar), Divine Gift (A S Peter), Concordia (Hindu Singh), 1-2 600/47, 400/30 Pair finished together"
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (Even)",
-            "note": "Born To Shine (M Bhaskar), Satisfaction (Rb ), 45 400/29 Former Superior."
+            "note": "Born To Shine (M Bhaskar), Satisfaction (Rb), 45 400/29 Former Superior."
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Armenian (Rb), Born To Shine (M Baskar ), 34 Former 4 Lengths Ahead."
+            "note": "Armenian (Rb), Born To Shine (M Baskar), 34 Former 4 Lengths Ahead."
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "400m outersand (+3)",
-            "note": "Armenian (RB), Born to Shine (M Baskar ), 33.6 Former finished 7 lengths ahead"
+            "note": "Armenian (RB), Born to Shine (M Baskar), 33.6 Former finished 7 lengths ahead"
           }
         ]
       },
@@ -1642,7 +1642,7 @@ export const races: Race[] = [
         "last5": "1-4-3-3-3-.",
         "tissue": "101/8",
         "rank": 5,
-        "verdict": "Last: 22 Dec 26 KOL 1600M 3/11 beaten 4.25 at ? off 36, 55.5kg. 10 days out. HCP 26. Latest work 08 Dec KOL: Simran's Attitude (Varun ) 44.5 400/29 Moved freely",
+        "verdict": "Last: 22 Dec 26 KOL 1600M 3/11 beaten 4.25 at ? off 36, 55.5kg. 10 days out. HCP 26. Latest work 08 Dec KOL: Simran s Attitude (Varun) 44.5 400/29 Moved freely",
         "similar": "Nearest trip: 22 Dec 26 KOL 1600M Class 4, 3/11 beaten 4.25 vs ANIGRAHA.",
         "form": [
           {
@@ -1699,25 +1699,25 @@ export const races: Race[] = [
             "date": "08 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+0)",
-            "note": "Simran's Attitude (Varun ) 44.5 400/29 Moved freely"
+            "note": "Simran s Attitude (Varun) 44.5 400/29 Moved freely"
           },
           {
             "date": "18 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+0)",
-            "note": "Simran's Attitude (RB ) 29.5 Moved easy"
+            "note": "Simran s Attitude (RB) 29.5 Moved easy"
           },
           {
             "date": "16 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Simran's Attitude (Varun ) 34.5 Moved half pace"
+            "note": "Simran s Attitude (Varun) 34.5 Moved half pace"
           },
           {
             "date": "08 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Simran's Attitude (Rb ) 49 400/32 Moved Easy."
+            "note": "Simran s Attitude (Rb) 49 400/32 Moved Easy."
           }
         ]
       },
@@ -1737,7 +1737,7 @@ export const races: Race[] = [
         "last5": "9-12-12-8-3-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 31 Oct 26 PUN 2400M 3/7 beaten 8.75 at 20 off 29, 53.5kg. 62 days out. HCP -12. Latest work 21 Dec KOL: Ange Raphael (Hindu Singh ) 55 600/36 Moved Half Pace.",
+        "verdict": "Last: 31 Oct 26 PUN 2400M 3/7 beaten 8.75 at 20 off 29, 53.5kg. 62 days out. HCP -12. Latest work 21 Dec KOL: Ange Raphael (Hindu Singh) 55 600/36 Moved Half Pace.",
         "similar": "Nearest trip: 31 Oct 26 PUN 2400M Class 4, 3/7 beaten 8.75 vs EXOTIC STAR.",
         "form": [
           {
@@ -1794,25 +1794,25 @@ export const races: Race[] = [
             "date": "21 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+10)",
-            "note": "Ange Raphael (Hindu Singh ) 55 600/36 Moved Half Pace."
+            "note": "Ange Raphael (Hindu Singh) 55 600/36 Moved Half Pace."
           },
           {
             "date": "09 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+3)",
-            "note": "Anigraha (Hindu Singh), Ange Raphael (A S Peter ), 48 400/31 Both were lived easy"
+            "note": "Anigraha (Hindu Singh), Ange Raphael (A S Peter), 48 400/31 Both were lived easy"
           },
           {
             "date": "04 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+8)",
-            "note": "Ange Raphael (Rb ) 53.5 400/34 Moved Easy."
+            "note": "Ange Raphael (Rb) 53.5 400/34 Moved Easy."
           },
           {
             "date": "22 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-5)",
-            "note": "Ange Raphael (Ramswarup), Gonzalo (Shekhawat ), 1-10 800/56, 600/42, former started & finished 3Ls ahead."
+            "note": "Ange Raphael (Ramswarup), Gonzalo (Shekhawat), 1-10 800/56, 600/42, former started & finished 3Ls ahead."
           }
         ]
       },
@@ -1832,7 +1832,7 @@ export const races: Race[] = [
         "last5": "6-9-4-2-6-.",
         "tissue": "125/8",
         "rank": 6,
-        "verdict": "Last: 22 Dec 26 KOL 1600M 6/11 beaten 8.75 at ? off 36, 55.5kg. 10 days out. 5kg claim. HCP 24. Latest work 07 Nov KOL: Lineupandcollect (K Sunny Kumar ) 58.5 600/44.8, 400/28 Moved Smoothly.",
+        "verdict": "Last: 22 Dec 26 KOL 1600M 6/11 beaten 8.75 at ? off 36, 55.5kg. 10 days out. 5kg claim. HCP 24. Latest work 07 Nov KOL: Lineupandcollect (K Sunny Kumar) 58.5 600/44.8, 400/28 Moved Smoothly.",
         "similar": "Nearest trip: 22 Dec 26 KOL 1600M Class 4, 6/11 beaten 8.75 vs ANIGRAHA.",
         "form": [
           {
@@ -1889,25 +1889,25 @@ export const races: Race[] = [
             "date": "07 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Lineupandcollect (K Sunny Kumar ) 58.5 600/44.8, 400/28 Moved Smoothly."
+            "note": "Lineupandcollect (K Sunny Kumar) 58.5 600/44.8, 400/28 Moved Smoothly."
           },
           {
             "date": "05 Sep",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Lineupandcollect (R Vaibhav ) 32 moved easy."
+            "note": "Lineupandcollect (R Vaibhav) 32 moved easy."
           },
           {
             "date": "22 Aug",
             "venue": "KOL",
             "clock": "1000m outer sand (+15)",
-            "note": "Fortune Warrior (Gopal Singh Apprentice), Lineupandcollect (V R Jagadeesh ), 1-30 800/1-13, 600/55, 400/34 Both Unextended And Finished Together."
+            "note": "Fortune Warrior (Gopal Singh Apprentice), Lineupandcollect (V R Jagadeesh), 1-30 800/1-13, 600/55, 400/34 Both Unextended And Finished Together."
           },
           {
             "date": "14 Aug",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Fifty Shades (Rb), Lineupandcollect (Rb ), 32 Both Were Moved Easy."
+            "note": "Fifty Shades (Rb), Lineupandcollect (Rb), 32 Both Were Moved Easy."
           }
         ]
       },
@@ -1927,7 +1927,7 @@ export const races: Race[] = [
         "last5": "4-6-5-2-1-.",
         "tissue": "91/10",
         "rank": 4,
-        "verdict": "Last: 28 Nov 26 KOL 2000M 1/7 beaten won at 11/4 off 17, 55.5kg. 34 days out. HCP 29. Latest work 19 Dec KOL: Soul Aquarian (Rb ) 33 Moved Easy.",
+        "verdict": "Last: 28 Nov 26 KOL 2000M 1/7 beaten won at 11/4 off 17, 55.5kg. 34 days out. HCP 29. Latest work 19 Dec KOL: Soul Aquarian (Rb) 33 Moved Easy.",
         "similar": "Nearest trip: 28 Nov 26 KOL 2000M Class 5, 1/7 beaten 0 vs SOUL AQUARIAN.",
         "form": [
           {
@@ -1984,25 +1984,25 @@ export const races: Race[] = [
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Soul Aquarian (Rb ) 33 Moved Easy."
+            "note": "Soul Aquarian (Rb) 33 Moved Easy."
           },
           {
             "date": "24 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+0)",
-            "note": "Soul Aquarian (RB ) 29.5 Moved freely"
+            "note": "Soul Aquarian (RB) 29.5 Moved freely"
           },
           {
             "date": "18 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+5)",
-            "note": "Soul Aquarian (RB ) 50 400/29.4 Moved easy"
+            "note": "Soul Aquarian (RB) 50 400/29.4 Moved easy"
           },
           {
             "date": "17 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+1)",
-            "note": "Soul Aquarian (Rb ) 46.5 400/29 Looked Good."
+            "note": "Soul Aquarian (Rb) 46.5 400/29 Looked Good."
           }
         ]
       }
@@ -2018,9 +2018,9 @@ export const races: Race[] = [
     "purse": "₹550000",
     "record": "03 Mar 2024 SIEGE COURAGEOUS 56.5 Kgs 1:22.52 Secs",
     "shape": "8-runner. Class 2 / For Horses Rated 61-86,Rated 41-66 Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. EAGLE EYE (8) 2. EXCEED (3) 3. CASHA (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win STELLANTIS (2).",
-    "irPick": "unpublished",
+    "irPick": "1. EAGLE EYE (8) 2. EXCEED (3) 3. CASHA (4)",
     "ourPick": "STELLANTIS (2)",
     "nap": false,
     "runners": [
@@ -2040,7 +2040,7 @@ export const races: Race[] = [
         "last5": "5-3-8-1-7-.",
         "tissue": "173/8",
         "rank": 5,
-        "verdict": "Last: 17 Nov 26 KOL 1600M 7/8 beaten 15.75 at 12 off 81, 60kg. 45 days out. HCP 52. Latest work 26 Nov KOL: Golden Warrior (Apprentice ) 1-10 800/57, 600/42, 400/28 moved on the bit.",
+        "verdict": "Last: 17 Nov 26 KOL 1600M 7/8 beaten 15.75 at 12 off 81, 60kg. 45 days out. HCP 52. Latest work 26 Nov KOL: Golden Warrior (Apprentice) 1-10 800/57, 600/42, 400/28 moved on the bit.",
         "similar": "Nearest trip: 17 Nov 26 KOL 1600M Class 2, 7/8 beaten 15.75 vs SAIKO.",
         "form": [
           {
@@ -2097,25 +2097,25 @@ export const races: Race[] = [
             "date": "26 Nov",
             "venue": "KOL",
             "clock": "1000m inner sand (-5)",
-            "note": "Golden Warrior (Apprentice ) 1-10 800/57, 600/42, 400/28 moved on the bit."
+            "note": "Golden Warrior (Apprentice) 1-10 800/57, 600/42, 400/28 moved on the bit."
           },
           {
             "date": "15 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "Golden Warrior (Azharuddin ) 1-1.5 600/45.8, 400/28 Moved nicely"
+            "note": "Golden Warrior (Azharuddin) 1-1.5 600/45.8, 400/28 Moved nicely"
           },
           {
             "date": "12 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+1)",
-            "note": "Golden Warrior (Arman Khan ) 46 400 In 29 Moved fluently."
+            "note": "Golden Warrior (Arman Khan) 46 400 In 29 Moved fluently."
           },
           {
             "date": "10 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (-2)",
-            "note": "Golden Warrior (Rb), Don'tstopthemusic (Arman Khan ), 43 400 In 25.6 Pair impressed."
+            "note": "Golden Warrior (Rb), Don tstopthemusic (Arman Khan), 43 400 In 25.6 Pair impressed."
           }
         ]
       },
@@ -2135,7 +2135,7 @@ export const races: Race[] = [
         "last5": "4-2-3-4-4-.",
         "tissue": "7/10",
         "rank": 1,
-        "verdict": "Last: 22 Dec 26 KOL 1400M 4/8 beaten 8 at 13/2 off 78, 58.5kg. 10 days out. 5kg claim. HCP 78. Latest work 28 Dec KOL: Stellantis (I Chisty ) 45 400/29 Moved Freely.",
+        "verdict": "Last: 22 Dec 26 KOL 1400M 4/8 beaten 8 at 13/2 off 78, 58.5kg. 10 days out. 5kg claim. HCP 78. Latest work 28 Dec KOL: Stellantis (I Chisty) 45 400/29 Moved Freely.",
         "similar": "Nearest trip: 22 Dec 26 KOL 1400M Class 2, 4/8 beaten 8 vs FABLE.",
         "form": [
           {
@@ -2192,25 +2192,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (Even)",
-            "note": "Stellantis (I Chisty ) 45 400/29 Moved Freely."
+            "note": "Stellantis (I Chisty) 45 400/29 Moved Freely."
           },
           {
             "date": "18 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (Even)",
-            "note": "Stellantis (I Chisty ) 45 400/28 Moved well"
+            "note": "Stellantis (I Chisty) 45 400/28 Moved well"
           },
           {
             "date": "17 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Stellantis (Suraj Pal Apprentice), Bay Wind (I Chisty ), 1-2.5 600/47, 400/30.2 Former Finished Distance Ahead."
+            "note": "Stellantis (Suraj Pal Apprentice), Bay Wind (I Chisty), 1-2.5 600/47, 400/30.2 Former Finished Distance Ahead."
           },
           {
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Stellantis (Hindu Singh ) 59 600/44, 400/27 Moved Freely."
+            "note": "Stellantis (Hindu Singh) 59 600/44, 400/27 Moved Freely."
           }
         ]
       },
@@ -2230,7 +2230,7 @@ export const races: Race[] = [
         "last5": "2-3-1-1-4-.",
         "tissue": "25/8",
         "rank": 2,
-        "verdict": "Last: 19 Dec 26 KOL 1600M 0/6 beaten 0 at ? off 74, 60kg. 13 days out. HCP 69. Latest work 17 Dec KOL: Exceed (Shah Alam Apprentice), Upperstreet (Ajoy), Aura Bender (Vinit Chavan ), 2-2 1200/1-44.2, 1000/1-28.2, 800/1-9, 600/49, 400/33 Trio Moved Easy.",
+        "verdict": "Last: 19 Dec 26 KOL 1600M 0/6 beaten 0 at ? off 74, 60kg. 13 days out. HCP 69. Latest work 17 Dec KOL: Exceed (Shah Alam Apprentice), Upperstreet (Ajoy), Aura Bender (Vinit Chavan), 2-2 1200/1-44.2, 1000/1-28.2, 800/1-9, 600/49, 400/33 Trio Moved Easy.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1600M Class 2, 0/6 beaten 0 vs RENAISSANCE.",
         "form": [
           {
@@ -2287,25 +2287,25 @@ export const races: Race[] = [
             "date": "17 Dec",
             "venue": "KOL",
             "clock": "1400m outer sand (+17)",
-            "note": "Exceed (Shah Alam Apprentice), Upperstreet (Ajoy), Aura Bender (Vinit Chavan ), 2-2 1200/1-44.2, 1000/1-28.2, 800/1-9, 600/49, 400/33 Trio Moved Easy."
+            "note": "Exceed (Shah Alam Apprentice), Upperstreet (Ajoy), Aura Bender (Vinit Chavan), 2-2 1200/1-44.2, 1000/1-28.2, 800/1-9, 600/49, 400/33 Trio Moved Easy."
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "1200m outer sand (+4)",
-            "note": "Exceed (P Tejeshwar ) 1-34.5 1000/1-17.6, 800/57.8, 600/42.8, 400/26.6 Impressed."
+            "note": "Exceed (P Tejeshwar) 1-34.5 1000/1-17.6, 800/57.8, 600/42.8, 400/26.6 Impressed."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "As You Like It (P Tejeshwar), Exceed (Vinit Chavan ), 1-5 600/51.2, 400/32.8 Former Distance Ahead."
+            "note": "As You Like It (P Tejeshwar), Exceed (Vinit Chavan), 1-5 600/51.2, 400/32.8 Former Distance Ahead."
           },
           {
             "date": "10 Dec",
             "venue": "KOL",
             "clock": "800m outersand (-1)",
-            "note": "As You Like it (P Tejeshwar), Exceed (Vinit Chavan ), 59 600/44, 400/28 former extended finished far ahead"
+            "note": "As You Like it (P Tejeshwar), Exceed (Vinit Chavan), 59 600/44, 400/28 former extended finished far ahead"
           }
         ]
       },
@@ -2325,7 +2325,7 @@ export const races: Race[] = [
         "last5": "7-6-7-4-3-.",
         "tissue": "63/4",
         "rank": 4,
-        "verdict": "Last: 12 Dec 26 KOL 1200M 3/9 beaten 10.75 at 10 off 70, 58kg. 20 days out. HCP 55. Latest work 26 Dec KOL: Cashable (RB ) 33 Moved easy",
+        "verdict": "Last: 12 Dec 26 KOL 1200M 3/9 beaten 10.75 at 10 off 70, 58kg. 20 days out. HCP 55. Latest work 10 Dec KOL: Casha (Azharuddin) 48.5 400/29 moved easy.",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Class 2, 3/9 beaten 10.75 vs LUTHER.",
         "form": [
           {
@@ -2379,28 +2379,28 @@ export const races: Race[] = [
         ],
         "work": [
           {
-            "date": "26 Dec",
+            "date": "10 Dec",
+            "venue": "KOL",
+            "clock": "600m outersand (+3)",
+            "note": "Casha (Azharuddin) 48.5 400/29 moved easy."
+          },
+          {
+            "date": "13 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Cashable (RB ) 33 Moved easy"
+            "note": "Casha (Rb) 33 Moved easy."
           },
           {
-            "date": "19 Dec",
+            "date": "12 Nov",
             "venue": "KOL",
-            "clock": "400m outer sand (-2)",
-            "note": "Aperol (Azharuddin), Cashalaika (Rb ), 27.5 Former Extended And Finished Distance Ahead."
+            "clock": "600m outer sand (+7)",
+            "note": "Casha (Azharuddin) 52 400 In 33.6 Moved easy."
           },
           {
-            "date": "19 Dec",
+            "date": "10 Nov",
             "venue": "KOL",
-            "clock": "600m outer sand (-2)",
-            "note": "Aperol (Azharuddin), Cashalaika (Rb ), 42.5 400/27.8 Former Impressed Finished Distance Ahead."
-          },
-          {
-            "date": "15 Dec",
-            "venue": "KOL",
-            "clock": "400m outer sand (+3)",
-            "note": "Cashable (Arman K ) 33 Moved Easy."
+            "clock": "600m outer sand (+1)",
+            "note": "Casha (Azharuddin) 46.5 400 In 29.8 Moved freely."
           }
         ]
       },
@@ -2420,7 +2420,7 @@ export const races: Race[] = [
         "last5": "9-9-8-8-8-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 12 Dec 26 KOL 1200M 8/9 beaten 22.5 at 10 off 71, 58.5kg. 20 days out. Latest work 26 Dec KOL: Rinku Romeo (Prem Wadkar ) 1-8.5 600/53.4, 400/35.6 Eased up completely",
+        "verdict": "Last: 12 Dec 26 KOL 1200M 8/9 beaten 22.5 at 10 off 71, 58.5kg. 20 days out. Latest work 26 Dec KOL: Rinku Romeo (Prem Wadkar) 1-8.5 600/53.4, 400/35.6 Eased up completely",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Class 2, 8/9 beaten 22.5 vs LUTHER.",
         "form": [
           {
@@ -2477,25 +2477,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+8)",
-            "note": "Rinku Romeo (Prem Wadkar ) 1-8.5 600/53.4, 400/35.6 Eased up completely"
+            "note": "Rinku Romeo (Prem Wadkar) 1-8.5 600/53.4, 400/35.6 Eased up completely"
           },
           {
             "date": "10 Dec",
             "venue": "KOL",
             "clock": "400m outersand (+4)",
-            "note": "Rinku Romeo (V Jaiswal ) 34 Unextended"
+            "note": "Rinku Romeo (V Jaiswal) 34 Unextended"
           },
           {
             "date": "02 Dec",
             "venue": "KOL",
             "clock": "1000m outersand (+4)",
-            "note": "Rinku Romeo (RB ) 1-19 800/1-0, 600/45, 400/28.8 Extended towards end"
+            "note": "Rinku Romeo (RB) 1-19 800/1-0, 600/45, 400/28.8 Extended towards end"
           },
           {
             "date": "21 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+6)",
-            "note": "Rinku Romeo (RB ) 51 400/32 Moved easy"
+            "note": "Rinku Romeo (RB) 51 400/32 Moved easy"
           }
         ]
       },
@@ -2515,7 +2515,7 @@ export const races: Race[] = [
         "last5": "5-1-3-2-2-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 09 Sep 26 KOL 2000M 2/5 beaten 10 at 17/4 off 68, 56kg. 114 days out. HCP 38. Latest work 29 Dec KOL: Togo (Vishal Bunde), Jaisalmer (Md Sameer ), 29 Finished Together.",
+        "verdict": "Last: 09 Sep 26 KOL 2000M 2/5 beaten 10 at 17/4 off 68, 56kg. 114 days out. HCP 38. Latest work 29 Dec KOL: Togo (Vishal Bunde), Jaisalmer (Md Sameer), 29 Finished Together.",
         "similar": "Nearest trip: 20 Aug 26 KOL 1600M Class 2, 2/5 beaten 5 vs HEART.",
         "form": [
           {
@@ -2572,25 +2572,25 @@ export const races: Race[] = [
             "date": "29 Dec",
             "venue": "KOL",
             "clock": "400m outersand (-1)",
-            "note": "Togo (Vishal Bunde), Jaisalmer (Md Sameer ), 29 Finished Together."
+            "note": "Togo (Vishal Bunde), Jaisalmer (Md Sameer), 29 Finished Together."
           },
           {
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Togo (Vishal Bunde ) 33 Moved Easy."
+            "note": "Togo (Vishal Bunde) 33 Moved Easy."
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (-1)",
-            "note": "Roscoe (Md Sameer), Togo (Vishal Bunde ), 29 Former Moved Better."
+            "note": "Roscoe (Md Sameer), Togo (Vishal Bunde), 29 Former Moved Better."
           },
           {
             "date": "24 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Togo (Chetan Gowda), Roscoe (Md Sameer ), 34 Former Was 4 Lengths Ahead."
+            "note": "Togo (Chetan Gowda), Roscoe (Md Sameer), 34 Former Was 4 Lengths Ahead."
           }
         ]
       },
@@ -2610,7 +2610,7 @@ export const races: Race[] = [
         "last5": "5-3-2-4-3-.",
         "tissue": "18/5",
         "rank": 3,
-        "verdict": "Last: 19 Dec 26 KOL 1600M 3/6 beaten 2.75 at 9/4 off 69, 57.5kg. 13 days out. HCP 68. Latest work 28 Dec KOL: Seneca (Suraj Pal ) 32 Moved Easy.",
+        "verdict": "Last: 19 Dec 26 KOL 1600M 3/6 beaten 2.75 at 9/4 off 69, 57.5kg. 13 days out. HCP 68. Latest work 28 Dec KOL: Seneca (Suraj Pal) 32 Moved Easy.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1600M Class 2, 3/6 beaten 2.75 vs RENAISSANCE.",
         "form": [
           {
@@ -2667,25 +2667,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Seneca (Suraj Pal ) 32 Moved Easy."
+            "note": "Seneca (Suraj Pal) 32 Moved Easy."
           },
           {
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+0)",
-            "note": "Seneca (Arman Khan ) 1-0.5 600/45, 400/27.6 Extended nicely"
+            "note": "Seneca (Arman Khan) 1-0.5 600/45, 400/27.6 Extended nicely"
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Seneca (Azahruddin ) 1-5 600/47, 400/31 Moved Easy."
+            "note": "Seneca (Azahruddin) 1-5 600/47, 400/31 Moved Easy."
           },
           {
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-3)",
-            "note": "Seneca (Shezad Khan ) 57 600/42, 400/27 Spurted Well."
+            "note": "Seneca (Shezad Khan) 57 600/42, 400/27 Spurted Well."
           }
         ]
       },
@@ -2705,7 +2705,7 @@ export const races: Race[] = [
         "last5": "3-2-2-4-3-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 24 Oct 26 MYS 1200M 3/16 beaten 3.75 at 13/4 off 62, 51.5kg. 69 days out. HCP 48. Latest work 28 Dec KOL: Eagle Eye (Shezad Khan), Hermes (Vishal Bunde ), 1-2.5 Both Jumped Out Together First Named Was Moved Impressively.",
+        "verdict": "Last: 24 Oct 26 MYS 1200M 3/16 beaten 3.75 at 13/4 off 62, 51.5kg. 69 days out. HCP 48. Latest work 28 Dec KOL: Eagle Eye (Shezad Khan), Hermes (Vishal Bunde), 1-2.5 Both Jumped Out Together First Named Was Moved Impressively.",
         "similar": "Nearest trip: 24 Oct 26 MYS 1200M Class 2, 3/16 beaten 3.75 vs FLIGHT ON.",
         "form": [
           {
@@ -2762,25 +2762,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "1000m gate practices (-12)",
-            "note": "Eagle Eye (Shezad Khan), Hermes (Vishal Bunde ), 1-2.5 Both Jumped Out Together First Named Was Moved Impressively."
+            "note": "Eagle Eye (Shezad Khan), Hermes (Vishal Bunde), 1-2.5 Both Jumped Out Together First Named Was Moved Impressively."
           },
           {
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+4)",
-            "note": "Eagle Eye (Shezad Khan ) 1-4 600/50, 400/33 Eased up"
+            "note": "Eagle Eye (Shezad Khan) 1-4 600/50, 400/33 Eased up"
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Eagle Eye (Shezad Khan ) 1-5.5 600/48.8, 400/32 Moved Freely."
+            "note": "Eagle Eye (Shezad Khan) 1-5.5 600/48.8, 400/32 Moved Freely."
           },
           {
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+2)",
-            "note": "Eagle Eye (Shezad Khan ) 47.5 400/27.8 Moved Smoothly."
+            "note": "Eagle Eye (Shezad Khan) 47.5 400/27.8 Moved Smoothly."
           }
         ]
       }
@@ -2796,9 +2796,9 @@ export const races: Race[] = [
     "purse": "₹1100000",
     "record": "01 Jan 2016 FALCON 54.5 Kgs 2:16.16 Secs",
     "shape": "5-runner. Class 1 / For Horses Rated 81 And Above,Rated 61-86 Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. GOLDEN THUNDER (2) 2. YOUREMANORBORNE (5) 3. ROCK BANK (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win TRUTH (1).",
-    "irPick": "unpublished",
+    "irPick": "1. GOLDEN THUNDER (2) 2. YOUREMANORBORNE (5) 3. ROCK BANK (3)",
     "ourPick": "TRUTH (1)",
     "nap": true,
     "runners": [
@@ -2818,7 +2818,7 @@ export const races: Race[] = [
         "last5": "6-8-4-7-5-.",
         "tissue": "1/4",
         "rank": 1,
-        "verdict": "Last: 04 Oct 26 HYD 1600M 5/6 beaten 4.5 at 20 off 106, 60kg. 89 days out. HCP 107. Latest work 29 Dec KOL: Truth (Shezad Khan), Blackstone (Apprentice In ), 40 Both Jumped Out Together.",
+        "verdict": "Last: 04 Oct 26 HYD 1600M 5/6 beaten 4.5 at 20 off 106, 60kg. 89 days out. HCP 107. Latest work 29 Dec KOL: Truth (Shezad Khan), Blackstone (Apprentice In), 40 Both Jumped Out Together.",
         "similar": "Nearest trip: 14 Sep 25 HYD 2400M Term Race, 6/10 beaten 6.25 vs STAR OF NIGHT.",
         "form": [
           {
@@ -2875,25 +2875,25 @@ export const races: Race[] = [
             "date": "29 Dec",
             "venue": "KOL",
             "clock": "600m gate practices (-5)",
-            "note": "Truth (Shezad Khan), Blackstone (Apprentice In ), 40 Both Jumped Out Together."
-          },
-          {
-            "date": "22 Dec",
-            "venue": "MYS",
-            "clock": "600m outer sand (-2)",
-            "note": "Truth In Wine (Rb ) 43 Looks Fit."
+            "note": "Truth (Shezad Khan), Blackstone (Apprentice In), 40 Both Jumped Out Together."
           },
           {
             "date": "21 Dec",
             "venue": "KOL",
             "clock": "1200m outer sand (+0)",
-            "note": "Truth (N B Kuldeep Singh ) 1-30.5 1000/1-14.8, 800/58.8, 600/44, 400/29 Moved Freely."
+            "note": "Truth (N B Kuldeep Singh) 1-30.5 1000/1-14.8, 800/58.8, 600/44, 400/29 Moved Freely."
           },
           {
-            "date": "19 Dec",
-            "venue": "MYS",
-            "clock": "800m outer sand (-7)",
-            "note": "Truth In Wine (Rb ) 53 600/39, Slightly Extended."
+            "date": "18 Dec",
+            "venue": "KOL",
+            "clock": "800m outer sand (-4)",
+            "note": "Truth (Shezad Khan) 56 600/42, 400/26 Displayed nicely"
+          },
+          {
+            "date": "15 Dec",
+            "venue": "KOL",
+            "clock": "400m outer sand (+4)",
+            "note": "Truth (Shezad Khan) 34 Moved Easy."
           }
         ]
       },
@@ -2913,7 +2913,7 @@ export const races: Race[] = [
         "last5": "4-9-11-10-7-.",
         "tissue": "8/1",
         "rank": 2,
-        "verdict": "Last: 30 Oct 26 HYD 1600M 7/7 beaten 11 at 12 off 102, 59.5kg. 63 days out. HCP 85. Latest work 26 Dec KOL: Oliver (Md Sameer), Golden Thunder (Vishal Bunde ), 1-00 600/45, 400/28 Pair finished together",
+        "verdict": "Last: 30 Oct 26 HYD 1600M 7/7 beaten 11 at 12 off 102, 59.5kg. 63 days out. HCP 85. Latest work 26 Dec KOL: Oliver (Md Sameer), Golden Thunder (Vishal Bunde), 1-00 600/45, 400/28 Pair finished together",
         "similar": "Nearest trip: 05 Jul 26 BAN 2200M Term Race, 11/13 beaten 17.25 vs ZUCCARO.",
         "form": [
           {
@@ -2970,25 +2970,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (Even)",
-            "note": "Oliver (Md Sameer), Golden Thunder (Vishal Bunde ), 1-00 600/45, 400/28 Pair finished together"
+            "note": "Oliver (Md Sameer), Golden Thunder (Vishal Bunde), 1-00 600/45, 400/28 Pair finished together"
           },
           {
             "date": "21 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+8)",
-            "note": "Golden Thunder (Vishal Bunde ) 53.5 400/33 Moved Easy."
+            "note": "Golden Thunder (Vishal Bunde) 53.5 400/33 Moved Easy."
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "400m outersand (+4)",
-            "note": "Golden Thunder (Vishal Bunde ) 34 Moved easy"
+            "note": "Golden Thunder (Vishal Bunde) 34 Moved easy"
           },
           {
             "date": "10 Dec",
             "venue": "KOL",
             "clock": "600m outersand (+4)",
-            "note": "Golden Thunder (Vishal Bunde ) 49 400/30 moved freely"
+            "note": "Golden Thunder (Vishal Bunde) 49 400/30 moved freely"
           }
         ]
       },
@@ -3008,7 +3008,7 @@ export const races: Race[] = [
         "last5": "1-6-8-1-3-.",
         "tissue": "99/8",
         "rank": 3,
-        "verdict": "Last: 12 Dec 26 KOL 1600M 3/7 beaten 5.75 at 9 off 96, 55kg. 20 days out. HCP 81. Latest work 28 Dec KOL: Rock Bank (Ajoy ) 55.2 600/43, 400/30 Eased Up Towards End.",
+        "verdict": "Last: 12 Dec 26 KOL 1600M 3/7 beaten 5.75 at 9 off 96, 55kg. 20 days out. HCP 81. Latest work 28 Dec KOL: Rock Bank (Ajoy) 55.2 600/43, 400/30 Eased Up Towards End.",
         "similar": "Nearest trip: 06 Aug 25 MYS 2000M Class 2, 1/7 beaten 0 vs ROCK BANK.",
         "form": [
           {
@@ -3065,25 +3065,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "800m monsoon (-4)",
-            "note": "Rock Bank (Ajoy ) 55.2 600/43, 400/30 Eased Up Towards End."
+            "note": "Rock Bank (Ajoy) 55.2 600/43, 400/30 Eased Up Towards End."
           },
           {
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "600m monsoon track (-4)",
-            "note": "Rock Bank (Ajoy ) 41 400/26 Moved on the bit"
+            "note": "Rock Bank (Ajoy) 41 400/26 Moved on the bit"
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "400m monsoon (-1)",
-            "note": "Rock Bank (Rb ) 29 Moved Easy."
+            "note": "Rock Bank (Rb) 29 Moved Easy."
           },
           {
             "date": "10 Dec",
             "venue": "KOL",
             "clock": "600m monsoon track (-3)",
-            "note": "Rock Bank (Ajoy ) 42 400/28 Moved well"
+            "note": "Rock Bank (Ajoy) 42 400/28 Moved well"
           }
         ]
       },
@@ -3103,7 +3103,7 @@ export const races: Race[] = [
         "last5": "3-7-4-2-7-.",
         "tissue": "24/1",
         "rank": 4,
-        "verdict": "Last: 12 Dec 26 KOL 1600M 7/7 beaten 11 at 15 off 92, 53kg. 20 days out. HCP 57. Latest work 28 Dec KOL: Rosalia (Shah Alam), Main Street (Ajoy ), 32 Former Finished 2 Lengths Ahead.",
+        "verdict": "Last: 12 Dec 26 KOL 1600M 7/7 beaten 11 at 15 off 92, 53kg. 20 days out. HCP 57. Latest work 28 Dec KOL: Rosalia (Shah Alam), Main Street (Ajoy), 32 Former Finished 2 Lengths Ahead.",
         "similar": "Nearest trip: 03 Oct 26 KOL 2000M Class 1, 2/5 beaten 6.25 vs MINDFUL.",
         "form": [
           {
@@ -3160,25 +3160,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Rosalia (Shah Alam), Main Street (Ajoy ), 32 Former Finished 2 Lengths Ahead."
+            "note": "Rosalia (Shah Alam), Main Street (Ajoy), 32 Former Finished 2 Lengths Ahead."
           },
           {
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+3)",
-            "note": "Magnifico (N B Kuldeep Singh), Main Street (P. Tejeshwar ), 1-3 600/49, 400/33.4 Both moved easy"
+            "note": "Magnifico (N B Kuldeep Singh), Main Street (P. Tejeshwar), 1-3 600/49, 400/33.4 Both moved easy"
           },
           {
             "date": "09 Dec",
             "venue": "KOL",
             "clock": "1000m outer sand (+19)",
-            "note": "Fable (Ajoy), Main Street (P. Tejeshwar ), 1-34 1000/1-19, 800/59.2, 600/44, 400/29 Finished together"
+            "note": "Fable (Ajoy), Main Street (P. Tejeshwar), 1-34 1000/1-19, 800/59.2, 600/44, 400/29 Finished together"
           },
           {
             "date": "01 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "Great Guns (Ajoy), Main Street (P. Tejeshwar ), 1-1 600/45.6, 400/27.8 Pair moved up nicely"
+            "note": "Great Guns (Ajoy), Main Street (P. Tejeshwar), 1-1 600/45.6, 400/27.8 Pair moved up nicely"
           }
         ]
       },
@@ -3198,7 +3198,7 @@ export const races: Race[] = [
         "last5": "1-1-2-2-7-.",
         "tissue": "24/1",
         "rank": 5,
-        "verdict": "Last: 02 Oct 26 PUN 1800M 7/7 beaten 7.5 at 15 off 72, 51kg. 91 days out. HCP 38. Latest work 19 Dec KOL: Youremanorborne (N B Kuldeep Singhg ) 35 Unextended.",
+        "verdict": "Last: 02 Oct 26 PUN 1800M 7/7 beaten 7.5 at 15 off 72, 51kg. 91 days out. HCP 38. Latest work 19 Dec KOL: Youremanorborne (N B Kuldeep Singhg) 35 Unextended.",
         "similar": "Nearest trip: 06 Sep 26 PUN 2000M Class 2, 2/5 beaten 1 vs ENDURANCE.",
         "form": [
           {
@@ -3255,25 +3255,25 @@ export const races: Race[] = [
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Youremanorborne (N B Kuldeep Singhg ) 35 Unextended."
+            "note": "Youremanorborne (N B Kuldeep Singhg) 35 Unextended."
           },
           {
             "date": "21 Nov",
             "venue": "PUN",
             "clock": "1200m inner sand (-9)",
-            "note": "Youremanorborne (N.B.Kuldeep ) 1-21 1000/1-06, 800/51, 600/38 Pleased"
+            "note": "Youremanorborne (N.B.Kuldeep) 1-21 1000/1-06, 800/51, 600/38 Pleased"
           },
           {
             "date": "25 Oct",
             "venue": "PUN",
             "clock": "1000m inner sand (-6)",
-            "note": "Youremanorborne (N.B.Kuldeep ) 1-09 800 54, 600 40, Easy"
+            "note": "Youremanorborne (N.B.Kuldeep) 1-09 800 54, 600 40, Easy"
           },
           {
             "date": "29 Sep",
             "venue": "PUN",
             "clock": "600m inner sand (-6)",
-            "note": "Youremanorborne (Shrikant ) 39 Easy."
+            "note": "Youremanorborne (Shrikant) 39 Easy."
           }
         ]
       }
@@ -3289,9 +3289,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "02 Apr 2024 LA DOMINATE 50.5 Kgs 1:04.01 Secs",
     "shape": "9-runner. Class 3 / For Horses Rated 41-66,Rated 21-46,. Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. VINFAST (8) 2. ENOLA HOLMES (3) 3. DIVINE RUN (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ASHWA BRAZIL (4).",
-    "irPick": "unpublished",
+    "irPick": "1. VINFAST (8) 2. ENOLA HOLMES (3) 3. DIVINE RUN (5)",
     "ourPick": "ASHWA BRAZIL (4)",
     "nap": false,
     "runners": [
@@ -3311,7 +3311,7 @@ export const races: Race[] = [
         "last5": "10-8-6-8-3-.",
         "tissue": "28/5",
         "rank": 4,
-        "verdict": "Last: 22 Dec 26 KOL 1400M 3/8 beaten 7 at 12 off 65, 52kg. 10 days out. 5kg claim. HCP 52. Latest work 28 Dec KOL: Aeropoli Orb) () 33 Moved Easy.",
+        "verdict": "Last: 22 Dec 26 KOL 1400M 3/8 beaten 7 at 12 off 65, 52kg. 10 days out. 5kg claim. HCP 52. Latest work 03 Dec KOL: Aeropoli (I Chisty) 27 Spurted Nicely.",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Class 2, 8/10 beaten 18.75 vs TIMELESS FORTUNE.",
         "form": [
           {
@@ -3365,28 +3365,28 @@ export const races: Race[] = [
         ],
         "work": [
           {
-            "date": "28 Dec",
-            "venue": "KOL",
-            "clock": "400m outer sand (+3)",
-            "note": "Aeropoli Orb) () 33 Moved Easy."
-          },
-          {
             "date": "03 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (-3)",
-            "note": "Aeropoli (I Chisty ) 27 Spurted Nicely."
+            "note": "Aeropoli (I Chisty) 27 Spurted Nicely."
           },
           {
             "date": "14 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Aeropoli (RB ) 33 Moved easy"
+            "note": "Aeropoli (RB) 33 Moved easy"
           },
           {
             "date": "14 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Aeropoli (Rb ) 33 Moved Easy."
+            "note": "Aeropoli (Rb) 33 Moved Easy."
+          },
+          {
+            "date": "05 Nov",
+            "venue": "KOL",
+            "clock": "800m outer sand (+6)",
+            "note": "Aeropoli (Rb), Dubai Safari (Rb), 1-6 600 In 52 400 In 31 Former finished 7 lengths ahead."
           }
         ]
       },
@@ -3406,7 +3406,7 @@ export const races: Race[] = [
         "last5": "5-5-12-7-5-.",
         "tissue": "116/5",
         "rank": 7,
-        "verdict": "Last: 12 Dec 26 KOL 1200M 5/9 beaten 15.5 at 10 off 67, 56.5kg. 20 days out. HCP 39. Latest work 26 Dec KOL: Oishika (M S Deora), Malva (R Vaibhav ), 1-30 1000/1-16.2, 800/59, 600/45.4, 400/29 Former of the pair finished 2 lengths ahead",
+        "verdict": "Last: 12 Dec 26 KOL 1200M 5/9 beaten 15.5 at 10 off 67, 56.5kg. 20 days out. HCP 39. Latest work 26 Dec KOL: Oishika (M S Deora), Malva (R Vaibhav), 1-30 1000/1-16.2, 800/59, 600/45.4, 400/29 Former of the pair finished 2 lengths ahead",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Class 2, 5/9 beaten 15.5 vs LUTHER.",
         "form": [
           {
@@ -3463,25 +3463,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+30)",
-            "note": "Oishika (M S Deora), Malva (R Vaibhav ), 1-30 1000/1-16.2, 800/59, 600/45.4, 400/29 Former of the pair finished 2 lengths ahead"
+            "note": "Oishika (M S Deora), Malva (R Vaibhav), 1-30 1000/1-16.2, 800/59, 600/45.4, 400/29 Former of the pair finished 2 lengths ahead"
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+1)",
-            "note": "Oishika (M S Deora ) 46 400/29 Moved Freely."
+            "note": "Oishika (M S Deora) 46 400/29 Moved Freely."
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "400m outersand (+4)",
-            "note": "Oishika (RB), Gallica (M S Deora), Malva (Aryan Japtap App ), 34.2 Trio finished accordingly by 7 and 3 lengths"
+            "note": "Oishika (RB), Gallica (M S Deora), Malva (Aryan Japtap App), 34.2 Trio finished accordingly by 7 and 3 lengths"
           },
           {
             "date": "03 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Oishika (Aryan Japtap Apprentice ) 34 Unextended."
+            "note": "Oishika (Aryan Japtap Apprentice) 34 Unextended."
           }
         ]
       },
@@ -3501,7 +3501,7 @@ export const races: Race[] = [
         "last5": "2-1-2-2-4-.",
         "tissue": "39/10",
         "rank": 2,
-        "verdict": "Last: 28 Nov 26 KOL 1200M 4/12 beaten 5 at 2 off 58, 58.5kg. 34 days out. HCP 55. Latest work 23 Dec KOL: Enola Holmes (Vishal Bunde), Roscoe (Md Sameer ), 1-1.5 600/46, 400/28 Both Were Moved Nicely.",
+        "verdict": "Last: 28 Nov 26 KOL 1200M 4/12 beaten 5 at 2 off 58, 58.5kg. 34 days out. HCP 55. Latest work 23 Dec KOL: Enola Holmes (Vishal Bunde), Roscoe (Md Sameer), 1-1.5 600/46, 400/28 Both Were Moved Nicely.",
         "similar": "Nearest trip: 28 Nov 26 KOL 1200M Class 3, 4/12 beaten 5 vs SANTANA ROW.",
         "form": [
           {
@@ -3558,25 +3558,25 @@ export const races: Race[] = [
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "Enola Holmes (Vishal Bunde), Roscoe (Md Sameer ), 1-1.5 600/46, 400/28 Both Were Moved Nicely."
+            "note": "Enola Holmes (Vishal Bunde), Roscoe (Md Sameer), 1-1.5 600/46, 400/28 Both Were Moved Nicely."
           },
           {
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Enola Holmes (Rb ) 35 Moved Easy."
+            "note": "Enola Holmes (Rb) 35 Moved Easy."
           },
           {
             "date": "13 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+0)",
-            "note": "Enola Holmes (R Shelar ) 45.5 400/28 Shaped nicely"
+            "note": "Enola Holmes (R Shelar) 45.5 400/28 Shaped nicely"
           },
           {
             "date": "24 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+2)",
-            "note": "Enola Holmes (R Shelar ) 47 400/28.2 Finished nicely"
+            "note": "Enola Holmes (R Shelar) 47 400/28.2 Finished nicely"
           }
         ]
       },
@@ -3596,7 +3596,7 @@ export const races: Race[] = [
         "last5": "4-5-6-4-3-.",
         "tissue": "7/5",
         "rank": 1,
-        "verdict": "Last: 21 Nov 26 KOL 1100M 3/7 beaten 1.5 at 9/4 off 54, 55.5kg. 41 days out. 5kg claim. HCP 62. Latest work 19 Dec KOL: Ashwa Brazil (S A Amit ) 1-12 600/52.8, 400/31.6 Moved Easy.",
+        "verdict": "Last: 21 Nov 26 KOL 1100M 3/7 beaten 1.5 at 9/4 off 54, 55.5kg. 41 days out. 5kg claim. HCP 62. Latest work 19 Dec KOL: Ashwa Brazil (S A Amit) 1-12 600/52.8, 400/31.6 Moved Easy.",
         "similar": "Nearest trip: 21 Nov 26 KOL 1100M Class 3, 3/7 beaten 1.5 vs CITY OF JOY.",
         "form": [
           {
@@ -3653,25 +3653,25 @@ export const races: Race[] = [
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+12)",
-            "note": "Ashwa Brazil (S A Amit ) 1-12 600/52.8, 400/31.6 Moved Easy."
+            "note": "Ashwa Brazil (S A Amit) 1-12 600/52.8, 400/31.6 Moved Easy."
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Ashwa Brazil (S A Amit ) 35 Moved Easy."
+            "note": "Ashwa Brazil (S A Amit) 35 Moved Easy."
           },
           {
             "date": "14 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (-3)",
-            "note": "Ashwa Brazil (V Jaiswal ) 57 600/43.2, 400/26.2 Moved nicely"
+            "note": "Ashwa Brazil (V Jaiswal) 57 600/43.2, 400/26.2 Moved nicely"
           },
           {
             "date": "14 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (-2)",
-            "note": "Ashwa Brazil (V Jaiswal ) 57.2 600/43.2, 400/26.2 Moved Nicely."
+            "note": "Ashwa Brazil (V Jaiswal) 57.2 600/43.2, 400/26.2 Moved Nicely."
           }
         ]
       },
@@ -3691,7 +3691,7 @@ export const races: Race[] = [
         "last5": "8-1-1-1-3-.",
         "tissue": "79/8",
         "rank": 6,
-        "verdict": "Last: 26 Sep 26 KOL 1200M 3/10 beaten 3 at 4/10 off 52, 55.5kg. 97 days out. HCP 47. Latest work 25 Dec KOL: Divine Run (Rb ) 1-5 600/49, 400/32 Moved Easy.",
+        "verdict": "Last: 26 Sep 26 KOL 1200M 3/10 beaten 3 at 4/10 off 52, 55.5kg. 97 days out. HCP 47. Latest work 25 Dec KOL: Divine Run (Rb) 1-5 600/49, 400/32 Moved Easy.",
         "similar": "Nearest trip: 26 Sep 26 KOL 1200M Class 3, 3/10 beaten 3 vs DR DOOM.",
         "form": [
           {
@@ -3748,25 +3748,25 @@ export const races: Race[] = [
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Divine Run (Rb ) 1-5 600/49, 400/32 Moved Easy."
+            "note": "Divine Run (Rb) 1-5 600/49, 400/32 Moved Easy."
           },
           {
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Divine Run (V Jaiswal ) 32 Moved Easy."
+            "note": "Divine Run (V Jaiswal) 32 Moved Easy."
           },
           {
             "date": "17 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-6)",
-            "note": "Divine Run (V Jaiswal ) 54 600/41.6, 400/26 An Eye Cathcing Performance."
+            "note": "Divine Run (V Jaiswal) 54 600/41.6, 400/26 An Eye Cathcing Performance."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Divine Run (V Jaiswal ) 58.5 600/44.8, 400/27.8 Moved Freely."
+            "note": "Divine Run (V Jaiswal) 58.5 600/44.8, 400/27.8 Moved Freely."
           }
         ]
       },
@@ -3786,7 +3786,7 @@ export const races: Race[] = [
         "last5": "6-7-1-9-9-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 17 Nov 26 KOL 1400M 9/9 beaten 20.75 at 15 off 51, 56kg. 45 days out. HCP 20. Latest work 16 Dec KOL: Dubai Ruler (I Chisty), Goddess Of War (Aryan Japtap ), 49 Both Jumped Together.",
+        "verdict": "Last: 17 Nov 26 KOL 1400M 9/9 beaten 20.75 at 15 off 51, 56kg. 45 days out. HCP 20. Latest work 16 Dec KOL: Dubai Ruler (I Chisty), Goddess Of War (Aryan Japtap), 49 Both Jumped Together.",
         "similar": "Nearest trip: 09 Sep 26 KOL 1200M Class 4, 7/9 beaten 11 vs SPORTING TRAINER.",
         "form": [
           {
@@ -3843,25 +3843,25 @@ export const races: Race[] = [
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "600m gate practices on course proper (+4)",
-            "note": "Dubai Ruler (I Chisty), Goddess Of War (Aryan Japtap ), 49 Both Jumped Together."
+            "note": "Dubai Ruler (I Chisty), Goddess Of War (Aryan Japtap), 49 Both Jumped Together."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+1)",
-            "note": "Dubai Ruler (Suraj Pal Apprentice ) 46.5 Jumped Out Well."
+            "note": "Dubai Ruler (Suraj Pal Apprentice) 46.5 Jumped Out Well."
           },
           {
             "date": "10 Dec",
             "venue": "KOL",
             "clock": "400m outersand (-2)",
-            "note": "Dubai Ruler (I Chisty), Sergeant King (Sk Isarail ), 28 Finished together"
+            "note": "Dubai Ruler (I Chisty), Sergeant King (Sk Isarail), 28 Finished together"
           },
           {
             "date": "09 Dec",
             "venue": "KOL",
             "clock": "800m gate practice (-8)",
-            "note": "She's My Gal (Suraj pal), Dubai Ruler (I Chisty ), 52 both jumped together. First named slower at start."
+            "note": "She s My Gal (Suraj pal), Dubai Ruler (I Chisty), 52 both jumped together. First named slower at start."
           }
         ]
       },
@@ -3881,7 +3881,7 @@ export const races: Race[] = [
         "last5": "2-1-5-3-3-.",
         "tissue": "5/1",
         "rank": 3,
-        "verdict": "Last: 03 May 26 BAN 1200M 3/9 beaten 1.5 at 2 off 43, 61.5kg. 243 days out. HCP 53. Latest work 28 Dec KOL: Mutual Trust (Shah Alam ) 1-5 600/50, 400/33.8 Moved Absolutely Easy.",
+        "verdict": "Last: 03 May 26 BAN 1200M 3/9 beaten 1.5 at 2 off 43, 61.5kg. 243 days out. HCP 53. Latest work 28 Dec KOL: Mutual Trust (Shah Alam) 1-5 600/50, 400/33.8 Moved Absolutely Easy.",
         "similar": "Nearest trip: 03 May 26 BAN 1200M Class 4, 3/9 beaten 1.5 vs MNEMOSYNE.",
         "form": [
           {
@@ -3938,25 +3938,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "800m monsoon (+5)",
-            "note": "Mutual Trust (Shah Alam ) 1-5 600/50, 400/33.8 Moved Absolutely Easy."
+            "note": "Mutual Trust (Shah Alam) 1-5 600/50, 400/33.8 Moved Absolutely Easy."
           },
           {
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "600m monsoon track (-4)",
-            "note": "Mutual Trust (Shah Alam ) 40.5 400/25 Excelled."
+            "note": "Mutual Trust (Shah Alam) 40.5 400/25 Excelled."
           },
           {
             "date": "01 Dec",
             "venue": "KOL",
             "clock": "800m monsoon track (-8)",
-            "note": "Mutual Trust (Vinit Chavan ) 51.5 600/38.2, 400/25.4 Moved nicely"
+            "note": "Mutual Trust (Vinit Chavan) 51.5 600/38.2, 400/25.4 Moved nicely"
           },
           {
             "date": "30 Nov",
             "venue": "KOL",
             "clock": "800m monsoon (-4)",
-            "note": "Mutual Trust (Vinit Chavan), Rock Bank (R B ), 55.5 600/41.4, 400/28 Both Moved Easy Former Finished 2 Lengths Ahead."
+            "note": "Mutual Trust (Vinit Chavan), Rock Bank (R B), 55.5 600/41.4, 400/28 Both Moved Easy Former Finished 2 Lengths Ahead."
           }
         ]
       },
@@ -3976,7 +3976,7 @@ export const races: Race[] = [
         "last5": "3-3-1-2-2-.",
         "tissue": "71/10",
         "rank": 5,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 2/14 beaten 2.5 at 11/10 off 45, 60kg. 13 days out. HCP 50. Latest work 15 Dec KOL: Vinfast (Abdul Fazal ) 45.5 400/29 Moved Freely.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 2/14 beaten 2.5 at 11/10 off 45, 60kg. 13 days out. HCP 50. Latest work 15 Dec KOL: Vinfast (Abdul Fazal) 45.5 400/29 Moved Freely.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 2/14 beaten 2.5 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -4033,25 +4033,25 @@ export const races: Race[] = [
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+0)",
-            "note": "Vinfast (Abdul Fazal ) 45.5 400/29 Moved Freely."
+            "note": "Vinfast (Abdul Fazal) 45.5 400/29 Moved Freely."
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "400m outersand (+2)",
-            "note": "Vinfast (K Sunny Kumar), Fresh Hope (Ranveer Singh ), 32.2 Former finished 2 lengths ahead"
+            "note": "Vinfast (K Sunny Kumar), Fresh Hope (Ranveer Singh), 32.2 Former finished 2 lengths ahead"
           },
           {
             "date": "09 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (-1)",
-            "note": "Vinfast (Ranbeer App), Merchant of Venice (Azharuddin ), 43.5 400/29 Formermoved 6 lengths ahead"
+            "note": "Vinfast (Ranbeer App), Merchant of Venice (Azharuddin), 43.5 400/29 Formermoved 6 lengths ahead"
           },
           {
             "date": "28 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (-9)",
-            "note": "Vinfast (Vishal Bunde ) 35.5 Unextended."
+            "note": "Vinfast (Vishal Bunde) 35.5 Unextended."
           }
         ]
       },
@@ -4071,7 +4071,7 @@ export const races: Race[] = [
         "last5": "7-6-7-7-10-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 28 Nov 26 KOL 1200M 10/12 beaten 19.5 at 15 off 47, 53kg. 34 days out. HCP 4. Latest work 28 Dec KOL: Multi Success (V Jaiswal ) 33 Moved Absolutely Easy After The Jump.",
+        "verdict": "Last: 28 Nov 26 KOL 1200M 10/12 beaten 19.5 at 15 off 47, 53kg. 34 days out. HCP 4. Latest work 28 Dec KOL: Multi Success (V Jaiswal) 33 Moved Absolutely Easy After The Jump.",
         "similar": "Nearest trip: 28 Nov 26 KOL 1200M Class 3, 10/12 beaten 19.5 vs SANTANA ROW.",
         "form": [
           {
@@ -4128,25 +4128,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "400m gate practices (+3)",
-            "note": "Multi Success (V Jaiswal ) 33 Moved Absolutely Easy After The Jump."
+            "note": "Multi Success (V Jaiswal) 33 Moved Absolutely Easy After The Jump."
           },
           {
             "date": "21 Dec",
             "venue": "KOL",
             "clock": "600m gate practices on course proper (+4)",
-            "note": "Multi Success (V Jaiswal In ) 49 Jumped Out Well And Soon Started To Move Easy."
+            "note": "Multi Success (V Jaiswal In) 49 Jumped Out Well And Soon Started To Move Easy."
           },
           {
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "600m gate practices on course proper (+8)",
-            "note": "Multi Success (V Jaiswal ) 53.5 Jumped Out Well And Moved Up Easily."
+            "note": "Multi Success (V Jaiswal) 53.5 Jumped Out Well And Moved Up Easily."
           },
           {
             "date": "27 Oct",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Multi Success (Apprentice), Bullets And Roses (S A Amit ), 1-2 600 In 47.4 400 In 30.2 Former finished 2 lengths ahead."
+            "note": "Multi Success (Apprentice), Bullets And Roses (S A Amit), 1-2 600 In 47.4 400 In 30.2 Former finished 2 lengths ahead."
           }
         ]
       }
@@ -4162,9 +4162,9 @@ export const races: Race[] = [
     "purse": "₹500000",
     "record": "02 Apr 2024 LA DOMINATE 50.5 Kgs 1:04.01 Secs",
     "shape": "9-runner. Class 3 / For Horses Rated 41-66,Rated 21-46,. Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. ELEVATE (5) 2. SABAR (9) 3. SOLEVA (7). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win LIVE IT LOVE IT (1).",
-    "irPick": "unpublished",
+    "irPick": "1. ELEVATE (5) 2. SABAR (9) 3. SOLEVA (7)",
     "ourPick": "LIVE IT LOVE IT (1)",
     "nap": false,
     "runners": [
@@ -4184,7 +4184,7 @@ export const races: Race[] = [
         "last5": "1-2-2-1-1-.",
         "tissue": "3/5",
         "rank": 1,
-        "verdict": "Last: 14 Nov 26 KOL 1100M 1/9 beaten won at 5/2 off 55, 55kg. 48 days out. HCP 64. Latest work 26 Dec KOL: Live It Love It (MN B Kuldeep Singh ) 58 600/41.2, 400/26.8 Moved with more in hand",
+        "verdict": "Last: 14 Nov 26 KOL 1100M 1/9 beaten won at 5/2 off 55, 55kg. 48 days out. HCP 64. Latest work 26 Dec KOL: Live It Love It (MN B Kuldeep Singh) 58 600/41.2, 400/26.8 Moved with more in hand",
         "similar": "Nearest trip: 14 Nov 26 KOL 1100M Class 3, 1/9 beaten 0 vs LIVE IT LOVE IT.",
         "form": [
           {
@@ -4241,25 +4241,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-2)",
-            "note": "Live It Love It (MN B Kuldeep Singh ) 58 600/41.2, 400/26.8 Moved with more in hand"
+            "note": "Live It Love It (MN B Kuldeep Singh) 58 600/41.2, 400/26.8 Moved with more in hand"
           },
           {
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+1)",
-            "note": "Live It Love It (Rb ) 31 Moved Easy."
+            "note": "Live It Love It (Rb) 31 Moved Easy."
           },
           {
             "date": "07 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+0)",
-            "note": "Live it Love it (Ajoy ) 30.5 Moved easy"
+            "note": "Live it Love it (Ajoy) 30.5 Moved easy"
           },
           {
             "date": "03 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "Live It Love It (Ajoy ) 1-1.5 600/46, 400/28 Extended."
+            "note": "Live It Love It (Ajoy) 1-1.5 600/46, 400/28 Extended."
           }
         ]
       },
@@ -4279,7 +4279,7 @@ export const races: Race[] = [
         "last5": "4-2-1-1-6-.",
         "tissue": "24/1",
         "rank": 5,
-        "verdict": "Last: 12 Dec 26 KOL 1200M 6/10 beaten 9.5 at 12 off 61, 51kg. 20 days out. HCP 34. Latest work 19 Dec KOL: City Of Joy (Rb ) 31 Moved Easy.",
+        "verdict": "Last: 12 Dec 26 KOL 1200M 6/10 beaten 9.5 at 12 off 61, 51kg. 20 days out. HCP 34. Latest work 19 Dec KOL: City Of Joy (Rb) 31 Moved Easy.",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Class 2, 6/10 beaten 9.5 vs TIMELESS FORTUNE.",
         "form": [
           {
@@ -4336,25 +4336,25 @@ export const races: Race[] = [
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+1)",
-            "note": "City Of Joy (Rb ) 31 Moved Easy."
+            "note": "City Of Joy (Rb) 31 Moved Easy."
           },
           {
             "date": "08 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Trillionaire (Ranveer Singh), City of Joy (K Sunny Kumar ), 33.5 Former distance ahead"
+            "note": "Trillionaire (Ranveer Singh), City of Joy (K Sunny Kumar), 33.5 Former distance ahead"
           },
           {
             "date": "01 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "City of Joy (Vishal Bunde ) 32 Moved easy"
+            "note": "City of Joy (Vishal Bunde) 32 Moved easy"
           },
           {
             "date": "29 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (-3)",
-            "note": "City of Joy (Ranveer Singh ) 57 600/44, 400/28 Moved nicely"
+            "note": "City of Joy (Ranveer Singh) 57 600/44, 400/28 Moved nicely"
           }
         ]
       },
@@ -4374,7 +4374,7 @@ export const races: Race[] = [
         "last5": "3-3-1-10-8-.",
         "tissue": "221/10",
         "rank": 4,
-        "verdict": "Last: 28 Nov 26 KOL 1200M 8/12 beaten 14 at 12 off 58, 58.5kg. 34 days out. HCP 37. Latest work 23 Dec KOL: Protieux (Appretice), Storm Shadow (Rb), Bullets And Roses (V Jaiswal In ), 59 Third Named Was Slowed Off, First Named Moved Up Attractively.",
+        "verdict": "Last: 28 Nov 26 KOL 1200M 8/12 beaten 14 at 12 off 58, 58.5kg. 34 days out. HCP 37. Latest work 23 Dec KOL: Protieux (Appretice), Storm Shadow (Rb), Bullets And Roses (V Jaiswal In), 59 Third Named Was Slowed Off, First Named Moved Up Attractively.",
         "similar": "Nearest trip: 28 Nov 26 KOL 1200M Class 3, 8/12 beaten 14 vs SANTANA ROW.",
         "form": [
           {
@@ -4431,25 +4431,25 @@ export const races: Race[] = [
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "800m gat practices (-1)",
-            "note": "Protieux (Appretice), Storm Shadow (Rb), Bullets And Roses (V Jaiswal In ), 59 Third Named Was Slowed Off, First Named Moved Up Attractively."
+            "note": "Protieux (Appretice), Storm Shadow (Rb), Bullets And Roses (V Jaiswal In), 59 Third Named Was Slowed Off, First Named Moved Up Attractively."
           },
           {
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+0)",
-            "note": "Protieux (Rb), Storm Shadow (Rb ), 44.5 400/27 Pair Moved Up Nicely."
+            "note": "Protieux (Rb), Storm Shadow (Rb), 44.5 400/27 Pair Moved Up Nicely."
           },
           {
             "date": "28 Jul",
             "venue": "BAN",
             "clock": "1000m outer sand (-4)",
-            "note": "Battle Crown (R Girish), Storm Shadow (Chethan Kalay ), 1-11 600 In 42 Former 5 Lengths Ahead."
+            "note": "Battle Crown (R Girish), Storm Shadow (Chethan Kalay), 1-11 600 In 42 Former 5 Lengths Ahead."
           },
           {
             "date": "23 Jul",
             "venue": "BAN",
             "clock": "1000m outer sand (-2)",
-            "note": "Act Of Kindness (Trevor), Storm Shadow (Chethan ), 1-13 600/41 Former 4 Lengths Ahead."
+            "note": "Act Of Kindness (Trevor), Storm Shadow (Chethan), 1-13 600/41 Former 4 Lengths Ahead."
           }
         ]
       },
@@ -4469,7 +4469,7 @@ export const races: Race[] = [
         "last5": "6-8-4-6-5-.",
         "tissue": "14/5",
         "rank": 2,
-        "verdict": "Last: 28 Nov 26 KOL 1200M 5/12 beaten 6 at 12 off 59, 59kg. 34 days out. HCP 55. Latest work 19 Dec KOL: Superlative (Aryan Japtap ) 34.5 Eased Up.",
+        "verdict": "Last: 28 Nov 26 KOL 1200M 5/12 beaten 6 at 12 off 59, 59kg. 34 days out. HCP 55. Latest work 19 Dec KOL: Superlative (Aryan Japtap) 34.5 Eased Up.",
         "similar": "Nearest trip: 28 Nov 26 KOL 1200M Class 3, 5/12 beaten 6 vs SANTANA ROW.",
         "form": [
           {
@@ -4526,25 +4526,25 @@ export const races: Race[] = [
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Superlative (Aryan Japtap ) 34.5 Eased Up."
+            "note": "Superlative (Aryan Japtap) 34.5 Eased Up."
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "600m outersand (+1)",
-            "note": "Dubai Safari (I Chisty), Superlative (Sk Israil ), 46.8 400/28 Former moved attractively finished distance in front"
+            "note": "Dubai Safari (I Chisty), Superlative (Sk Israil), 46.8 400/28 Former moved attractively finished distance in front"
           },
           {
             "date": "26 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+3)",
-            "note": "Superlative (Aryan Japtap ) 48.5 400/29.8 Moved freely"
+            "note": "Superlative (Aryan Japtap) 48.5 400/29.8 Moved freely"
           },
           {
             "date": "24 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Superlative (RB), Most and More (rb ), 34 Unextended"
+            "note": "Superlative (RB), Most and More (rb), 34 Unextended"
           }
         ]
       },
@@ -4564,7 +4564,7 @@ export const races: Race[] = [
         "last5": "6-1-5-2-9-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 16 Aug 26 PUN 1000M 9/11 beaten 16.5 at 13/4 off 43, 60kg. 138 days out. HCP 24. Latest work 23 Dec KOL: Elevate (V Jaiswal ) 1-2 600/47, 400/30.2 Moved Freely.",
+        "verdict": "Last: 16 Aug 26 PUN 1000M 9/11 beaten 16.5 at 13/4 off 43, 60kg. 138 days out. HCP 24. Latest work 23 Dec KOL: Elevate (V Jaiswal) 1-2 600/47, 400/30.2 Moved Freely.",
         "similar": "Nearest trip: 16 Aug 26 PUN 1000M Class 4, 9/11 beaten 16.5 vs NEPTUNE.",
         "form": [
           {
@@ -4621,25 +4621,25 @@ export const races: Race[] = [
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Elevate (V Jaiswal ) 1-2 600/47, 400/30.2 Moved Freely."
+            "note": "Elevate (V Jaiswal) 1-2 600/47, 400/30.2 Moved Freely."
           },
           {
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+6)",
-            "note": "Elevate (V Jaiswal ) 36 Moved Easy."
+            "note": "Elevate (V Jaiswal) 36 Moved Easy."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Elevate (M Baskar ) 35.5 Unextended."
+            "note": "Elevate (M Baskar) 35.5 Unextended."
           },
           {
             "date": "10 Dec",
             "venue": "KOL",
             "clock": "800m outersand (-18)",
-            "note": "Elevate (M Bhaskar ) 42 400/26s excelled"
+            "note": "Elevate (M Bhaskar) 42 400/26s excelled"
           }
         ]
       },
@@ -4659,7 +4659,7 @@ export const races: Race[] = [
         "last5": "3-2-4-2-6-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 19 Dec 26 KOL 1400M 6/12 beaten 17.75 at 12 off 46, 60kg. 13 days out. 5kg claim. HCP 26. Latest work 15 Dec KOL: Keitaro (S A Amit ) 1-17.2 800/59, 600/45, 400/28 Moved Smoothly.",
+        "verdict": "Last: 19 Dec 26 KOL 1400M 6/12 beaten 17.75 at 12 off 46, 60kg. 13 days out. 5kg claim. HCP 26. Latest work 15 Dec KOL: Keitaro (S A Amit) 1-17.2 800/59, 600/45, 400/28 Moved Smoothly.",
         "similar": "Nearest trip: 03 Apr 26 KOL 1200M Class 3, 4/14 beaten 4.25 vs CASH N RUN.",
         "form": [
           {
@@ -4716,25 +4716,25 @@ export const races: Race[] = [
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "1000m outer sand (+2)",
-            "note": "Keitaro (S A Amit ) 1-17.2 800/59, 600/45, 400/28 Moved Smoothly."
+            "note": "Keitaro (S A Amit) 1-17.2 800/59, 600/45, 400/28 Moved Smoothly."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Keitaro (S A Amit ) 34 Unextended."
+            "note": "Keitaro (S A Amit) 34 Unextended."
           },
           {
             "date": "12 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (Even)",
-            "note": "Keitaro (S A Amit ) 1-0 600 In 46 400 In 30.4 Moved easy."
+            "note": "Keitaro (S A Amit) 1-0 600 In 46 400 In 30.4 Moved easy."
           },
           {
             "date": "03 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Keitaro (S A Amit ) 1-2.2 600/47.2, 400/30 Moved Freely."
+            "note": "Keitaro (S A Amit) 1-2.2 600/47.2, 400/30 Moved Freely."
           }
         ]
       },
@@ -4754,7 +4754,7 @@ export const races: Race[] = [
         "last5": "2-3-4-2-4-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 19 Dec 26 KOL 1400M 4/14 beaten 6 at 10 off 48, 52kg. 13 days out. HCP 27. Latest work 28 Dec KOL: Soleva (Shah Alam ) 44 400/28 Moved Well.",
+        "verdict": "Last: 19 Dec 26 KOL 1400M 4/14 beaten 6 at 10 off 48, 52kg. 13 days out. HCP 27. Latest work 28 Dec KOL: Soleva (Shah Alam) 44 400/28 Moved Well.",
         "similar": "Nearest trip: 21 Nov 26 KOL 1100M Class 3, 2/7 beaten 0.5 vs CITY OF JOY.",
         "form": [
           {
@@ -4811,25 +4811,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (-1)",
-            "note": "Soleva (Shah Alam ) 44 400/28 Moved Well."
+            "note": "Soleva (Shah Alam) 44 400/28 Moved Well."
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Soleva (P Tejeshwar ) 59 600/44, 400/29 Moved Smoothly."
+            "note": "Soleva (P Tejeshwar) 59 600/44, 400/29 Moved Smoothly."
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Soleva (Vinit Chavan ) 33 Easy."
+            "note": "Soleva (Vinit Chavan) 33 Easy."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Soleva (Vinit Chavan ) 33 Unextended."
+            "note": "Soleva (Vinit Chavan) 33 Unextended."
           }
         ]
       },
@@ -4849,7 +4849,7 @@ export const races: Race[] = [
         "last5": "1-2-5-4-7-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 19 Dec 26 KOL 1400M 7/12 beaten 19 at 15 off 41, 57.5kg. 13 days out. HCP 3. Latest work 26 Dec KOL: Cashable (RB ) 33 Moved easy",
+        "verdict": "Last: 19 Dec 26 KOL 1400M 7/12 beaten 19 at 15 off 41, 57.5kg. 13 days out. HCP 3. Latest work 26 Dec KOL: Cashable (RB) 33 Moved easy",
         "similar": "Nearest trip: 14 Nov 26 KOL 1100M Class 4, 4/10 beaten 10.75 vs CITY OF JOY.",
         "form": [
           {
@@ -4906,25 +4906,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Cashable (RB ) 33 Moved easy"
+            "note": "Cashable (RB) 33 Moved easy"
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Cashable (Arman K ) 33 Moved Easy."
+            "note": "Cashable (Arman K) 33 Moved Easy."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Cashable (Rb), Golden Glow (Jitu Singh ), 33 Former Was Distance Ahead."
+            "note": "Cashable (Rb), Golden Glow (Jitu Singh), 33 Former Was Distance Ahead."
           },
           {
             "date": "30 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+5)",
-            "note": "Cashable (Arman Khan ) 50 400/29.4 Moved Freely."
+            "note": "Cashable (Arman Khan) 50 400/29.4 Moved Freely."
           }
         ]
       },
@@ -4944,7 +4944,7 @@ export const races: Race[] = [
         "last5": "4-7-10-4-1-.",
         "tissue": "47/10",
         "rank": 3,
-        "verdict": "Last: 26 Dec 26 KOL 1100M 1/9 beaten won at 10/10 off 35, 56.5kg. 6 days out. 5kg claim. HCP 51. Latest work 16 Dec KOL: Sabar (K Sunny Kumar ) 1-1 600/47, 400/28.8 Moved Freely.",
+        "verdict": "Last: 26 Dec 26 KOL 1100M 1/9 beaten won at 10/10 off 35, 56.5kg. 6 days out. 5kg claim. HCP 51. Latest work 16 Dec KOL: Sabar (K Sunny Kumar) 1-1 600/47, 400/28.8 Moved Freely.",
         "similar": "Nearest trip: 26 Dec 26 KOL 1100M Class 4, 1/9 beaten 0 vs SABAR.",
         "form": [
           {
@@ -5001,25 +5001,25 @@ export const races: Race[] = [
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "Sabar (K Sunny Kumar ) 1-1 600/47, 400/28.8 Moved Freely."
+            "note": "Sabar (K Sunny Kumar) 1-1 600/47, 400/28.8 Moved Freely."
           },
           {
             "date": "28 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Sabar (M S Deora ) 35 Unextended."
+            "note": "Sabar (M S Deora) 35 Unextended."
           },
           {
             "date": "21 Sep",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Sabar (Aryan J), Sultna (R Vaibhav ), 35 both moved easy."
+            "note": "Sabar (Aryan J), Sultna (R Vaibhav), 35 both moved easy."
           },
           {
             "date": "29 Aug",
             "venue": "KOL",
             "clock": "800m outer sand (-2)",
-            "note": "Sabar (V R Jagadeesh ) 57.5 600/43.4, 400/29 moved smoothly"
+            "note": "Sabar (V R Jagadeesh) 57.5 600/43.4, 400/29 moved smoothly"
           }
         ]
       }
@@ -5035,9 +5035,9 @@ export const races: Race[] = [
     "purse": "₹2115000",
     "record": "01 Jan 2006 ROMANTIC FIRE 57 Kgs 1:09.65 Secs",
     "shape": "8-runner. Term Race / For Horses 3 Years Old Only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. STARBOLT (7) 2. DREAM OF THE WIND (2) 3. RODEO DRIVE (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win RODEO DRIVE (1).",
-    "irPick": "unpublished",
+    "irPick": "1. STARBOLT (7) 2. DREAM OF THE WIND (2) 3. RODEO DRIVE (1)",
     "ourPick": "RODEO DRIVE (1)",
     "nap": false,
     "runners": [
@@ -5057,7 +5057,7 @@ export const races: Race[] = [
         "last5": "1-.",
         "tissue": "3/2",
         "rank": 1,
-        "verdict": "Last: 12 Dec 26 KOL 1200M 1/8 beaten won at 8 off ?, 56.5kg. 20 days out. HCP 30. Latest work 26 Dec KOL: Rodeo Drive (Neeraj Rawal), Maharaja's Express (Vishal bunde ), 58.5 600/44, 400/27 Finished together",
+        "verdict": "Last: 12 Dec 26 KOL 1200M 1/8 beaten won at 8 off ?, 56.5kg. 20 days out. HCP 30. Latest work 26 Dec KOL: Rodeo Drive (Neeraj Rawal), Maharaja s Express (Vishal bunde), 58.5 600/44, 400/27 Finished together",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Maiden, 1/8 beaten 0 vs RODEO DRIVE.",
         "form": [
           {
@@ -5078,25 +5078,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Rodeo Drive (Neeraj Rawal), Maharaja's Express (Vishal bunde ), 58.5 600/44, 400/27 Finished together"
+            "note": "Rodeo Drive (Neeraj Rawal), Maharaja s Express (Vishal bunde), 58.5 600/44, 400/27 Finished together"
           },
           {
             "date": "07 Dec",
             "venue": "KOL",
             "clock": "800m gate practice (-8)",
-            "note": "Maharaja's Express (Vishal Bunde), Rodeo Drive (R Shelar ), 52 Both jumped together first named moved attractively"
+            "note": "Maharaja s Express (Vishal Bunde), Rodeo Drive (R Shelar), 52 Both jumped together first named moved attractively"
           },
           {
             "date": "26 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Victoria Cross (Vishal Bunde), Rodeo Drive (RB), Maharaja's Express (RB ), 33 First named of the trio finished 3lengths ahead of the rest"
+            "note": "Victoria Cross (Vishal Bunde), Rodeo Drive (RB), Maharaja s Express (RB), 33 First named of the trio finished 3lengths ahead of the rest"
           },
           {
             "date": "12 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+2)",
-            "note": "Maharaja's Express (Rb), Rodeo Drive (Rb ), 47 400 In 32.2 Finished close together."
+            "note": "Maharaja s Express (Rb), Rodeo Drive (Rb), 47 400 In 32.2 Finished close together."
           }
         ]
       },
@@ -5116,7 +5116,7 @@ export const races: Race[] = [
         "last5": "2-.",
         "tissue": "11/4",
         "rank": 2,
-        "verdict": "Last: 12 Dec 26 KOL 1200M 2/8 beaten 2 at 13/2 off ?, 56.5kg. 20 days out. HCP 26. Latest work 24 Nov KOL: All That Gold (RB), Dream of the Wind (Hindu Singh), Interini (RB ), 36.5 trio finished in order 5 lengths and 8 lengths",
+        "verdict": "Last: 12 Dec 26 KOL 1200M 2/8 beaten 2 at 13/2 off ?, 56.5kg. 20 days out. HCP 26. Latest work 24 Nov KOL: All That Gold (RB), Dream of the Wind (Hindu Singh), Interini (RB), 36.5 trio finished in order 5 lengths and 8 lengths",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Maiden, 2/8 beaten 2 vs RODEO DRIVE.",
         "form": [
           {
@@ -5137,19 +5137,19 @@ export const races: Race[] = [
             "date": "24 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+6)",
-            "note": "All That Gold (RB), Dream of the Wind (Hindu Singh), Interini (RB ), 36.5 trio finished in order 5 lengths and 8 lengths"
+            "note": "All That Gold (RB), Dream of the Wind (Hindu Singh), Interini (RB), 36.5 trio finished in order 5 lengths and 8 lengths"
           },
           {
             "date": "19 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+5)",
-            "note": "Dream Of The Wind (Rb), All That Gold (Rb ), 50 400/31.8 Both Moved Easy."
+            "note": "Dream Of The Wind (Rb), All That Gold (Rb), 50 400/31.8 Both Moved Easy."
           },
           {
             "date": "07 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Dream Of The Wind (Rb), Velvet Velocity (Hindu Singh ), 33.5 Both Were Eased Up."
+            "note": "Dream Of The Wind (Rb), Velvet Velocity (Hindu Singh), 33.5 Both Were Eased Up."
           }
         ]
       },
@@ -5169,7 +5169,7 @@ export const races: Race[] = [
         "last5": "5-.",
         "tissue": "157/8",
         "rank": 6,
-        "verdict": "Last: 12 Dec 26 KOL 1200M 5/8 beaten 10.75 at 15/4 off ?, 56.5kg. 20 days out. HCP 9. Latest work 26 Dec KOL: Rodeo Drive (Neeraj Rawal), Maharaja's Express (Vishal bunde ), 58.5 600/44, 400/27 Finished together",
+        "verdict": "Last: 12 Dec 26 KOL 1200M 5/8 beaten 10.75 at 15/4 off ?, 56.5kg. 20 days out. HCP 9. Latest work 26 Dec KOL: Rodeo Drive (Neeraj Rawal), Maharaja s Express (Vishal bunde), 58.5 600/44, 400/27 Finished together",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Maiden, 5/8 beaten 10.75 vs RODEO DRIVE.",
         "form": [
           {
@@ -5190,25 +5190,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Rodeo Drive (Neeraj Rawal), Maharaja's Express (Vishal bunde ), 58.5 600/44, 400/27 Finished together"
+            "note": "Rodeo Drive (Neeraj Rawal), Maharaja s Express (Vishal bunde), 58.5 600/44, 400/27 Finished together"
           },
           {
             "date": "07 Dec",
             "venue": "KOL",
             "clock": "800m gate practice (-8)",
-            "note": "Maharaja's Express (Vishal Bunde), Rodeo Drive (R Shelar ), 52 Both jumped together first named moved attractively"
+            "note": "Maharaja s Express (Vishal Bunde), Rodeo Drive (R Shelar), 52 Both jumped together first named moved attractively"
           },
           {
             "date": "26 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Victoria Cross (Vishal Bunde), Rodeo Drive (RB), Maharaja's Express (RB ), 33 First named of the trio finished 3lengths ahead of the rest"
+            "note": "Victoria Cross (Vishal Bunde), Rodeo Drive (RB), Maharaja s Express (RB), 33 First named of the trio finished 3lengths ahead of the rest"
           },
           {
             "date": "12 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+2)",
-            "note": "Maharaja's Express (Rb), Rodeo Drive (Rb ), 47 400 In 32.2 Finished close together."
+            "note": "Maharaja s Express (Rb), Rodeo Drive (Rb), 47 400 In 32.2 Finished close together."
           }
         ]
       },
@@ -5228,7 +5228,7 @@ export const races: Race[] = [
         "last5": "4-.",
         "tissue": "143/10",
         "rank": 5,
-        "verdict": "Last: 12 Dec 26 KOL 1200M 4/8 beaten 9.25 at 10 off ?, 56.5kg. 20 days out. HCP 12. Latest work 28 Dec KOL: Nowshesdancing (Azharuddin), Sergeant King (Arman Khan ), 46.5 400/28 Finished Together.",
+        "verdict": "Last: 12 Dec 26 KOL 1200M 4/8 beaten 9.25 at 10 off ?, 56.5kg. 20 days out. HCP 12. Latest work 28 Dec KOL: Nowshesdancing (Azharuddin), Sergeant King (Arman Khan), 46.5 400/28 Finished Together.",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Maiden, 4/8 beaten 9.25 vs RODEO DRIVE.",
         "form": [
           {
@@ -5249,25 +5249,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+1)",
-            "note": "Nowshesdancing (Azharuddin), Sergeant King (Arman Khan ), 46.5 400/28 Finished Together."
+            "note": "Nowshesdancing (Azharuddin), Sergeant King (Arman Khan), 46.5 400/28 Finished Together."
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Sergeant King (Rb ) 33 Moved Easy."
+            "note": "Sergeant King (Rb) 33 Moved Easy."
           },
           {
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+3)",
-            "note": "Sergeant King (Rb ) 48 400/31 Moved Easy."
+            "note": "Sergeant King (Rb) 48 400/31 Moved Easy."
           },
           {
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+1)",
-            "note": "Sergeant King (Rb), Nowshesdancing (I Chisty ), 31 Former Finished 2 Lengths Ahead."
+            "note": "Sergeant King (Rb), Nowshesdancing (I Chisty), 31 Former Finished 2 Lengths Ahead."
           }
         ]
       },
@@ -5295,25 +5295,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-4)",
-            "note": "Sikander (M S Deora), Silverwood (N B Kuldeep Singh ), 56 600/41.2, 400/26 Former of the pair looked better"
-          },
-          {
-            "date": "21 Dec",
-            "venue": "KOL",
-            "clock": "800m gate practices on course proper (-8)",
-            "note": "Silverwood (N B Kuldeep Singh ), 2y Sikander (M S Deora In ), 52 Both Jumped Out Together."
+            "note": "Sikander (M S Deora), Silverwood (N B Kuldeep Singh), 56 600/41.2, 400/26 Former of the pair looked better"
           },
           {
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (-3)",
-            "note": "Silver Wood (N B Kuldeep Singh), Sikander (M S Deora ), 27 Finished Topgether."
+            "note": "Silver Wood (N B Kuldeep Singh), Sikander (M S Deora), 27 Finished Topgether."
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Silverwood (Kuldeep Singh), Sikander (M S Doera ), 49.5 400/30 Finished Together."
+            "note": "Silverwood (Kuldeep Singh), Sikander (M S Doera), 49.5 400/30 Finished Together."
+          },
+          {
+            "date": "14 Dec",
+            "venue": "KOL",
+            "clock": "400m outer sand (+1)",
+            "note": "Sikander (M S Deora), Silverwood (Kuldeep Singh), 31 Finished Together."
           }
         ]
       },
@@ -5333,7 +5333,7 @@ export const races: Race[] = [
         "last5": "3-.",
         "tissue": "47/8",
         "rank": 4,
-        "verdict": "Last: 22 Dec 26 KOL 1200M 3/3 beaten 5 at 3 off ?, 57kg. 10 days out. HCP 20. Latest work 19 Dec KOL: Velvet Velocity (Rb), Silver Song (Hindu Singh ), 43.2 400/27 Pair Finished Up Attractively.",
+        "verdict": "Last: 22 Dec 26 KOL 1200M 3/3 beaten 5 at 3 off ?, 57kg. 10 days out. HCP 20. Latest work 19 Dec KOL: Velvet Velocity (Rb), Silver Song (Hindu Singh), 43.2 400/27 Pair Finished Up Attractively.",
         "similar": "Nearest trip: 22 Dec 26 KOL 1200M Maiden, 3/3 beaten 5 vs VELVET VELOCITY.",
         "form": [
           {
@@ -5354,13 +5354,13 @@ export const races: Race[] = [
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (-1)",
-            "note": "Velvet Velocity (Rb), Silver Song (Hindu Singh ), 43.2 400/27 Pair Finished Up Attractively."
+            "note": "Velvet Velocity (Rb), Silver Song (Hindu Singh), 43.2 400/27 Pair Finished Up Attractively."
           },
           {
             "date": "09 Dec",
             "venue": "KOL",
             "clock": "800m gate practice (-6)",
-            "note": "Silver Dream (A s Peter), Silver Song (Hindu Singh ), 54 both jumped well."
+            "note": "Silver Dream (A s Peter), Silver Song (Hindu Singh), 54 both jumped well."
           }
         ]
       },
@@ -5380,7 +5380,7 @@ export const races: Race[] = [
         "last5": "3-.",
         "tissue": "16/5",
         "rank": 3,
-        "verdict": "Last: 12 Dec 26 KOL 1200M 3/8 beaten 2.5 at 17/4 off ?, 56.5kg. 20 days out. HCP 25. Latest work 30 Oct KOL: Starbolt (Hindu Singh), Velvet Velocity (Rb ), 32.5 Both M Oved Easy.",
+        "verdict": "Last: 12 Dec 26 KOL 1200M 3/8 beaten 2.5 at 17/4 off ?, 56.5kg. 20 days out. HCP 25. Latest work 30 Oct KOL: Starbolt (Hindu Singh), Velvet Velocity (Rb), 32.5 Both M Oved Easy.",
         "similar": "Nearest trip: 12 Dec 26 KOL 1200M Maiden, 3/8 beaten 2.5 vs RODEO DRIVE.",
         "form": [
           {
@@ -5401,7 +5401,7 @@ export const races: Race[] = [
             "date": "30 Oct",
             "venue": "KOL",
             "clock": "400m inner sand (+2)",
-            "note": "Starbolt (Hindu Singh), Velvet Velocity (Rb ), 32.5 Both M Oved Easy."
+            "note": "Starbolt (Hindu Singh), Velvet Velocity (Rb), 32.5 Both M Oved Easy."
           }
         ]
       },
@@ -5429,25 +5429,25 @@ export const races: Race[] = [
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "800m gat practices (-4)",
-            "note": "Won't Take No (R Shelar), Lady Ayra (Apprentice In ), 56 Second Named Was Eased Up After The Jump."
+            "note": "Won t Take No (R Shelar), Lady Ayra (Apprentice In), 56 Second Named Was Eased Up After The Jump."
           },
           {
             "date": "12 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (Even)",
-            "note": "Won't Take No (K Mukesh Kumar), Fable (Vinit Chavan ), 45 400/27 former of then pair looked better"
+            "note": "Won t Take No (K Mukesh Kumar), Fable (Vinit Chavan), 45 400/27 former of then pair looked better"
           },
           {
             "date": "28 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "Won't Take No (P Trevor), Only Dreams (Ajoy ), 1-1.2 600/46, 400/28.2 Both Finished Together."
+            "note": "Won t Take No (P Trevor), Only Dreams (Ajoy), 1-1.2 600/46, 400/28.2 Both Finished Together."
           },
           {
             "date": "19 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+6)",
-            "note": "Only Dreams (Apprentice), Won't Take No (Ajoy ), 51.5 400/33 Former Finished Distance Ahead."
+            "note": "Only Dreams (Apprentice), Won t Take No (Ajoy), 51.5 400/33 Former Finished Distance Ahead."
           }
         ]
       }
@@ -5463,9 +5463,9 @@ export const races: Race[] = [
     "purse": "₹400000",
     "record": "01 Jan 2006 ROMANTIC FIRE 57 Kgs 1:09.65 Secs",
     "shape": "12-runner. Class 4 / For Horses Rated 21-46,Rated 1-26,. Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MULAN (8) 2. INTO THE STORM (5) 3. CASHMERE SILK (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win INTO THE STORM (5).",
-    "irPick": "unpublished",
+    "irPick": "1. MULAN (8) 2. INTO THE STORM (5) 3. CASHMERE SILK (1)",
     "ourPick": "INTO THE STORM (5)",
     "nap": false,
     "runners": [
@@ -5485,7 +5485,7 @@ export const races: Race[] = [
         "last5": "10-5-1-1-7-.",
         "tissue": "113/5",
         "rank": 6,
-        "verdict": "Last: 26 Sep 26 KOL 1100M 7/9 beaten 9.75 at 9/4 off 35, 57kg. 97 days out. HCP 21. Latest work 14 Dec KOL: Rinella (Aramn Khan), Cashmere Silk (Azharuddin ), 1-1 600/45, 400/28.2 Pair Moved Up Nicely.",
+        "verdict": "Last: 26 Sep 26 KOL 1100M 7/9 beaten 9.75 at 9/4 off 35, 57kg. 97 days out. HCP 21. Latest work 14 Dec KOL: Rinella (Aramn Khan), Cashmere Silk (Azharuddin), 1-1 600/45, 400/28.2 Pair Moved Up Nicely.",
         "similar": "Nearest trip: 26 Sep 26 KOL 1100M Class 4, 7/9 beaten 9.75 vs LIVE IT LOVE IT.",
         "form": [
           {
@@ -5542,25 +5542,25 @@ export const races: Race[] = [
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "Rinella (Aramn Khan), Cashmere Silk (Azharuddin ), 1-1 600/45, 400/28.2 Pair Moved Up Nicely."
+            "note": "Rinella (Aramn Khan), Cashmere Silk (Azharuddin), 1-1 600/45, 400/28.2 Pair Moved Up Nicely."
           },
           {
             "date": "30 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Cashmere Silk (Azharuddin ) 32 Moved Easy."
+            "note": "Cashmere Silk (Azharuddin) 32 Moved Easy."
           },
           {
             "date": "23 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Cashmere Silk (Azharuddin ) 32 Moved Easy."
+            "note": "Cashmere Silk (Azharuddin) 32 Moved Easy."
           },
           {
             "date": "14 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+8)",
-            "note": "Cashmere Silk (Azharuddin ) 53 400/34 Moved easy"
+            "note": "Cashmere Silk (Azharuddin) 53 400/34 Moved easy"
           }
         ]
       },
@@ -5580,7 +5580,7 @@ export const races: Race[] = [
         "last5": "2-9-6-4-7-.",
         "tissue": "24/1",
         "rank": 11,
-        "verdict": "Last: 19 Dec 26 KOL 1400M 7/14 beaten 18.5 at 12 off 46, 51kg. 13 days out. HCP -7. Latest work 05 Sep KOL: Kay Star (Shezad Khan ) 1-5.5 800/50.8, 600/37.2, 400/24.8 excelled",
+        "verdict": "Last: 19 Dec 26 KOL 1400M 7/14 beaten 18.5 at 12 off 46, 51kg. 13 days out. HCP -7. Latest work 05 Sep KOL: Kay Star (Shezad Khan) 1-5.5 800/50.8, 600/37.2, 400/24.8 excelled",
         "similar": "Nearest trip: 19 Dec 26 KOL 1400M Class 3, 7/14 beaten 18.5 vs LAGUNA SECA.",
         "form": [
           {
@@ -5637,25 +5637,25 @@ export const races: Race[] = [
             "date": "05 Sep",
             "venue": "KOL",
             "clock": "1000m monsoon track (-9)",
-            "note": "Kay Star (Shezad Khan ) 1-5.5 800/50.8, 600/37.2, 400/24.8 excelled"
+            "note": "Kay Star (Shezad Khan) 1-5.5 800/50.8, 600/37.2, 400/24.8 excelled"
           },
           {
             "date": "26 Aug",
             "venue": "KOL",
             "clock": "800m outer sand (-2)",
-            "note": "Kay Star (A Ashhad Asbar ) 58 600/49, 400/33 moved easy."
+            "note": "Kay Star (A Ashhad Asbar) 58 600/49, 400/33 moved easy."
           },
           {
             "date": "20 Aug",
             "venue": "KOL",
             "clock": "800m inner sand (+5)",
-            "note": "Kay Star (Shezad Khan ) 1-5 600/50.4, 400/35.2 Eased Up Completely."
+            "note": "Kay Star (Shezad Khan) 1-5 600/50.4, 400/35.2 Eased Up Completely."
           },
           {
             "date": "02 Aug",
             "venue": "KOL",
             "clock": "1000m outer sand (+0)",
-            "note": "Kay Star (Shezad Khan ) 1-15.2 800/56.8, 600/43.6, 400/29 Moved Fluently."
+            "note": "Kay Star (Shezad Khan) 1-15.2 800/56.8, 600/43.6, 400/29 Moved Fluently."
           }
         ]
       },
@@ -5675,7 +5675,7 @@ export const races: Race[] = [
         "last5": "1-13-8-5-9-.",
         "tissue": "61/10",
         "rank": 3,
-        "verdict": "Last: 14 Nov 26 KOL 1100M 9/9 beaten 12.5 at 12 off 50, 52.5kg. 48 days out. 5kg claim. HCP 33. Latest work 21 Dec KOL: Surprise Fantasy (Jayden Alford), Amalfi Spider (R Shelar In ), 1-12 Both Jumped Out Together First Named Noted.",
+        "verdict": "Last: 14 Nov 26 KOL 1100M 9/9 beaten 12.5 at 12 off 50, 52.5kg. 48 days out. 5kg claim. HCP 33. Latest work 21 Dec KOL: Surprise Fantasy (Jayden Alford), Amalfi Spider (R Shelar In), 1-12 Both Jumped Out Together First Named Noted.",
         "similar": "Nearest trip: 14 Nov 26 KOL 1100M Class 3, 9/9 beaten 12.5 vs LIVE IT LOVE IT.",
         "form": [
           {
@@ -5732,25 +5732,25 @@ export const races: Race[] = [
             "date": "21 Dec",
             "venue": "KOL",
             "clock": "1000m gate practices on course proper (-3)",
-            "note": "Surprise Fantasy (Jayden Alford), Amalfi Spider (R Shelar In ), 1-12 Both Jumped Out Together First Named Noted."
+            "note": "Surprise Fantasy (Jayden Alford), Amalfi Spider (R Shelar In), 1-12 Both Jumped Out Together First Named Noted."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-3)",
-            "note": "Surprise Fantasy (Jayden Alford), Silveriza (Vishal Bunde), L'amour (R Manish ), 57 All Three Jumped Out Together."
+            "note": "Surprise Fantasy (Jayden Alford), Silveriza (Vishal Bunde), L amour (R Manish), 57 All Three Jumped Out Together."
           },
           {
             "date": "06 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Victoria Cross (Apprentice), Surprise Fantasy (Apprentice ), 33 Former moved distance ahead."
+            "note": "Victoria Cross (Apprentice), Surprise Fantasy (Apprentice), 33 Former moved distance ahead."
           },
           {
             "date": "04 Sep",
             "venue": "KOL",
             "clock": "400m inner sand (+4)",
-            "note": "Surprise Fantasy (Jayden Alford ) 34 Unextended."
+            "note": "Surprise Fantasy (Jayden Alford) 34 Unextended."
           }
         ]
       },
@@ -5770,7 +5770,7 @@ export const races: Race[] = [
         "last5": "3-1-1-9-10-.",
         "tissue": "24/1",
         "rank": 12,
-        "verdict": "Last: 19 Dec 26 KOL 1400M 10/12 beaten 23.25 at 15 off 45, 59.5kg. 13 days out. Latest work 26 Dec KOL: Fox Worth (RB ) 32 Moved easy",
+        "verdict": "Last: 19 Dec 26 KOL 1400M 10/12 beaten 23.25 at 15 off 45, 59.5kg. 13 days out. Latest work 26 Dec KOL: Fox Worth (RB) 32 Moved easy",
         "similar": "Nearest trip: 19 Dec 26 KOL 1400M Class 4, 10/12 beaten 23.25 vs NALEDI.",
         "form": [
           {
@@ -5827,25 +5827,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Fox Worth (RB ) 32 Moved easy"
+            "note": "Fox Worth (RB) 32 Moved easy"
           },
           {
             "date": "01 Aug",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Fox Worth (Arjun), She's A Bomb (K Mukesh ), 1-0 600/44, pair moved well."
+            "note": "Fox Worth (Arjun), She s A Bomb (K Mukesh), 1-0 600/44, pair moved well."
           },
           {
             "date": "30 Jul",
             "venue": "HYD",
             "clock": "800m sand (Even)",
-            "note": "Fox Worth (Arjun ) 1-0 600/45 Well In Hand."
+            "note": "Fox Worth (Arjun) 1-0 600/45 Well In Hand."
           },
           {
             "date": "24 Jul",
             "venue": "HYD",
             "clock": "800m sand (-1)",
-            "note": "Fox Worth (App), Noble Heart (App ), 59 600/44, Pair Moved Well."
+            "note": "Fox Worth (App), Noble Heart (App), 59 600/44, Pair Moved Well."
           }
         ]
       },
@@ -5865,7 +5865,7 @@ export const races: Race[] = [
         "last5": "4-2-3-5-2-.",
         "tissue": "9/10",
         "rank": 1,
-        "verdict": "Last: 26 Dec 26 KOL 1100M 2/9 beaten 0.5 at 13/4 off 40, 59kg. 6 days out. HCP 46. Latest work 15 Dec KOL: Into The Storm (Md Sameer ) 34 Easy.",
+        "verdict": "Last: 26 Dec 26 KOL 1100M 2/9 beaten 0.5 at 13/4 off 40, 59kg. 6 days out. HCP 46. Latest work 15 Dec KOL: Into The Storm (Md Sameer) 34 Easy.",
         "similar": "Nearest trip: 26 Dec 26 KOL 1100M Class 4, 2/9 beaten 0.5 vs SABAR.",
         "form": [
           {
@@ -5922,25 +5922,25 @@ export const races: Race[] = [
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Into The Storm (Md Sameer ) 34 Easy."
+            "note": "Into The Storm (Md Sameer) 34 Easy."
           },
           {
             "date": "13 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (-2)",
-            "note": "Into the Storm (Abdul Fazal ) 43 400/27 Spurted nicely"
+            "note": "Into the Storm (Abdul Fazal) 43 400/27 Spurted nicely"
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "400m outersand (+2)",
-            "note": "Into the Storm (Md Sameer ) 32.2 Moved easy"
+            "note": "Into the Storm (Md Sameer) 32.2 Moved easy"
           },
           {
             "date": "09 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Into the Storm (Md Sameer ) 33 Moved easy"
+            "note": "Into the Storm (Md Sameer) 33 Moved easy"
           }
         ]
       },
@@ -5960,7 +5960,7 @@ export const races: Race[] = [
         "last5": "5-3-6-4-2-.",
         "tissue": "11/5",
         "rank": 2,
-        "verdict": "Last: 21 Nov 26 KOL 1400M 2/9 beaten 3 at 10 off 36, 56kg. 41 days out. 5kg claim. HCP 41. Latest work 26 Dec KOL: Spectra (S a Amit ) 48 400/30 Moved freely",
+        "verdict": "Last: 21 Nov 26 KOL 1400M 2/9 beaten 3 at 10 off 36, 56kg. 41 days out. 5kg claim. HCP 41. Latest work 26 Dec KOL: Spectra (S a Amit) 48 400/30 Moved freely",
         "similar": "Nearest trip: 21 Nov 26 KOL 1400M Class 4, 2/9 beaten 3 vs SASEKA.",
         "form": [
           {
@@ -6017,25 +6017,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+3)",
-            "note": "Spectra (S a Amit ) 48 400/30 Moved freely"
+            "note": "Spectra (S a Amit) 48 400/30 Moved freely"
           },
           {
             "date": "19 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Spectra (S A Amit ) 34.5 Moved Easy."
+            "note": "Spectra (S A Amit) 34.5 Moved Easy."
           },
           {
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Spectra (Parveen ) 34 Easy."
+            "note": "Spectra (Parveen) 34 Easy."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Spectra ( S A Amit ) 35 Unextended."
+            "note": "Spectra (S A Amit) 35 Unextended."
           }
         ]
       },
@@ -6055,7 +6055,7 @@ export const races: Race[] = [
         "last5": "12-9-3-5-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 22 Dec 26 KOL 1600M 5/11 beaten 7.25 at ? off 35, 55kg. 10 days out. HCP 16. Latest work 01 Sep PUN: Lighting Spear (Sharukh ) 42 Easy.",
+        "verdict": "Last: 22 Dec 26 KOL 1600M 5/11 beaten 7.25 at ? off 35, 55kg. 10 days out. HCP 16. Latest work 01 Sep PUN: Lighting Spear (Sharukh) 42 Easy.",
         "similar": "Nearest trip: 21 Nov 26 KOL 1400M Class 4, 3/10 beaten 3.25 vs TRUE FAITH.",
         "form": [
           {
@@ -6112,25 +6112,25 @@ export const races: Race[] = [
             "date": "01 Sep",
             "venue": "PUN",
             "clock": "600m inner sand (-3)",
-            "note": "Lighting Spear (Sharukh ) 42 Easy."
+            "note": "Lighting Spear (Sharukh) 42 Easy."
           },
           {
             "date": "28 Aug",
             "venue": "PUN",
             "clock": "1200m inner sand (-9)",
-            "note": "Lighting Spear (Sharukh ) 1-21 1000 1-08, 800 54, 600 41, Urged."
+            "note": "Lighting Spear (Sharukh) 1-21 1000 1-08, 800 54, 600 41, Urged."
           },
           {
             "date": "24 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-3)",
-            "note": "Lighting Spear (RB ) 57 600 43, Easy."
+            "note": "Lighting Spear (RB) 57 600 43, Easy."
           },
           {
             "date": "16 Aug",
             "venue": "PUN",
             "clock": "800m inner sand (-6)",
-            "note": "Lighting Spear (Sharukh ) 54 600 39, Urged."
+            "note": "Lighting Spear (Sharukh) 54 600 39, Urged."
           }
         ]
       },
@@ -6150,7 +6150,7 @@ export const races: Race[] = [
         "last5": "4-8-5-5-3-.",
         "tissue": "33/2",
         "rank": 4,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 3/14 beaten 2.5 at 8 off 32, 53.5kg. 13 days out. HCP 24. Latest work 25 Dec KOL: Mulan (Shah Alam Apprentice ) 51 400/32 Eased Up.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 3/14 beaten 2.5 at 8 off 32, 53.5kg. 13 days out. HCP 24. Latest work 25 Dec KOL: Mulan (Shah Alam Apprentice) 51 400/32 Eased Up.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 3/14 beaten 2.5 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -6207,25 +6207,25 @@ export const races: Race[] = [
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+6)",
-            "note": "Mulan (Shah Alam Apprentice ) 51 400/32 Eased Up."
+            "note": "Mulan (Shah Alam Apprentice) 51 400/32 Eased Up."
           },
           {
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+3)",
-            "note": "Mulan (Vinit Chavan Apprentice ) 48.5 400/29.8 Moved Freely."
+            "note": "Mulan (Vinit Chavan Apprentice) 48.5 400/29.8 Moved Freely."
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Mulan (Shah Alam Apprentice ) 34 Moved Easy."
+            "note": "Mulan (Shah Alam Apprentice) 34 Moved Easy."
           },
           {
             "date": "12 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Mulan (RB), Upper Street (K. Mukesh kumar ), 49 400/29 finished close together"
+            "note": "Mulan (RB), Upper Street (K. Mukesh kumar), 49 400/29 finished close together"
           }
         ]
       },
@@ -6245,7 +6245,7 @@ export const races: Race[] = [
         "last5": "2-2-2-4-7-.",
         "tissue": "183/10",
         "rank": 5,
-        "verdict": "Last: 14 Nov 26 KOL 1400M 7/8 beaten 22 at 20 off 32, 54kg. 48 days out. HCP 23. Latest work 08 Dec KOL: Thessalian (RB), Aatherv (RB ), 1-3 600/48, 400/30.8 Former finished 1 ½ lengths ahead",
+        "verdict": "Last: 14 Nov 26 KOL 1400M 7/8 beaten 22 at 20 off 32, 54kg. 48 days out. HCP 23. Latest work 08 Dec KOL: Thessalian (RB), Aatherv (RB), 1-3 600/48, 400/30.8 Former finished 1 ½ lengths ahead",
         "similar": "Nearest trip: 14 Nov 26 KOL 1400M Class 4, 7/8 beaten 22 vs VOULA.",
         "form": [
           {
@@ -6302,25 +6302,25 @@ export const races: Race[] = [
             "date": "08 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+3)",
-            "note": "Thessalian (RB), Aatherv (RB ), 1-3 600/48, 400/30.8 Former finished 1 ½ lengths ahead"
+            "note": "Thessalian (RB), Aatherv (RB), 1-3 600/48, 400/30.8 Former finished 1 ½ lengths ahead"
           },
           {
             "date": "30 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Aatherv (Rb ) 33 Moved Easy."
+            "note": "Aatherv (Rb) 33 Moved Easy."
           },
           {
             "date": "29 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+0)",
-            "note": "Aatherv (RB ) 30.5 Moved easy"
+            "note": "Aatherv (RB) 30.5 Moved easy"
           },
           {
             "date": "12 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+9)",
-            "note": "Cassat (Apprentice), Aatherv (Apprentice ), 54 400 In 33.6 Both eased up together."
+            "note": "Cassat (Apprentice), Aatherv (Apprentice), 54 400 In 33.6 Both eased up together."
           }
         ]
       },
@@ -6340,7 +6340,7 @@ export const races: Race[] = [
         "last5": "4-7-4-8-7-.",
         "tissue": "24/1",
         "rank": 10,
-        "verdict": "Last: 31 Oct 26 PUN 1200M 7/10 beaten 7.25 at 20 off 24, 51kg. 62 days out. HCP 2. Latest work 22 Dec KOL: Zee Princess (I Chisty), Dubai Prince (Aryan Japtap ), 1-30.56 Won By Distance.",
+        "verdict": "Last: 31 Oct 26 PUN 1200M 7/10 beaten 7.25 at 20 off 24, 51kg. 62 days out. HCP 2. Latest work 22 Dec KOL: Zee Princess (I Chisty), Dubai Prince (Aryan Japtap), 1-30.56 Won By Distance.",
         "similar": "Nearest trip: 31 Oct 26 PUN 1200M Class 4, 7/10 beaten 7.25 vs SNOW GIRL.",
         "form": [
           {
@@ -6397,7 +6397,7 @@ export const races: Race[] = [
             "date": "22 Dec",
             "venue": "KOL",
             "clock": "1400m mock race (-14)",
-            "note": "Zee Princess (I Chisty), Dubai Prince (Aryan Japtap ), 1-30.56 Won By Distance."
+            "note": "Zee Princess (I Chisty), Dubai Prince (Aryan Japtap), 1-30.56 Won By Distance."
           }
         ]
       },
@@ -6417,7 +6417,7 @@ export const races: Race[] = [
         "last5": "3-6-8-10-14-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 14/14 beaten 23.5 at 15 off 29, 52kg. 13 days out. HCP 10. Latest work 15 Dec KOL: Honey Cake (R Shelar ) 34 Moved Easy.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 14/14 beaten 23.5 at 15 off 29, 52kg. 13 days out. HCP 10. Latest work 15 Dec KOL: Honey Cake (R Shelar) 34 Moved Easy.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 14/14 beaten 23.5 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -6474,25 +6474,25 @@ export const races: Race[] = [
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Honey Cake (R Shelar ) 34 Moved Easy."
+            "note": "Honey Cake (R Shelar) 34 Moved Easy."
           },
           {
             "date": "04 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Honey Cake (Apprentice ) 33 Moved Easy."
+            "note": "Honey Cake (Apprentice) 33 Moved Easy."
           },
           {
             "date": "31 Oct",
             "venue": "KOL",
             "clock": "800m outer sand (+3)",
-            "note": "Honey Cake (Rb ) 1-3 600 In 48.2 400 In 29 Finished nicely."
+            "note": "Honey Cake (Rb) 1-3 600 In 48.2 400 In 29 Finished nicely."
           },
           {
             "date": "19 Sep",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Honey Cake (Gopal ) 34 unextended."
+            "note": "Honey Cake (Gopal) 34 unextended."
           }
         ]
       },
@@ -6512,7 +6512,7 @@ export const races: Race[] = [
         "last5": "1-5-7-2-6-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 26 Dec 26 KOL 1100M 6/9 beaten 4.25 at 9 off 28, 53kg. 6 days out. HCP 17. Latest work 11 Nov KOL: Noble Pursuit (Md Sameer ) 35 Unextended.",
+        "verdict": "Last: 26 Dec 26 KOL 1100M 6/9 beaten 4.25 at 9 off 28, 53kg. 6 days out. HCP 17. Latest work 11 Nov KOL: Noble Pursuit (Md Sameer) 35 Unextended.",
         "similar": "Nearest trip: 26 Dec 26 KOL 1100M Class 4, 6/9 beaten 4.25 vs SABAR.",
         "form": [
           {
@@ -6569,25 +6569,25 @@ export const races: Race[] = [
             "date": "11 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Noble Pursuit (Md Sameer ) 35 Unextended."
+            "note": "Noble Pursuit (Md Sameer) 35 Unextended."
           },
           {
             "date": "07 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Noble Pursuit (Hindu Singh ) 49 400/30 Moved Easy."
+            "note": "Noble Pursuit (Hindu Singh) 49 400/30 Moved Easy."
           },
           {
             "date": "22 Sep",
             "venue": "KOL",
             "clock": "400m outer sand (-2)",
-            "note": "Noble Pursuit (rb ) 28 shaped well."
+            "note": "Noble Pursuit (rb) 28 shaped well."
           },
           {
             "date": "05 Sep",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Noble Pursuit (Yash Saini ) 1-2 600/47, 400/33 eased up."
+            "note": "Noble Pursuit (Yash Saini) 1-2 600/47, 400/33 eased up."
           }
         ]
       }
@@ -6603,9 +6603,9 @@ export const races: Race[] = [
     "purse": "₹400000",
     "record": "01 Jan 2006 ROMANTIC FIRE 57 Kgs 1:09.65 Secs",
     "shape": "12-runner. Class 4 / For Horses Rated 21-46,Rated 1-26,. Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. CIELO (2) 2. GOLD SCRIPT (4) 3. LAAMIKA (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win GOLD SCRIPT (4).",
-    "irPick": "unpublished",
+    "irPick": "1. CIELO (2) 2. GOLD SCRIPT (4) 3. LAAMIKA (3)",
     "ourPick": "GOLD SCRIPT (4)",
     "nap": false,
     "runners": [
@@ -6625,7 +6625,7 @@ export const races: Race[] = [
         "last5": "3-4-3-7-8-.",
         "tissue": "41/8",
         "rank": 4,
-        "verdict": "Last: 19 Dec 26 KOL 1400M 8/14 beaten 25.25 at 20 off 49, 52.5kg. 13 days out. HCP 38. Latest work 26 Dec KOL: Cortado (Azharuddin), Cypress (Md Sameer ), 1-3 600/47.2, 400/31.2 Pair fin ished close together",
+        "verdict": "Last: 19 Dec 26 KOL 1400M 8/14 beaten 25.25 at 20 off 49, 52.5kg. 13 days out. HCP 38. Latest work 26 Dec KOL: Cortado (Azharuddin), Cypress (Md Sameer), 1-3 600/47.2, 400/31.2 Pair fin ished close together",
         "similar": "Nearest trip: 19 Dec 26 KOL 1400M Class 3, 8/14 beaten 25.25 vs LAGUNA SECA.",
         "form": [
           {
@@ -6682,25 +6682,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+3)",
-            "note": "Cortado (Azharuddin), Cypress (Md Sameer ), 1-3 600/47.2, 400/31.2 Pair fin ished close together"
+            "note": "Cortado (Azharuddin), Cypress (Md Sameer), 1-3 600/47.2, 400/31.2 Pair fin ished close together"
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+3)",
-            "note": "Cortado (Rb ) 48 400/30 Moved Freely."
+            "note": "Cortado (Rb) 48 400/30 Moved Freely."
           },
           {
             "date": "31 Oct",
             "venue": "KOL",
             "clock": "800m outer sand (+0)",
-            "note": "Cape Tigani (P Tejeshwar), Cortado (A M Tograllu ), 59.5 600 In 45.8 400 In 30 Finished together."
+            "note": "Cape Tigani (P Tejeshwar), Cortado (A M Tograllu), 59.5 600 In 45.8 400 In 30 Finished together."
           },
           {
             "date": "18 Sep",
             "venue": "KOL",
             "clock": "400m outer sand (Even)",
-            "note": "Cortado (P Tejeshwar ) 30 Improved."
+            "note": "Cortado (P Tejeshwar) 30 Improved."
           }
         ]
       },
@@ -6720,7 +6720,7 @@ export const races: Race[] = [
         "last5": "4-1-3-4-1-.",
         "tissue": "19/8",
         "rank": 2,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 1/14 beaten won at 11/4 off 34, 55.5kg. 13 days out. HCP 44. Latest work 25 Dec KOL: Cielo (N B Kuldeep ) 59 600/44, 400/29 Moved Freely.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 1/14 beaten won at 11/4 off 34, 55.5kg. 13 days out. HCP 44. Latest work 25 Dec KOL: Cielo (N B Kuldeep) 59 600/44, 400/29 Moved Freely.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 1/14 beaten 0 vs CIELO.",
         "form": [
           {
@@ -6777,25 +6777,25 @@ export const races: Race[] = [
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Cielo (N B Kuldeep ) 59 600/44, 400/29 Moved Freely."
+            "note": "Cielo (N B Kuldeep) 59 600/44, 400/29 Moved Freely."
           },
           {
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Cielo (P Tejeshwar ) 1-2 600/46.4, 400/30 Moved Freely."
+            "note": "Cielo (P Tejeshwar) 1-2 600/46.4, 400/30 Moved Freely."
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Cielo (Vinit Chavan Apprentice ) 1-2 600/48, 400/31.2 Eased Up."
+            "note": "Cielo (Vinit Chavan Apprentice) 1-2 600/48, 400/31.2 Eased Up."
           },
           {
             "date": "12 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-2)",
-            "note": "Cielo (P. Tejeshwar ) 58 600/43, 400/28 looked fit"
+            "note": "Cielo (P. Tejeshwar) 58 600/43, 400/28 looked fit"
           }
         ]
       },
@@ -6815,7 +6815,7 @@ export const races: Race[] = [
         "last5": "2-6-1-3-2-.",
         "tissue": "25/8",
         "rank": 3,
-        "verdict": "Last: 03 Oct 26 KOL 1200M 2/12 beaten 0.75 at 9/2 off 37, 58kg. 90 days out. HCP 42. Latest work 26 Dec KOL: Laamika (S A amit ) 59 600/45, 400/29 Moved with more in hand",
+        "verdict": "Last: 03 Oct 26 KOL 1200M 2/12 beaten 0.75 at 9/2 off 37, 58kg. 90 days out. HCP 42. Latest work 26 Dec KOL: Laamika (S A amit) 59 600/45, 400/29 Moved with more in hand",
         "similar": "Nearest trip: 03 Oct 26 KOL 1200M Class 4, 2/12 beaten 0.75 vs TETSU.",
         "form": [
           {
@@ -6872,25 +6872,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (-1)",
-            "note": "Laamika (S A amit ) 59 600/45, 400/29 Moved with more in hand"
+            "note": "Laamika (S A amit) 59 600/45, 400/29 Moved with more in hand"
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Laamika (S A Amit ) 49 400/31 Moved Easy."
+            "note": "Laamika (S A Amit) 49 400/31 Moved Easy."
           },
           {
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Laamika (S A Amit ) 33 Moved Easy."
+            "note": "Laamika (S A Amit) 33 Moved Easy."
           },
           {
             "date": "25 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Laamika (S A Amit ) 32 Moved Easy."
+            "note": "Laamika (S A Amit) 32 Moved Easy."
           }
         ]
       },
@@ -6910,7 +6910,7 @@ export const races: Race[] = [
         "last5": "6-6-4-1-.",
         "tissue": "5/4",
         "rank": 1,
-        "verdict": "Last: 22 Dec 26 KOL 1100M 1/8 beaten won at 7/4 off 26, 60.5kg. 10 days out. 5kg claim. HCP 48. Latest work 26 Dec KOL: Gold Script (RB ) 55 600/42, 400/28 Moved nicely",
+        "verdict": "Last: 22 Dec 26 KOL 1100M 1/8 beaten won at 7/4 off 26, 60.5kg. 10 days out. 5kg claim. HCP 48. Latest work 26 Dec KOL: Gold Script (RB) 55 600/42, 400/28 Moved nicely",
         "similar": "Nearest trip: 22 Dec 26 KOL 1100M Class 5, 1/8 beaten 0 vs GOLD SCRIPT.",
         "form": [
           {
@@ -6967,25 +6967,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m inner sand (-5)",
-            "note": "Gold Script (RB ) 55 600/42, 400/28 Moved nicely"
+            "note": "Gold Script (RB) 55 600/42, 400/28 Moved nicely"
           },
           {
             "date": "16 Dec",
             "venue": "KOL",
             "clock": "600m gate practices on course proper (-6)",
-            "note": "Gold Script (Suraj Pal Apprentice ) 39 Jumped Out Well."
+            "note": "Gold Script (Suraj Pal Apprentice) 39 Jumped Out Well."
           },
           {
             "date": "18 Nov",
             "venue": "KOL",
             "clock": "600m gate practices (+0)",
-            "note": "Gold Script (Apprentice), Astral Gold (Sk Israil ), 45.5 both jumped out nicely. Former finished 1 lengths ahead"
+            "note": "Gold Script (Apprentice), Astral Gold (Sk Israil), 45.5 both jumped out nicely. Former finished 1 lengths ahead"
           },
           {
             "date": "13 Nov",
             "venue": "KOL",
             "clock": "400m inner sand (-3)",
-            "note": "Gold Script (Rb ) 27 Moved fluently."
+            "note": "Gold Script (Rb) 27 Moved fluently."
           }
         ]
       },
@@ -7005,7 +7005,7 @@ export const races: Race[] = [
         "last5": "5-2-3-4-3-.",
         "tissue": "24/1",
         "rank": 5,
-        "verdict": "Last: 14 Nov 26 KOL 1100M 3/10 beaten 9 at 13/2 off 33, 56kg. 48 days out. HCP 18. Latest work 26 Dec KOL: Cortado (Azharuddin), Cypress (Md Sameer ), 1-3 600/47.2, 400/31.2 Pair fin ished close together",
+        "verdict": "Last: 14 Nov 26 KOL 1100M 3/10 beaten 9 at 13/2 off 33, 56kg. 48 days out. HCP 18. Latest work 26 Dec KOL: Cortado (Azharuddin), Cypress (Md Sameer), 1-3 600/47.2, 400/31.2 Pair fin ished close together",
         "similar": "Nearest trip: 14 Nov 26 KOL 1100M Class 4, 3/10 beaten 9 vs CITY OF JOY.",
         "form": [
           {
@@ -7062,25 +7062,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+3)",
-            "note": "Cortado (Azharuddin), Cypress (Md Sameer ), 1-3 600/47.2, 400/31.2 Pair fin ished close together"
+            "note": "Cortado (Azharuddin), Cypress (Md Sameer), 1-3 600/47.2, 400/31.2 Pair fin ished close together"
           },
           {
             "date": "25 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Cypress (Md Sameer ) 49 400/31 Moved Easy."
+            "note": "Cypress (Md Sameer) 49 400/31 Moved Easy."
           },
           {
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Cypress (Md Sameer ) 1-5 600/49, 400/33 Eased Up."
+            "note": "Cypress (Md Sameer) 1-5 600/49, 400/33 Eased Up."
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Cypress (Md Sameer ) 32.5 Moved Easy."
+            "note": "Cypress (Md Sameer) 32.5 Moved Easy."
           }
         ]
       },
@@ -7100,7 +7100,7 @@ export const races: Race[] = [
         "last5": "8-8-7-11-7-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 26 Dec 26 KOL 1100M 7/8 beaten 13.75 at 15 off 34, 56.5kg. 6 days out. HCP 12. Latest work 21 Sep KOL: Oh My Darling (rb ) 47 400/30 moved easy.",
+        "verdict": "Last: 26 Dec 26 KOL 1100M 7/8 beaten 13.75 at 15 off 34, 56.5kg. 6 days out. HCP 12. Latest work 21 Sep KOL: Oh My Darling (rb) 47 400/30 moved easy.",
         "similar": "Nearest trip: 26 Dec 26 KOL 1100M Class 4, 7/8 beaten 13.75 vs GOLDEN HAMMER.",
         "form": [
           {
@@ -7157,25 +7157,25 @@ export const races: Race[] = [
             "date": "21 Sep",
             "venue": "KOL",
             "clock": "600m inner sand (+2)",
-            "note": "Oh My Darling (rb ) 47 400/30 moved easy."
+            "note": "Oh My Darling (rb) 47 400/30 moved easy."
           },
           {
             "date": "22 Aug",
             "venue": "KOL",
             "clock": "600m outer sand (+6)",
-            "note": "Oh My Darling (Gopal Apprentice ) 51 400/34 Unextended."
+            "note": "Oh My Darling (Gopal Apprentice) 51 400/34 Unextended."
           },
           {
             "date": "17 Aug",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Oh My Darling (Rakesh ) 34 Moved Easy."
+            "note": "Oh My Darling (Rakesh) 34 Moved Easy."
           },
           {
             "date": "02 Aug",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Oh My Darling (Gopal Apprentice ) 49.5 400/32 Moved Easy."
+            "note": "Oh My Darling (Gopal Apprentice) 49.5 400/32 Moved Easy."
           }
         ]
       },
@@ -7195,7 +7195,7 @@ export const races: Race[] = [
         "last5": "11-3-12-9-9-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 9/14 beaten 18.75 at 15 off 37, 56kg. 13 days out. HCP 2. Latest work 29 Aug KOL: Aldila (Md Sameer ) 1-4 600/48, 400/32 moved freely.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 9/14 beaten 18.75 at 15 off 37, 56kg. 13 days out. HCP 2. Latest work 29 Aug KOL: Aldila (Md Sameer) 1-4 600/48, 400/32 moved freely.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 9/14 beaten 18.75 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -7252,19 +7252,19 @@ export const races: Race[] = [
             "date": "29 Aug",
             "venue": "KOL",
             "clock": "800m outer sand (+4)",
-            "note": "Aldila (Md Sameer ) 1-4 600/48, 400/32 moved freely."
+            "note": "Aldila (Md Sameer) 1-4 600/48, 400/32 moved freely."
           },
           {
             "date": "09 Aug",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Aldila (Md Sameer ) 1-5 600/51, 400/34 Eased Up."
+            "note": "Aldila (Md Sameer) 1-5 600/51, 400/34 Eased Up."
           },
           {
             "date": "22 Jul",
             "venue": "KOL",
             "clock": "400m inner sand (+5)",
-            "note": "Aldila (M D Sameer ) 35 Easy."
+            "note": "Aldila (M D Sameer) 35 Easy."
           }
         ]
       },
@@ -7284,7 +7284,7 @@ export const races: Race[] = [
         "last5": "7-3-11-10-10-.",
         "tissue": "24/1",
         "rank": 11,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 10/14 beaten 18.75 at 10 off 35, 55kg. 13 days out. HCP -2. Latest work 17 Dec KOL: Legacy Field (Shezad Khan ) 35 Unextended.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 10/14 beaten 18.75 at 10 off 35, 55kg. 13 days out. HCP -2. Latest work 08 Dec KOL: Legacy (Varun) 1-3.5 600/48.8, 400/32.2 Moved easy",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 10/14 beaten 18.75 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -7338,28 +7338,28 @@ export const races: Race[] = [
         ],
         "work": [
           {
-            "date": "17 Dec",
+            "date": "08 Dec",
+            "venue": "KOL",
+            "clock": "800m outer sand (+3)",
+            "note": "Legacy (Varun) 1-3.5 600/48.8, 400/32.2 Moved easy"
+          },
+          {
+            "date": "27 Nov",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Legacy Field (Shezad Khan ) 35 Unextended."
+            "note": "Legacy (Vishal Bunde) 35.4 Moved easy"
           },
           {
-            "date": "16 Dec",
+            "date": "03 Nov",
             "venue": "KOL",
-            "clock": "600m outer sand (-1)",
-            "note": "Legacy Field (Arman Khan ) 43.5 400/27 Moved Fluently."
+            "clock": "600m outer sand (+7)",
+            "note": "Legacy (Varun) 52 400/33.4 Moved Up Easy."
           },
           {
-            "date": "15 Dec",
+            "date": "31 Oct",
             "venue": "KOL",
-            "clock": "800m outer sand (+1)",
-            "note": "Legacy Field (Aramn Khan ) 1-1.5 600/46, 400/31.6 Moved Freely."
-          },
-          {
-            "date": "14 Dec",
-            "venue": "KOL",
-            "clock": "600m outer sand (+8)",
-            "note": "Legacy Field (Rb ) 53 400/34 Moved Half Pace."
+            "clock": "400m outer sand (+1)",
+            "note": "Legacy (Varun) 31 Moved easy."
           }
         ]
       },
@@ -7379,7 +7379,7 @@ export const races: Race[] = [
         "last5": "3-4-4-6-8-.",
         "tissue": "24/1",
         "rank": 12,
-        "verdict": "Last: 19 Dec 26 KOL 1400M 8/12 beaten 19 at 15 off 29, 51.5kg. 13 days out. HCP -23. Latest work 17 Dec KOL: Blind Faith (Rb ) 35 Moved Easy.",
+        "verdict": "Last: 19 Dec 26 KOL 1400M 8/12 beaten 19 at 15 off 29, 51.5kg. 13 days out. HCP -23. Latest work 17 Dec KOL: Blind Faith (Rb) 35 Moved Easy.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1400M Class 4, 8/12 beaten 19 vs NALEDI.",
         "form": [
           {
@@ -7436,25 +7436,25 @@ export const races: Race[] = [
             "date": "17 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+5)",
-            "note": "Blind Faith (Rb ) 35 Moved Easy."
+            "note": "Blind Faith (Rb) 35 Moved Easy."
           },
           {
             "date": "18 Sep",
             "venue": "KOL",
             "clock": "600m inner sand (+1)",
-            "note": "Blind Faith (Rb ) 46.2 400/29.2 Moved Freely."
+            "note": "Blind Faith (Rb) 46.2 400/29.2 Moved Freely."
           },
           {
             "date": "12 Aug",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Blind Faith (P Tejeshwar ) 1-5.5 600/47, 400/27 Extended In Lastvtwo Furlongs."
+            "note": "Blind Faith (P Tejeshwar) 1-5.5 600/47, 400/27 Extended In Lastvtwo Furlongs."
           },
           {
             "date": "07 Jul",
             "venue": "BAN",
             "clock": "600m outer sand (Even)",
-            "note": "Blind Faith (Ganesh), Super Charm (Rb ), 45 They Level."
+            "note": "Blind Faith (Ganesh), Super Charm (Rb), 45 They Level."
           }
         ]
       },
@@ -7474,7 +7474,7 @@ export const races: Race[] = [
         "last5": "4-5-4-4-7-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 14 Nov 26 KOL 1100M 7/10 beaten 15.25 at 6 off 29, 54kg. 48 days out. HCP -1. Latest work 11 Dec KOL: Portieux (RB ) 34 Moved easy",
+        "verdict": "Last: 14 Nov 26 KOL 1100M 7/10 beaten 15.25 at 6 off 29, 54kg. 48 days out. HCP -1. Latest work 11 Dec KOL: Portieux (RB) 34 Moved easy",
         "similar": "Nearest trip: 14 Nov 26 KOL 1100M Class 4, 7/10 beaten 15.25 vs CITY OF JOY.",
         "form": [
           {
@@ -7531,25 +7531,25 @@ export const races: Race[] = [
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "400m outersand (+4)",
-            "note": "Portieux (RB ) 34 Moved easy"
+            "note": "Portieux (RB) 34 Moved easy"
           },
           {
             "date": "08 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+0)",
-            "note": "Portieux (RB ) 1-0.5 600/45, 400/29.6 Moved on the bit"
+            "note": "Portieux (RB) 1-0.5 600/45, 400/29.6 Moved on the bit"
           },
           {
             "date": "04 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+1)",
-            "note": "Portieux (Rb ) 46.5 400/29.8 Moved Freely."
+            "note": "Portieux (Rb) 46.5 400/29.8 Moved Freely."
           },
           {
             "date": "28 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+7)",
-            "note": "Portieux (Rb ) 52 400/34 Unextended."
+            "note": "Portieux (Rb) 52 400/34 Unextended."
           }
         ]
       },
@@ -7569,7 +7569,7 @@ export const races: Race[] = [
         "last5": "4-3-4-8-8-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 8/14 beaten 15.25 at 15 off 31, 53kg. 13 days out. 5kg claim. HCP 7. Latest work 15 Dec KOL: Chakar View (I Chisty), Noorie (Aryan Japtap ), 1-5.5 600/50, 400/32.6 Both Easy Former 5 Lengths Ahead.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 8/14 beaten 15.25 at 15 off 31, 53kg. 13 days out. 5kg claim. HCP 7. Latest work 15 Dec KOL: Chakar View (I Chisty), Noorie (Aryan Japtap), 1-5.5 600/50, 400/32.6 Both Easy Former 5 Lengths Ahead.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 8/14 beaten 15.25 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -7626,25 +7626,25 @@ export const races: Race[] = [
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Chakar View (I Chisty), Noorie (Aryan Japtap ), 1-5.5 600/50, 400/32.6 Both Easy Former 5 Lengths Ahead."
+            "note": "Chakar View (I Chisty), Noorie (Aryan Japtap), 1-5.5 600/50, 400/32.6 Both Easy Former 5 Lengths Ahead."
           },
           {
             "date": "03 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+6)",
-            "note": "Noorie (I Chisty ) 36 Unextended."
+            "note": "Noorie (I Chisty) 36 Unextended."
           },
           {
             "date": "25 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+0)",
-            "note": "Noorie (Rb ) 45.5 400/28.6 Moved Nicely."
+            "note": "Noorie (Rb) 45.5 400/28.6 Moved Nicely."
           },
           {
             "date": "31 Aug",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Noorie (V R Jagadeesh ) 1-5.5 600/49, 400/33 Eased Up Towards End."
+            "note": "Noorie (V R Jagadeesh) 1-5.5 600/49, 400/33 Eased Up Towards End."
           }
         ]
       },
@@ -7664,7 +7664,7 @@ export const races: Race[] = [
         "last5": "9-4-10-8-10-.",
         "tissue": "24/1",
         "rank": 10,
-        "verdict": "Last: 22 Feb 26 MUM 1400M 10/10 beaten 13.5 at 15 off 19, 58kg. 313 days out. HCP -1. Latest work 15 Dec KOL: Wrangler (Md Sameer ) 32 Easy.",
+        "verdict": "Last: 22 Feb 26 MUM 1400M 10/10 beaten 13.5 at 15 off 19, 58kg. 313 days out. HCP -1. Latest work 15 Dec KOL: Wrangler (Md Sameer) 32 Easy.",
         "similar": "Nearest trip: 22 Feb 26 MUM 1400M Class 5, 10/10 beaten 13.5 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -7721,13 +7721,13 @@ export const races: Race[] = [
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Wrangler (Md Sameer ) 32 Easy."
+            "note": "Wrangler (Md Sameer) 32 Easy."
           },
           {
             "date": "13 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+8)",
-            "note": "Wrangler (R Vaibhav ) 1-08 600/53, 400/34.6 Eased up completely"
+            "note": "Wrangler (R Vaibhav) 1-08 600/53, 400/34.6 Eased up completely"
           }
         ]
       }
@@ -7743,9 +7743,9 @@ export const races: Race[] = [
     "purse": "₹400000",
     "record": "01 Jan 2006 ROMANTIC FIRE 57 Kgs 1:09.65 Secs",
     "shape": "12-runner. Class 4 / For Horses Rated 21-46,Rated 1-26,. Eligible",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. PEABERRY (4) 2. STAR PRIDE (5) 3. JAISALMER (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win JAISALMER (1).",
-    "irPick": "unpublished",
+    "irPick": "1. PEABERRY (4) 2. STAR PRIDE (5) 3. JAISALMER (1)",
     "ourPick": "JAISALMER (1)",
     "nap": false,
     "runners": [
@@ -7765,7 +7765,7 @@ export const races: Race[] = [
         "last5": "3-3-5-2-2-.",
         "tissue": "1/2",
         "rank": 1,
-        "verdict": "Last: 23 Sep 26 KOL 1400M 2/9 beaten 0.5 at 15/4 off 42, 60.5kg. 100 days out. HCP 54. Latest work 29 Dec KOL: Togo (Vishal Bunde), Jaisalmer (Md Sameer ), 29 Finished Together.",
+        "verdict": "Last: 23 Sep 26 KOL 1400M 2/9 beaten 0.5 at 15/4 off 42, 60.5kg. 100 days out. HCP 54. Latest work 29 Dec KOL: Togo (Vishal Bunde), Jaisalmer (Md Sameer), 29 Finished Together.",
         "similar": "Nearest trip: 23 Sep 26 KOL 1400M Class 4, 2/9 beaten 0.5 vs DUBAI RULER.",
         "form": [
           {
@@ -7822,25 +7822,25 @@ export const races: Race[] = [
             "date": "29 Dec",
             "venue": "KOL",
             "clock": "400m outersand (-1)",
-            "note": "Togo (Vishal Bunde), Jaisalmer (Md Sameer ), 29 Finished Together."
+            "note": "Togo (Vishal Bunde), Jaisalmer (Md Sameer), 29 Finished Together."
           },
           {
             "date": "15 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Jaisalmer (Vishal Bunde ) 32.5 Easy."
+            "note": "Jaisalmer (Vishal Bunde) 32.5 Easy."
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+3)",
-            "note": "Jaisalmer (Rb ) 33 Moved Easy."
+            "note": "Jaisalmer (Rb) 33 Moved Easy."
           },
           {
             "date": "01 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+3)",
-            "note": "Jaisalmer (Vishal Bunde ) 48.5 400/30.8 Moved easy"
+            "note": "Jaisalmer (Vishal Bunde) 48.5 400/30.8 Moved easy"
           }
         ]
       },
@@ -7860,7 +7860,7 @@ export const races: Race[] = [
         "last5": "5-3-6-1-5-.",
         "tissue": "24/1",
         "rank": 5,
-        "verdict": "Last: 19 Dec 26 KOL 1400M 5/12 beaten 16.5 at 10 off 46, 60kg. 13 days out. HCP 19. Latest work 17 Dec KOL: True Faith (Rb ) 34 Easy.",
+        "verdict": "Last: 19 Dec 26 KOL 1400M 5/12 beaten 16.5 at 10 off 46, 60kg. 13 days out. HCP 19. Latest work 17 Dec KOL: True Faith (Rb) 34 Easy.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1400M Class 4, 5/12 beaten 16.5 vs NALEDI.",
         "form": [
           {
@@ -7917,25 +7917,25 @@ export const races: Race[] = [
             "date": "17 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "True Faith (Rb ) 34 Easy."
+            "note": "True Faith (Rb) 34 Easy."
           },
           {
             "date": "01 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+0)",
-            "note": "True Faith (Varun ) 44.2 400 In 28 Moved freely."
+            "note": "True Faith (Varun) 44.2 400 In 28 Moved freely."
           },
           {
             "date": "30 Sep",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "True Faith (Varun ) 1-1.5 600/46, 400/31.2 moved freely."
+            "note": "True Faith (Varun) 1-1.5 600/46, 400/31.2 moved freely."
           },
           {
             "date": "20 Sep",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "True Faith (rb ) 1-1.5 600/45, 400/27.8 finished nicely."
+            "note": "True Faith (rb) 1-1.5 600/45, 400/27.8 finished nicely."
           }
         ]
       },
@@ -7955,7 +7955,7 @@ export const races: Race[] = [
         "last5": "2-1-6-2-9-.",
         "tissue": "31/8",
         "rank": 2,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 9/14 beaten 8.5 at 15 off 41, 59kg. 13 days out. 5kg claim. HCP 42. Latest work 09 Dec KOL: Ksepiman (S A Amit ) 49.5 400/32 Moved easy",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 9/14 beaten 8.5 at 15 off 41, 59kg. 13 days out. 5kg claim. HCP 42. Latest work 09 Dec KOL: Ksepiman (S A Amit) 49.5 400/32 Moved easy",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 9/14 beaten 8.5 vs CIELO.",
         "form": [
           {
@@ -8012,25 +8012,25 @@ export const races: Race[] = [
             "date": "09 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Ksepiman (S A Amit ) 49.5 400/32 Moved easy"
+            "note": "Ksepiman (S A Amit) 49.5 400/32 Moved easy"
           },
           {
             "date": "05 Sep",
             "venue": "KOL",
             "clock": "1200m monsoon track (-8)",
-            "note": "Ksepiman (Shezad Khan ) 1-21.5 1000/1m 5.8, 800/50.8, 600/39, 400/25.6 moved smoothly."
+            "note": "Ksepiman (Shezad Khan) 1-21.5 1000/1m 5.8, 800/50.8, 600/39, 400/25.6 moved smoothly."
           },
           {
             "date": "04 Sep",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Ksepiman (Shezad Khan ) 32.5 Moved Easy."
+            "note": "Ksepiman (Shezad Khan) 32.5 Moved Easy."
           },
           {
             "date": "31 Aug",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Ksepiman (Shezad Khan ) 1-5 600/49, 400/32 Eased Up."
+            "note": "Ksepiman (Shezad Khan) 1-5 600/49, 400/32 Eased Up."
           }
         ]
       },
@@ -8050,7 +8050,7 @@ export const races: Race[] = [
         "last5": "4-1-2-1-.",
         "tissue": "49/10",
         "rank": 3,
-        "verdict": "Last: 14 Nov 26 KOL 1100M 1/11 beaten won at 7/2 off 33, 55kg. 48 days out. HCP 40. Latest work 29 Dec KOL: Peaberry (P Tejeshwar ) 32 Moved Freely.",
+        "verdict": "Last: 14 Nov 26 KOL 1100M 1/11 beaten won at 7/2 off 33, 55kg. 48 days out. HCP 40. Latest work 29 Dec KOL: Peaberry (P Tejeshwar) 32 Moved Freely.",
         "similar": "Nearest trip: 14 Nov 26 KOL 1100M Class 4, 1/11 beaten 0 vs PEABERRY.",
         "form": [
           {
@@ -8107,25 +8107,25 @@ export const races: Race[] = [
             "date": "29 Dec",
             "venue": "KOL",
             "clock": "400m outersand (+2)",
-            "note": "Peaberry (P Tejeshwar ) 32 Moved Freely."
+            "note": "Peaberry (P Tejeshwar) 32 Moved Freely."
           },
           {
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Peaberry (P Tejeshwar ) 1-5.2 600/49.2, 400/33 Moved Easy."
+            "note": "Peaberry (P Tejeshwar) 1-5.2 600/49.2, 400/33 Moved Easy."
           },
           {
             "date": "23 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Peaberry (P Tejeshwar ) 32 Moved Easy."
+            "note": "Peaberry (P Tejeshwar) 32 Moved Easy."
           },
           {
             "date": "09 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+6)",
-            "note": "Peaberry (P Tejeshwar ) 51 400/33 Eased Up."
+            "note": "Peaberry (P Tejeshwar) 51 400/33 Eased Up."
           }
         ]
       },
@@ -8145,7 +8145,7 @@ export const races: Race[] = [
         "last5": "4-13-1-1-6-.",
         "tissue": "24/1",
         "rank": 6,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 6/14 beaten 9.25 at 9 off 36, 55.5kg. 13 days out. HCP 19. Latest work 26 Dec KOL: Real Happiness (Azharuddin), Regal Galleria (RB), star Pride (Arman Khan ), 45.5 400/28 Trio moved up close to finish levelled",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 6/14 beaten 9.25 at 9 off 36, 55.5kg. 13 days out. HCP 19. Latest work 26 Dec KOL: Real Happiness (Azharuddin), Regal Galleria (RB), star Pride (Arman Khan), 45.5 400/28 Trio moved up close to finish levelled",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 6/14 beaten 9.25 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -8202,25 +8202,25 @@ export const races: Race[] = [
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+0)",
-            "note": "Real Happiness (Azharuddin), Regal Galleria (RB), star Pride (Arman Khan ), 45.5 400/28 Trio moved up close to finish levelled"
+            "note": "Real Happiness (Azharuddin), Regal Galleria (RB), star Pride (Arman Khan), 45.5 400/28 Trio moved up close to finish levelled"
           },
           {
             "date": "14 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (-2)",
-            "note": "Macchiato (Azaharuddin), Star Pride (Arman Khan ), 43 400/27.8 Finished Together."
+            "note": "Macchiato (Azaharuddin), Star Pride (Arman Khan), 43 400/27.8 Finished Together."
           },
           {
             "date": "11 Dec",
             "venue": "KOL",
             "clock": "800m outersand (+2)",
-            "note": "Star Pride (Azharuddin), Priceless Prince (RB ), 1-2.8 600/47.8, 400/30.8 Former 2 lengths ahead"
+            "note": "Star Pride (Azharuddin), Priceless Prince (RB), 1-2.8 600/47.8, 400/30.8 Former 2 lengths ahead"
           },
           {
             "date": "03 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+1)",
-            "note": "Star Pride (Arman Khan ) 46.5 400/28.8 Moved Well."
+            "note": "Star Pride (Arman Khan) 46.5 400/28.8 Moved Well."
           }
         ]
       },
@@ -8240,7 +8240,7 @@ export const races: Race[] = [
         "last5": "7-10-3-4-6-.",
         "tissue": "24/1",
         "rank": 7,
-        "verdict": "Last: 26 Dec 26 KOL 1100M 6/8 beaten 12.75 at 10 off 37, 58kg. 6 days out. HCP 19. Latest work 19 Sep KOL: Cyrenaica (R Vaibhav ) 49 600/35.4, 400/23 attractive towards end.",
+        "verdict": "Last: 26 Dec 26 KOL 1100M 6/8 beaten 12.75 at 10 off 37, 58kg. 6 days out. HCP 19. Latest work 19 Sep KOL: Cyrenaica (R Vaibhav) 49 600/35.4, 400/23 attractive towards end.",
         "similar": "Nearest trip: 26 Dec 26 KOL 1100M Class 4, 6/8 beaten 12.75 vs GOLDEN HAMMER.",
         "form": [
           {
@@ -8297,25 +8297,25 @@ export const races: Race[] = [
             "date": "19 Sep",
             "venue": "KOL",
             "clock": "800m monsoon track (-11)",
-            "note": "Cyrenaica (R Vaibhav ) 49 600/35.4, 400/23 attractive towards end."
+            "note": "Cyrenaica (R Vaibhav) 49 600/35.4, 400/23 attractive towards end."
           },
           {
             "date": "18 Sep",
             "venue": "KOL",
             "clock": "400m outer sand (+4)",
-            "note": "Cyrenaica (R Vaibhav ) 34 Moved Easy."
+            "note": "Cyrenaica (R Vaibhav) 34 Moved Easy."
           },
           {
             "date": "17 Sep",
             "venue": "KOL",
             "clock": "800m outer sand (+4)",
-            "note": "Cristaldo (rb), Cyrenaica (R Vaibhav ), 1-4 600/48, 400/30 finished together."
+            "note": "Cristaldo (rb), Cyrenaica (R Vaibhav), 1-4 600/48, 400/30 finished together."
           },
           {
             "date": "16 Sep",
             "venue": "KOL",
             "clock": "800m outer sand (+1)",
-            "note": "Cyrenaica (R Vbaibhav ) 1-1.2 600/48, 400/33 Eased Up."
+            "note": "Cyrenaica (R Vbaibhav) 1-1.2 600/48, 400/33 Eased Up."
           }
         ]
       },
@@ -8335,7 +8335,7 @@ export const races: Race[] = [
         "last5": "8-12-4-7-.",
         "tissue": "24/1",
         "rank": 11,
-        "verdict": "Last: 22 Dec 26 KOL 1600M 7/11 beaten 13.75 at ? off 32, 53.5kg. 10 days out. HCP -9. Latest work 29 Nov KOL: Cassat (RB), Duke of Buckingham (tb ), 28.2 Former finished distance ahead",
+        "verdict": "Last: 22 Dec 26 KOL 1600M 7/11 beaten 13.75 at ? off 32, 53.5kg. 10 days out. HCP -9. Latest work 29 Nov KOL: Cassat (RB), Duke of Buckingham (tb), 28.2 Former finished distance ahead",
         "similar": "Nearest trip: 08 Mar 26 MUM 1400M Class 5, 4/13 beaten 6 vs GOLDEN HEART.",
         "form": [
           {
@@ -8392,25 +8392,25 @@ export const races: Race[] = [
             "date": "29 Nov",
             "venue": "KOL",
             "clock": "400m inner sand (-1)",
-            "note": "Cassat (RB), Duke of Buckingham (tb ), 28.2 Former finished distance ahead"
+            "note": "Cassat (RB), Duke of Buckingham (tb), 28.2 Former finished distance ahead"
           },
           {
             "date": "17 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+5)",
-            "note": "Cassat (M S Deora ) 50.5 400/33.2 Moved Half Pace."
+            "note": "Cassat (M S Deora) 50.5 400/33.2 Moved Half Pace."
           },
           {
             "date": "12 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+9)",
-            "note": "Cassat (Apprentice), Aatherv (Apprentice ), 54 400 In 33.6 Both eased up together."
+            "note": "Cassat (Apprentice), Aatherv (Apprentice), 54 400 In 33.6 Both eased up together."
           },
           {
             "date": "07 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (+2)",
-            "note": "Cassat (Apprentice ) 1-2.2 600/48, 400/32 Moved Freely."
+            "note": "Cassat (Apprentice) 1-2.2 600/48, 400/32 Moved Freely."
           }
         ]
       },
@@ -8430,7 +8430,7 @@ export const races: Race[] = [
         "last5": "2-1-5-5-13-.",
         "tissue": "24/1",
         "rank": 9,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 13/14 beaten 21.5 at 15 off 36, 55.5kg. 13 days out. HCP 12. Latest work 29 Dec KOL: Viraaj (V Jaiswal), Helix Nebula (Rb ), 52 Both Jumped Out Together.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 13/14 beaten 21.5 at 15 off 36, 55.5kg. 13 days out. HCP 12. Latest work 29 Dec KOL: Viraaj (V Jaiswal), Helix Nebula (Rb), 52 Both Jumped Out Together.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 13/14 beaten 21.5 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -8487,13 +8487,13 @@ export const races: Race[] = [
             "date": "29 Dec",
             "venue": "KOL",
             "clock": "800m gate practices (-8)",
-            "note": "Viraaj (V Jaiswal), Helix Nebula (Rb ), 52 Both Jumped Out Together."
+            "note": "Viraaj (V Jaiswal), Helix Nebula (Rb), 52 Both Jumped Out Together."
           },
           {
             "date": "26 Dec",
             "venue": "KOL",
             "clock": "600m inner sand (-6)",
-            "note": "Viraaj (RB), Helix Nebula (RB ), 39 400/26 Both spurted nicely former was 2 lengths ahead"
+            "note": "Viraaj (RB), Helix Nebula (RB), 39 400/26 Both spurted nicely former was 2 lengths ahead"
           }
         ]
       },
@@ -8513,7 +8513,7 @@ export const races: Race[] = [
         "last5": "1-5-8-7-7-.",
         "tissue": "149/8",
         "rank": 4,
-        "verdict": "Last: 26 Dec 26 KOL 1100M 7/9 beaten 4.25 at 10 off 34, 56kg. 6 days out. HCP 28. Latest work 13 Nov KOL: Sporting Trainer (Rb ) 58 600 In 44 400 In 31 Moved easy.",
+        "verdict": "Last: 26 Dec 26 KOL 1100M 7/9 beaten 4.25 at 10 off 34, 56kg. 6 days out. HCP 28. Latest work 13 Nov KOL: Sporting Trainer (Rb) 58 600 In 44 400 In 31 Moved easy.",
         "similar": "Nearest trip: 26 Dec 26 KOL 1100M Class 4, 7/9 beaten 4.25 vs SABAR.",
         "form": [
           {
@@ -8570,25 +8570,25 @@ export const races: Race[] = [
             "date": "13 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (-2)",
-            "note": "Sporting Trainer (Rb ) 58 600 In 44 400 In 31 Moved easy."
+            "note": "Sporting Trainer (Rb) 58 600 In 44 400 In 31 Moved easy."
           },
           {
             "date": "04 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+2)",
-            "note": "Sporting Trainer (Apprentice ) 47 400/30 Moved Freely."
+            "note": "Sporting Trainer (Apprentice) 47 400/30 Moved Freely."
           },
           {
             "date": "19 Sep",
             "venue": "KOL",
             "clock": "600m outer sand (+2)",
-            "note": "Sporting Trainer (rb ) 47 400/31.6 moved easy."
+            "note": "Sporting Trainer (rb) 47 400/31.6 moved easy."
           },
           {
             "date": "16 Sep",
             "venue": "KOL",
             "clock": "800m outer sand (-2)",
-            "note": "Sporting Trainer (Yash Saini ) 58 600/43, 40029 Moved On The Bit."
+            "note": "Sporting Trainer (Yash Saini) 58 600/43, 40029 Moved On The Bit."
           }
         ]
       },
@@ -8608,7 +8608,7 @@ export const races: Race[] = [
         "last5": "3-4-4-2-4-.",
         "tissue": "24/1",
         "rank": 8,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 4/14 beaten 5.25 at 15/2 off 30, 52.5kg. 13 days out. HCP 15. Latest work 28 Dec KOL: Rosalia (Shah Alam), Main Street (Ajoy ), 32 Former Finished 2 Lengths Ahead.",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 4/14 beaten 5.25 at 15/2 off 30, 52.5kg. 13 days out. HCP 15. Latest work 28 Dec KOL: Rosalia (Shah Alam), Main Street (Ajoy), 32 Former Finished 2 Lengths Ahead.",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 4/14 beaten 5.25 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -8665,25 +8665,25 @@ export const races: Race[] = [
             "date": "28 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (+2)",
-            "note": "Rosalia (Shah Alam), Main Street (Ajoy ), 32 Former Finished 2 Lengths Ahead."
+            "note": "Rosalia (Shah Alam), Main Street (Ajoy), 32 Former Finished 2 Lengths Ahead."
           },
           {
             "date": "12 Dec",
             "venue": "KOL",
             "clock": "400m outer sand (-2)",
-            "note": "Rosalia (R Shelar), Rambha (P. Tejeshwar ), 28 Former extended, finished 6 lengths ahead"
+            "note": "Rosalia (R Shelar), Rambha (P. Tejeshwar), 28 Former extended, finished 6 lengths ahead"
           },
           {
             "date": "04 Dec",
             "venue": "KOL",
             "clock": "600m outer sand (+4)",
-            "note": "Aura Bender (Ajoy), Rosalia (Vinit Chavan Apprentice ), 49.5 400/31.2 Former Of The Pair Was Moved Distance Ahead."
+            "note": "Aura Bender (Ajoy), Rosalia (Vinit Chavan Apprentice), 49.5 400/31.2 Former Of The Pair Was Moved Distance Ahead."
           },
           {
             "date": "17 Nov",
             "venue": "KOL",
             "clock": "800m outer sand (+5)",
-            "note": "Rosalia (P Tejeshwar ) 1-5 600/46.2, 400/28 Extended In Last Two Furlongs."
+            "note": "Rosalia (P Tejeshwar) 1-5 600/46.2, 400/28 Extended In Last Two Furlongs."
           }
         ]
       },
@@ -8703,7 +8703,7 @@ export const races: Race[] = [
         "last5": "2-9-9-9-10-.",
         "tissue": "24/1",
         "rank": 10,
-        "verdict": "Last: 22 Dec 26 KOL 1600M 10/11 beaten 24.75 at ? off 29, 52kg. 10 days out. 5kg claim. HCP -6. Latest work 26 Nov KOL: Dancing Cloud (Jitu Singh), 2yo Arazan / Appreciate (H G Rathore ), 50.5 400/31 Finished together",
+        "verdict": "Last: 22 Dec 26 KOL 1600M 10/11 beaten 24.75 at ? off 29, 52kg. 10 days out. 5kg claim. HCP -6. Latest work 26 Nov KOL: Dancing Cloud (Jitu Singh), 2yo Arazan / Appreciate (H G Rathore), 50.5 400/31 Finished together",
         "similar": "Nearest trip: 17 Nov 26 KOL 1200M Class 4, 9/10 beaten 19.75 vs SANTANA ROW.",
         "form": [
           {
@@ -8760,25 +8760,25 @@ export const races: Race[] = [
             "date": "26 Nov",
             "venue": "KOL",
             "clock": "600m outer sand (+5)",
-            "note": "Dancing Cloud (Jitu Singh), 2yo Arazan / Appreciate (H G Rathore ), 50.5 400/31 Finished together"
+            "note": "Dancing Cloud (Jitu Singh), 2yo Arazan / Appreciate (H G Rathore), 50.5 400/31 Finished together"
           },
           {
             "date": "12 Oct",
             "venue": "PUN",
             "clock": "1000m gate practice (-7)",
-            "note": "State Express (Nazil), Dancing Cloud (Sharukh ), 1-08 800 53, 600 41, Pair jumped out well & moved together."
+            "note": "State Express (Nazil), Dancing Cloud (Sharukh), 1-08 800 53, 600 41, Pair jumped out well & moved together."
           },
           {
             "date": "05 Oct",
             "venue": "PUN",
             "clock": "1000m gate practice (-6)",
-            "note": "Dancing Cloud (RB), State Express (Sharukh ), 1-09 800 54, 600 41, Level jump, former finished 2Ls ahead."
+            "note": "Dancing Cloud (RB), State Express (Sharukh), 1-09 800 54, 600 41, Level jump, former finished 2Ls ahead."
           },
           {
             "date": "28 Sep",
             "venue": "PUN",
             "clock": "1000m gate practice (-7)",
-            "note": "State Express (Sharukh), Dancing Cloud (RB ), 1-08 800 53, 600 42, Pair jumped out well & finished level."
+            "note": "State Express (Sharukh), Dancing Cloud (RB), 1-08 800 53, 600 42, Pair jumped out well & finished level."
           }
         ]
       },
@@ -8798,7 +8798,7 @@ export const races: Race[] = [
         "last5": "4-7-12-.",
         "tissue": "24/1",
         "rank": 12,
-        "verdict": "Last: 19 Dec 26 KOL 1200M 12/14 beaten 21.5 at 15 off 29, 52kg. 13 days out. Latest work 02 Dec KOL: Sherlock (Abdul Fazal ), Foxworth (Jitendra Singh App ), 58.5 600/45.6, 400/30.2 Finished together",
+        "verdict": "Last: 19 Dec 26 KOL 1200M 12/14 beaten 21.5 at 15 off 29, 52kg. 13 days out. Latest work 02 Dec KOL: Sherlock (Abdul Fazal), Foxworth (Jitendra Singh App), 58.5 600/45.6, 400/30.2 Finished together",
         "similar": "Nearest trip: 19 Dec 26 KOL 1200M Class 4, 12/14 beaten 21.5 vs MACHIAVELLIAN.",
         "form": [
           {
@@ -8855,25 +8855,25 @@ export const races: Race[] = [
             "date": "02 Dec",
             "venue": "KOL",
             "clock": "800m outersand (-1)",
-            "note": "Sherlock (Abdul Fazal ), Foxworth (Jitendra Singh App ), 58.5 600/45.6, 400/30.2 Finished together"
+            "note": "Sherlock (Abdul Fazal), Foxworth (Jitendra Singh App), 58.5 600/45.6, 400/30.2 Finished together"
           },
           {
             "date": "02 Jul",
             "venue": "BAN",
             "clock": "1000m inner sand (-7)",
-            "note": "Sherlock (Vishal Bunde ) 1-7.5 600/39.5 Note."
+            "note": "Sherlock (Vishal Bunde) 1-7.5 600/39.5 Note."
           },
           {
             "date": "28 Jun",
             "venue": "BAN",
             "clock": "1300m mock race (-15)",
-            "note": "Monterio (Anish Hangal), Baashha (Suhas.K), Aquamatic (Asirvatham), Edmonton (Laxman), Sherlock (Vishal), Mandarino (Pavan), Rock Away (Inderjeet Kumar), Scarlette Lady (Vishal Shivhare ), 1-21.85 Won By:1 ,4 ,4 3/4,1/2,1/2,1/2 & 1/2 1st Two Named Impressed."
+            "note": "Monterio (Anish Hangal), Baashha (Suhas.K), Aquamatic (Asirvatham), Edmonton (Laxman), Sherlock (Vishal), Mandarino (Pavan), Rock Away (Inderjeet Kumar), Scarlette Lady (Vishal Shivhare), 1-21.85 Won By:1 ,4 ,4 3/4,1/2,1/2,1/2 & 1/2 1st Two Named Impressed."
           },
           {
             "date": "16 Jun",
             "venue": "BAN",
             "clock": "1200m gate practice (-6)",
-            "note": "Royal Vanguard (R.robert), Sherlock (Vishal ), 1-23.5 1200 To 600 In 43 Level Jump And Level."
+            "note": "Royal Vanguard (R.robert), Sherlock (Vishal), 1-23.5 1200 To 600 In 43 Level Jump And Level."
           }
         ]
       }
