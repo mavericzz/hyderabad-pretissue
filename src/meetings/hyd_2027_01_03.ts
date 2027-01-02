@@ -11,7 +11,7 @@ export const MEETING = {
   "dayBestRace": 4,
   "nextBest": "LOVE ALL",
   "longshot": "PERCEPTION",
-  "irDayBest": "unpublished",
+  "irDayBest": "COSMIC GIFT 5 (2)",
   "feature": "The Golconda Oaks (Gr.2)"
 };
 
@@ -26,9 +26,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "8-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 5 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. PETALUMA (2) 2. DONTBLOCKMYWAY (4) 3. ARTHISHA (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win ARTHISHA (1).",
-    "irPick": "unpublished",
+    "irPick": "1. PETALUMA (2) 2. DONTBLOCKMYWAY (4) 3. ARTHISHA (1)",
     "ourPick": "ARTHISHA (1)",
     "nap": false,
     "runners": [
@@ -762,9 +762,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "30 Sep 2019 EGYPTIAN PRINCE 52 Kgs 1:50.87 Secs",
     "shape": "6-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. AARIK (1) 2. QUINTESSENTIAL (2) 3. VIDYUTPRABHAVA (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win VIDYUTPRABHAVA (5).",
-    "irPick": "unpublished",
+    "irPick": "1. AARIK (1) 2. QUINTESSENTIAL (2) 3. VIDYUTPRABHAVA (5)",
     "ourPick": "VIDYUTPRABHAVA (5)",
     "nap": false,
     "runners": [
@@ -1308,9 +1308,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "8-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 5 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. MIX THE MAGIC (2) 2. ROMANTIC GREY (1) 3. DOUBLE BUBBLE (5). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win FOXY GIRL (3).",
-    "irPick": "unpublished",
+    "irPick": "1. MIX THE MAGIC (2) 2. ROMANTIC GREY (1) 3. DOUBLE BUBBLE (5)",
     "ourPick": "FOXY GIRL (3)",
     "nap": false,
     "runners": [
@@ -2061,9 +2061,9 @@ export const races: Race[] = [
     "purse": "₹1225000",
     "record": "21 Sep 2014 MACHIAVELLIANISM 62 Kgs 1:37.43 Secs",
     "shape": "7-runner. For Horses / 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. N R I TRIPLE POWER (7) 2. PERCEPTION (5) 3. NONPARIEL (1). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win NONPARIEL (1).",
-    "irPick": "unpublished",
+    "irPick": "1. N R I TRIPLE POWER (7) 2. PERCEPTION (5) 3. NONPARIEL (1)",
     "ourPick": "NONPARIEL (1)",
     "nap": true,
     "runners": [
@@ -2726,9 +2726,9 @@ export const races: Race[] = [
     "purse": "₹740000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "8-runner. Class 3 / A Handicap For Horses Rated 40 to 65, 4 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. COSMIC GIFT (2) 2. BRAVE HEART (1) 3. ADVAIT (4). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win BRAVE HEART (1).",
-    "irPick": "unpublished",
+    "irPick": "1. COSMIC GIFT (2) 2. BRAVE HEART (1) 3. ADVAIT (4)",
     "ourPick": "BRAVE HEART (1)",
     "nap": false,
     "runners": [
@@ -3504,9 +3504,9 @@ export const races: Race[] = [
     "purse": "₹4359960",
     "record": "03 Mar 2019 ADJUDICATE 55.5 Kgs 2:27.20 Secs",
     "shape": "7-runner. Term Race / For Fillies 3 Year Olds Only (No allowance can be claimed)",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. LOVE ALL (3) 2. LOVE IN PARIS (4) 3. DIGITAL EMPRESS (2). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win LOVE ALL (3).",
-    "irPick": "unpublished",
+    "irPick": "1. LOVE ALL (3) 2. LOVE IN PARIS (4) 3. DIGITAL EMPRESS (2)",
     "ourPick": "LOVE ALL (3)",
     "nap": false,
     "runners": [
@@ -4163,9 +4163,9 @@ export const races: Race[] = [
     "purse": "₹650000",
     "record": "21 Aug 2016 DANCING PHOENIX 54 Kgs 1:11.31 Secs",
     "shape": "10-runner. Class 4 / A Handicap For Horses Rated 20 to 45, 6 Year Olds And Upward",
-    "similarRace": "IndiaRace: unpublished. This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
+    "similarRace": "IndiaRace: 1. KNOTTY SENORITA (2) 2. AOS SI (1) 3. PETRA ACT (3). This sheet uses last-start PR on the Indian kg scale (1L = 1 kg at 1200m) plus claim and well-in vs allotted weight.",
     "tissueNote": "120% book from HCP ranks. Win KNOTTY SENORITA (2).",
-    "irPick": "unpublished",
+    "irPick": "1. KNOTTY SENORITA (2) 2. AOS SI (1) 3. PETRA ACT (3)",
     "ourPick": "KNOTTY SENORITA (2)",
     "nap": false,
     "runners": [
